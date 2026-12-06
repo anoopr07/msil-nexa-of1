@@ -15,23 +15,33 @@
         "grand-vitara",
         "jimny"
       ]
+    },
+    "prototype": {
+      "status": "review",
+      "at": "2026-12-06T09:05:04.549Z",
+      "mode": "faithful reproduction (no direct step)"
     }
   },
   "pages": {
     "home": {
-      "extract": "extracted"
+      "extract": "extracted",
+      "prototype": "prototyped"
     },
     "help-me-select": {
-      "extract": "extracted"
+      "extract": "extracted",
+      "prototype": "prototyped"
     },
     "e-vitara": {
-      "extract": "extracted"
+      "extract": "extracted",
+      "prototype": "prototyped"
     },
     "grand-vitara": {
-      "extract": "extracted"
+      "extract": "extracted",
+      "prototype": "prototyped"
     },
     "jimny": {
-      "extract": "extracted"
+      "extract": "extracted",
+      "prototype": "prototyped"
     }
   }
 }
