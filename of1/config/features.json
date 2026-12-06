@@ -1,0 +1,154 @@
+[
+  {
+    "id": "heartect-e",
+    "name": "HEARTECT-e pure electric platform",
+    "description": "The e VITARA's pure electric platform with a long wheelbase for interior space, blending performance, efficiency and innovation.",
+    "productIds": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "ev-battery",
+    "name": "High capacity battery",
+    "description": "120 lithium-ion cells with an operating range from -30°C to 60°C; 61 kWh or 49 kWh options on the e VITARA.",
+    "productIds": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "ev-charging",
+    "name": "Charging ecosystem",
+    "description": "Home Charger, Fast Charger, the e for me app with charger navigation and slot reservation, and Service on Wheels. DC fast charging 10-80% in 45 minutes.",
+    "productIds": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "strong-hybrid",
+    "name": "Strong Hybrid",
+    "description": "Dual powertrain of petrol engine and electric motor that starts in EV mode, can drive on electric alone, and recharges itself with no external charging. Offered in Grand Vitara and Invicto.",
+    "productIds": [
+      "grand-vitara",
+      "invicto"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "smart-hybrid",
+    "name": "Smart Hybrid",
+    "description": "Integrated Starter Generator with dual battery, idle stop-start, brake energy regeneration and torque assist.",
+    "productIds": [
+      "grand-vitara",
+      "xl6",
+      "fronx"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "s-cng",
+    "name": "S-CNG",
+    "description": "Factory-fitted CNG with dual interdependent ECU and intelligent injection for efficient bi-fuel driving.",
+    "productIds": [
+      "baleno",
+      "xl6",
+      "fronx",
+      "grand-vitara"
+    ],
+    "category": "fuel"
+  },
+  {
+    "id": "adas-level-2",
+    "name": "ADAS Level 2",
+    "description": "Advanced driver assistance with 15+ features such as lane departure warning, adaptive cruise control, high beam assist and adaptive emergency braking (e VITARA); ADAS L2 on Baleno Alpha (O).",
+    "productIds": [
+      "e-vitara",
+      "baleno"
+    ],
+    "category": "safety"
+  },
+  {
+    "id": "allgrip-select",
+    "name": "ALLGRIP SELECT 4x4",
+    "description": "Electronically controlled four-wheel drive with Auto, Sport, Snow and Lock modes (Grand Vitara Alpha and Alpha (O)).",
+    "productIds": [
+      "grand-vitara"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "allgrip-pro",
+    "name": "ALLGRIP PRO 4WD",
+    "description": "Jimny's 4WD with a low-range transfer gear (2H, 4H, 4L), ladder frame chassis and 3-link rigid axle suspension.",
+    "productIds": [
+      "jimny"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "suzuki-connect",
+    "name": "Suzuki Connect",
+    "description": "Connected-car features: smartwatch alerts, remote operations, vehicle tracking and, on the e VITARA, charging status, scheduled charging and charger navigation. Grand Vitara lists 40+ features with a free 3 year subscription.",
+    "productIds": [
+      "e-vitara",
+      "grand-vitara"
+    ],
+    "category": "connected"
+  },
+  {
+    "id": "six-airbags",
+    "name": "Six airbags",
+    "description": "6 airbags as standard on Grand Vitara, Jimny (all variants) and XL6; e VITARA adds a driver knee airbag.",
+    "productIds": [
+      "grand-vitara",
+      "jimny",
+      "xl6",
+      "e-vitara"
+    ],
+    "category": "safety"
+  },
+  {
+    "id": "head-up-display",
+    "name": "Head Up Display",
+    "description": "Speed, RPM, fuel economy, AC functions and warnings in the driver line of sight.",
+    "productIds": [
+      "grand-vitara",
+      "fronx"
+    ],
+    "category": "technology"
+  },
+  {
+    "id": "panoramic-sunroof",
+    "name": "Panoramic sunroof",
+    "description": "Grand Vitara dual sliding panoramic sunroof; Invicto panoramic sunroof with ambient lights; e VITARA fixed-glass sunroof.",
+    "productIds": [
+      "grand-vitara",
+      "invicto",
+      "e-vitara"
+    ],
+    "category": "comfort"
+  },
+  {
+    "id": "ventilated-seats",
+    "name": "Ventilated seats",
+    "description": "Ventilated front seats on the e VITARA and Baleno.",
+    "productIds": [
+      "e-vitara",
+      "baleno"
+    ],
+    "category": "comfort"
+  },
+  {
+    "id": "360-camera",
+    "name": "360 view camera",
+    "description": "Live 360-degree surround view for parking and blind spots.",
+    "productIds": [
+      "grand-vitara",
+      "fronx",
+      "xl6"
+    ],
+    "category": "safety"
+  }
+]

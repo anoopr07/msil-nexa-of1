@@ -1,0 +1,39 @@
+{
+  "personality": "Premium, aspirational, confident, polished, inspiring",
+  "tone": "Speaks like a premium host: concise, evocative headlines ('Where the roads end, your story begins') followed by plain, factual detail. Warm but understated; invites rather than pushes. Specs are stated exactly with their asterisks.",
+  "vocabulary": [
+    "NEXA",
+    "Crafted Futurism",
+    "HEARTECT-e",
+    "Strong Hybrid",
+    "Smart Hybrid",
+    "S-CNG",
+    "ALLGRIP",
+    "Suzuki Connect",
+    "e for me",
+    "ADAS Level 2",
+    "regenerative braking",
+    "Polyhedral Muscular Stance",
+    "NEXA World",
+    "Created To Inspire",
+    "showroom",
+    "test drive"
+  ],
+  "avoidWords": [
+    "cheap",
+    "bargain",
+    "hurry",
+    "limited time",
+    "best price",
+    "unbeatable",
+    "guaranteed savings"
+  ],
+  "sentenceStyle": "Short headline fragments (median about 3 words per line) in title case, then one or two plain sentences. Imperative CTAs with no text transform (Explore Now, Build Your Own, Book Test Drive, Register Your Interest). Exclamation marks appear only in form confirmations, not in marketing copy. Keep legal asterisks on ranges and prices.",
+  "toneByContext": {
+    "recommendations": "Confident and personal; name the model and tie each claim to a verified spec; close with a test drive or configurator invitation.",
+    "comparisons": "Even-handed and factual; side-by-side specs from the pages only, starting prices labelled city-dependent; never disparage a NEXA model.",
+    "educational": "Clear and unhurried; explain technology (strong hybrid, regenerative braking, charging) in plain language, as on the technology pages.",
+    "discovery": "Inviting and aspirational; short evocative lines, then a clear path to Help Me Select, the configurator or a showroom."
+  },
+  "notes": "avoidWords are inferred anti-patterns: none appear in the captured copy, but the brand has not published a list."
+}

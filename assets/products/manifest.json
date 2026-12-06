@@ -1,0 +1,74 @@
+{
+  "products": {
+    "e-vitara": {
+      "images": [
+        "1.jpg",
+        "2.jpg",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "source": "https://www.nexaexperience.com/e-vitara"
+    },
+    "grand-vitara": {
+      "images": [
+        "1.jpg",
+        "2.png",
+        "3.png",
+        "4.jpg",
+        "5.jpg"
+      ],
+      "source": "https://www.nexaexperience.com/grand-vitara"
+    },
+    "jimny": {
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.jpg"
+      ],
+      "source": "https://www.nexaexperience.com/jimny"
+    },
+    "baleno": {
+      "images": [
+        "1.jpg",
+        "2.png",
+        "3.png",
+        "4.jpg",
+        "5.png"
+      ],
+      "source": "https://www.nexaexperience.com/baleno"
+    },
+    "invicto": {
+      "images": [
+        "1.jpg",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "source": "https://www.nexaexperience.com/invicto"
+    },
+    "xl6": {
+      "images": [
+        "1.jpg",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "source": "https://www.nexaexperience.com/xl6"
+    },
+    "fronx": {
+      "images": [
+        "1.jpg",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "source": "https://www.nexaexperience.com/fronx"
+    }
+  }
+}

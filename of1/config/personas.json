@@ -1,0 +1,149 @@
+[
+  {
+    "id": "eco-conscious-commuter",
+    "name": "Eco-conscious commuter",
+    "description": "City drivers who weigh running efficiency and emissions: they ask whether to go electric, hybrid or CNG for a daily commute. Matches the 'Eco-Conscious' and 'Urban Commutes' options in Help Me Select.",
+    "keywords": [
+      "eco",
+      "eco-friendly",
+      "electric",
+      "ev",
+      "hybrid",
+      "cng",
+      "charging",
+      "emissions",
+      "commute",
+      "city",
+      "daily drive",
+      "mileage"
+    ],
+    "priorities": [
+      "running efficiency",
+      "charging or refuelling convenience",
+      "range",
+      "low emissions"
+    ],
+    "recommendedProducts": [
+      "e-vitara",
+      "grand-vitara",
+      "baleno"
+    ]
+  },
+  {
+    "id": "family-getaway-buyer",
+    "name": "Family getaway buyer",
+    "description": "Buyers who need space, comfort and safety for family trips and long drives ('Family Getaways', 'Long Drives').",
+    "keywords": [
+      "family",
+      "family car",
+      "road trip",
+      "long drive",
+      "spacious",
+      "seats",
+      "safety",
+      "airbags",
+      "boot space",
+      "comfort",
+      "getaway",
+      "weekend trip"
+    ],
+    "priorities": [
+      "space and seating",
+      "safety features",
+      "comfort on long drives",
+      "fuel range"
+    ],
+    "recommendedProducts": [
+      "grand-vitara",
+      "xl6",
+      "invicto",
+      "e-vitara"
+    ]
+  },
+  {
+    "id": "off-road-adventurer",
+    "name": "Off-road adventurer",
+    "description": "Drivers who want a capable 4x4 for rough terrain ('Off-road Adventures').",
+    "keywords": [
+      "off road",
+      "offroad",
+      "4x4",
+      "4wd",
+      "adventure",
+      "terrain",
+      "trail",
+      "mountain",
+      "rugged",
+      "ground clearance",
+      "allgrip",
+      "hills"
+    ],
+    "priorities": [
+      "4WD capability",
+      "ground clearance",
+      "robust chassis"
+    ],
+    "recommendedProducts": [
+      "jimny",
+      "grand-vitara"
+    ]
+  },
+  {
+    "id": "luxury-enthusiast",
+    "name": "Luxury enthusiast",
+    "description": "Buyers drawn to premium comfort and features ('Luxury Enthusiast', 'Business Professional').",
+    "keywords": [
+      "luxury",
+      "premium",
+      "sunroof",
+      "ventilated seats",
+      "ambient lighting",
+      "captain seats",
+      "flagship",
+      "executive",
+      "business",
+      "chauffeur",
+      "refined",
+      "plush"
+    ],
+    "priorities": [
+      "cabin comfort",
+      "premium features",
+      "refinement"
+    ],
+    "recommendedProducts": [
+      "invicto",
+      "e-vitara",
+      "grand-vitara"
+    ]
+  },
+  {
+    "id": "performance-seeker",
+    "name": "Performance seeker",
+    "description": "Drivers who want a sportier feel ('Sports Car Enthusiast').",
+    "keywords": [
+      "sporty",
+      "performance",
+      "turbo",
+      "boosterjet",
+      "fast",
+      "paddle shifters",
+      "torque",
+      "power",
+      "sports",
+      "fun to drive",
+      "acceleration",
+      "thrill"
+    ],
+    "priorities": [
+      "engine power and torque",
+      "driving engagement",
+      "technology"
+    ],
+    "recommendedProducts": [
+      "fronx",
+      "e-vitara",
+      "jimny"
+    ]
+  }
+]

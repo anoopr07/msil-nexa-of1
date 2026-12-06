@@ -1,0 +1,202 @@
+[
+  {
+    "id": "electric-ownership",
+    "name": "Going electric",
+    "description": "Understanding range, charging at home and on the road, and ownership of an electric SUV.",
+    "keywords": [
+      "electric",
+      "ev",
+      "charging",
+      "range",
+      "battery",
+      "home charger",
+      "fast charger",
+      "dc charging",
+      "how long to charge",
+      "e vitara",
+      "zero emission"
+    ],
+    "recommendedProducts": [
+      "e-vitara"
+    ],
+    "relatedPersonas": [
+      "eco-conscious-commuter"
+    ]
+  },
+  {
+    "id": "hybrid-vs-electric",
+    "name": "Hybrid vs electric SUV",
+    "description": "Comparing a hybrid SUV that needs no plug with an electric SUV that charges, on range, refuelling, performance and price.",
+    "keywords": [
+      "hybrid vs electric",
+      "electric vs hybrid",
+      "ev vs hybrid",
+      "e vitara vs grand vitara",
+      "grand vitara vs e vitara",
+      "should i buy an ev",
+      "suv vs electric",
+      "compare",
+      "which is better",
+      "strong hybrid vs ev"
+    ],
+    "recommendedProducts": [
+      "e-vitara",
+      "grand-vitara",
+      "invicto"
+    ],
+    "relatedPersonas": [
+      "eco-conscious-commuter",
+      "family-getaway-buyer"
+    ]
+  },
+  {
+    "id": "urban-commute",
+    "name": "Daily city commute",
+    "description": "Everyday city driving where efficiency, size and ease matter.",
+    "keywords": [
+      "city",
+      "commute",
+      "daily",
+      "traffic",
+      "urban",
+      "office",
+      "compact",
+      "parking",
+      "city drive",
+      "everyday"
+    ],
+    "recommendedProducts": [
+      "baleno",
+      "fronx",
+      "e-vitara"
+    ],
+    "relatedPersonas": [
+      "eco-conscious-commuter",
+      "performance-seeker"
+    ]
+  },
+  {
+    "id": "fuel-efficiency",
+    "name": "Fuel efficiency and CNG",
+    "description": "Getting the most distance per fill with petrol, S-CNG or hybrid.",
+    "keywords": [
+      "mileage",
+      "fuel efficient",
+      "fuel efficiency",
+      "km/l",
+      "cng",
+      "s-cng",
+      "km/kg",
+      "running cost",
+      "economy",
+      "petrol mileage"
+    ],
+    "recommendedProducts": [
+      "baleno",
+      "grand-vitara",
+      "xl6"
+    ],
+    "relatedPersonas": [
+      "eco-conscious-commuter"
+    ]
+  },
+  {
+    "id": "long-drive",
+    "name": "Long drives",
+    "description": "Comfortable, efficient highway and road-trip driving.",
+    "keywords": [
+      "long drive",
+      "highway",
+      "road trip",
+      "touring",
+      "long distance",
+      "range",
+      "1200 km",
+      "cruise control",
+      "comfort",
+      "weekend drive"
+    ],
+    "recommendedProducts": [
+      "grand-vitara",
+      "invicto",
+      "e-vitara"
+    ],
+    "relatedPersonas": [
+      "family-getaway-buyer"
+    ]
+  },
+  {
+    "id": "family-road-trip",
+    "name": "Family road trips",
+    "description": "Moving a family with luggage in comfort and safety.",
+    "keywords": [
+      "family",
+      "kids",
+      "six seater",
+      "7 seater",
+      "boot space",
+      "luggage",
+      "airbags",
+      "safety",
+      "mpv",
+      "spacious"
+    ],
+    "recommendedProducts": [
+      "xl6",
+      "invicto",
+      "grand-vitara"
+    ],
+    "relatedPersonas": [
+      "family-getaway-buyer"
+    ]
+  },
+  {
+    "id": "off-road-adventure",
+    "name": "Off-road adventure",
+    "description": "Rough terrain, trails and mountains.",
+    "keywords": [
+      "off road",
+      "offroad",
+      "4x4",
+      "trail",
+      "mountain",
+      "terrain",
+      "adventure",
+      "ground clearance",
+      "allgrip",
+      "camping"
+    ],
+    "recommendedProducts": [
+      "jimny",
+      "grand-vitara"
+    ],
+    "relatedPersonas": [
+      "off-road-adventurer"
+    ]
+  },
+  {
+    "id": "luxury-comfort",
+    "name": "Luxury and comfort",
+    "description": "Premium cabins and comfort features.",
+    "keywords": [
+      "luxury",
+      "premium",
+      "comfort",
+      "sunroof",
+      "ventilated seats",
+      "captain seats",
+      "ambient lighting",
+      "refined",
+      "executive",
+      "plush"
+    ],
+    "recommendedProducts": [
+      "invicto",
+      "e-vitara",
+      "grand-vitara"
+    ],
+    "relatedPersonas": [
+      "luxury-enthusiast"
+    ]
+  }
+]

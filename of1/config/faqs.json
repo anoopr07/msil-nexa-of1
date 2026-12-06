@@ -1,0 +1,169 @@
+[
+  {
+    "id": "e-vitara-0",
+    "question": "What makes the e VITARA stand out as an electric car?",
+    "answer": "The e VITARA isn’t just another electric car it’s the SUV eBorn. Built on our revolutionary HEARTECT-e Pure Electric platform, it brings together a High Capacity Battery of 120 lithium-ion cells, an impressive driving range of 543 kms*, and ADAS Level-2 with 15+ intelligent safety features.",
+    "relatedProducts": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "e-vitara-1",
+    "question": "What are the charging options available with the e VITARA?",
+    "answer": "You can conveniently charge it at home using a standard AC outlet overnight, or you can opt for fast DC charging stations for a quick recharge during longer trips. The vehicle also comes with a portable charger for added flexibility, and through the e for me app, you can locate and reserve charging slots at nearby stations.",
+    "relatedProducts": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "e-vitara-2",
+    "question": "What is the driving range of the e VITARA when fully charged?",
+    "answer": "When fully charged, e VITARA can drive 543kms. The 543 km figure is ARAI certified for the 61 kWh variant and may vary with driving style, road conditions and other factors.",
+    "relatedProducts": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "e-vitara-3",
+    "question": "What are the kind of driving modes for the e VITARA?",
+    "answer": "Three driving modes: Eco, Normal and Sport. Additionally, there’s a Snow mode that helps in driving on snowy or slippery surfaces.",
+    "relatedProducts": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "e-vitara-4",
+    "question": "What safety features are available in Maruti Suzuki e VITARA?",
+    "answer": "It includes six airbags and an additional driver knee airbag, an Electronic Stability Program (ESP), and ADAS Level 2 with 15 plus features like Lane Departure Warning, Adaptive Cruise Control, High Beam Assist and Adaptive Emergency Braking.",
+    "relatedProducts": [
+      "e-vitara"
+    ],
+    "category": "electric"
+  },
+  {
+    "id": "gv-mileage",
+    "question": "What is the mileage of NEXA Grand Vitara?",
+    "answer": "Grand Vitara's mileage varies by variant. The strong-hybrid e-CVT variants claim the highest mileage at 27.97 kmpl. Grand Vitara Smart hybrid’s mileage ranges from 19.38 to 21.11 kmpl, while the Grand Vitara CNG’s mileage is 26.6 km/kg.",
+    "relatedProducts": [
+      "grand-vitara"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "gv-electric-mode",
+    "question": "Can the NEXA Grand Vitara variants be driven in full electric mode?",
+    "answer": "Grand Vitara strong hybrid variants Alpha+, Zeta+ can be driven in full electric mode. The electric motor can power the vehicle on its own for a distance. Grand Vitara smart hybrid variants Alpha, Alpha AT, Zeta, Zeta AT, Delta, Delta AT and Grand Vitara Sigma use idle start and stop technology.",
+    "relatedProducts": [
+      "grand-vitara"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "gv-boot",
+    "question": "How much boot space does the Grand Vitara provide?",
+    "answer": "Grand Vitara is five-seater SUV with a boot space of 265 to 373 litres for extra comfort.",
+    "relatedProducts": [
+      "grand-vitara"
+    ],
+    "category": "space"
+  },
+  {
+    "id": "gv-ground-clearance",
+    "question": "What is the Grand Vitara ground clearance?",
+    "answer": "The Grand Vitara ground clearance is 210 mm, designed to handle varied road conditions confidently, providing a good balance of underbody protection and stability for urban commuting and light off-road driving.",
+    "relatedProducts": [
+      "grand-vitara"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "sh-need-charging",
+    "question": "Does a strong hybrid car need charging?",
+    "answer": "No external charging is required. The self-charging battery ensures effortless and worry-free ownership.",
+    "relatedProducts": [
+      "grand-vitara",
+      "invicto"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "sh-what-is",
+    "question": "What is a strong hybrid car?",
+    "answer": "A strong hybrid car has a Dual Powertrain, combining a petrol engine and an electric motor. It can run on electric power independently or use both together, delivering higher efficiency and a smoother, quieter drive.",
+    "relatedProducts": [
+      "grand-vitara",
+      "invicto"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "sh-mild-vs-strong",
+    "question": "What is the difference between a mild hybrid and a strong hybrid?",
+    "answer": "A mild hybrid only assists the petrol engine and cannot drive the vehicle on electric power alone. A strong hybrid, on the other hand, can operate in electric-only mode and intelligently switch between power sources as needed.",
+    "relatedProducts": [
+      "grand-vitara",
+      "invicto"
+    ],
+    "category": "hybrid"
+  },
+  {
+    "id": "jimny-mileage",
+    "question": "What is the mileage of Jimny?",
+    "answer": "Jimny ZETA MT and Jimny ALPHA MT both give a mileage of 16.94 km/l. Jimny’s automatic transmission variants ZETA AT and ALPHA AT deliver a mileage of 16.39 km/l.",
+    "relatedProducts": [
+      "jimny"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "jimny-ground-clearance",
+    "question": "What is the ground clearance of Jimny?",
+    "answer": "Jimny boasts of 210 mm between its floor and the road below which helps in driving smoothly even in off-road conditions without scraping issues.",
+    "relatedProducts": [
+      "jimny"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "jimny-boot",
+    "question": "How much boot space does the Jimny provide?",
+    "answer": "The boot space in Jimny is 332 L with the rear seats folded.",
+    "relatedProducts": [
+      "jimny"
+    ],
+    "category": "space"
+  },
+  {
+    "id": "jimny-reliable",
+    "question": "How is the Jimny reliable even in the toughest of terrains?",
+    "answer": "Jimny boasts of the globally renowned & proven ALLGRIP PRO tech, sturdy chassis and intuitive controls. Jimny’s design concept is ‘Designed for Purity Of Function’.",
+    "relatedProducts": [
+      "jimny"
+    ],
+    "category": "capability"
+  },
+  {
+    "id": "suv-vs-muv",
+    "question": "Difference between SUV vs MUV?",
+    "answer": "SUVs are designed with a higher ride height, bold styling, and the capability to handle varied road and terrain conditions. MUVs are built to prioritise seating capacity, spacious interiors, and passenger comfort, and are well suited for families.",
+    "relatedProducts": [
+      "grand-vitara",
+      "invicto",
+      "xl6"
+    ],
+    "category": "buying"
+  },
+  {
+    "id": "baleno-petrol-cng",
+    "question": "Does The Stunning New Baleno offer both petrol and S-CNG?",
+    "answer": "Yes. The Stunning New Baleno is available with the all-new Z12E Series Petrol Engine, along with an S-CNG giving you the freedom to choose the drive that suits you best.",
+    "relatedProducts": [
+      "baleno"
+    ],
+    "category": "fuel"
+  }
+]

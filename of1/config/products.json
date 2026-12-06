@@ -1,0 +1,480 @@
+[
+  {
+    "id": "e-vitara",
+    "name": "e VITARA",
+    "category": "SUV (Electric)",
+    "price": 1619000,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply. Lowest variant (Delta); the page does not label the price basis.",
+    "url": "https://www.nexaexperience.com/e-vitara",
+    "description": "The e VITARA is Maruti Suzuki NEXA's electric SUV, described on the site as 'the SUV eBorn'. It is built on the HEARTECT-e pure electric platform with the Crafted Futurism design language and a Polyhedral Muscular Stance. Three variants: Alpha and Zeta with a 61 kWh battery and 543 km* ARAI-certified range, and Delta with a 49 kWh battery and 440 km* range. It seats five, has a long wheelbase, ADAS Level 2 with 15+ features, and charges at home, on fast DC chargers, or via the e for me app.",
+    "features": [
+      "HEARTECT-e pure electric platform",
+      "High capacity battery of 120 lithium-ion cells (operating range -30°C to 60°C)",
+      "ADAS Level 2 with 15+ features",
+      "Six airbags plus driver knee airbag, ESP",
+      "Ventilated front seats and 10-way power driver seat",
+      "Sliding and reclining 40:20:40 rear seats",
+      "Fixed-glass sunroof",
+      "10.1\" infotainment plus 10.25\" multi-information display",
+      "Drive modes Eco, Normal, Sport plus Snow mode switch",
+      "Multi-level regenerative braking",
+      "Suzuki Connect with scheduled charging and charger navigation",
+      "Ten colour options"
+    ],
+    "highlights": [
+      "543 km* ARAI range on the 61 kWh variants (440 km* on Delta)",
+      "DC fast charging 10-80% in 45 minutes",
+      "Home Charger, Fast Charger, e for me app and Service on Wheels",
+      "3 year / 1,00,000 km standard warranty, extendable on payment"
+    ],
+    "specs": {
+      "variants": {
+        "Alpha": {
+          "batteryKWh": 61,
+          "rangeKm": 543,
+          "startingPriceINR": 2021000,
+          "powerKW": 128
+        },
+        "Zeta": {
+          "batteryKWh": 61,
+          "rangeKm": 543,
+          "startingPriceINR": 1794000,
+          "powerKW": 128
+        },
+        "Delta": {
+          "batteryKWh": 49,
+          "rangeKm": 440,
+          "startingPriceINR": 1619000,
+          "powerKW": 105.8
+        }
+      },
+      "torqueNm": 193,
+      "drive": "Single-speed electric 2WD",
+      "lengthMm": 4275,
+      "widthMm": 1800,
+      "heightMm": 1640,
+      "wheelbaseMm": 2700,
+      "seats": 5,
+      "acCharging": "7.4 kW 10-100%: about 9.0 h (61 kWh), about 6.5 h (49 kWh)",
+      "dcCharging": "10-80% in 45 min",
+      "wheels": "225/55 R18 alloys"
+    },
+    "unverified": [
+      "ground clearance",
+      "boot capacity",
+      "real-world range or kWh/100 km",
+      "battery warranty",
+      "price basis (ex-showroom or on-road)"
+    ],
+    "persona": "eco-conscious-commuter",
+    "useCase": "electric-ownership",
+    "keywords": [
+      "e vitara",
+      "evitara",
+      "electric suv",
+      "electric car",
+      "ev",
+      "electric vehicle",
+      "battery",
+      "range",
+      "charging",
+      "home charger",
+      "fast charger",
+      "zero emission"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/e-vitara/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/e-vitara/2.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/e-vitara/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/e-vitara/4.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/e-vitara/5.png"
+    ]
+  },
+  {
+    "id": "grand-vitara",
+    "name": "Grand Vitara",
+    "category": "SUV (Strong Hybrid, Smart Hybrid, S-CNG, 4x4)",
+    "price": 1076500,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply.",
+    "url": "https://www.nexaexperience.com/grand-vitara",
+    "description": "The Grand Vitara is NEXA's premium SUV, billed as the 'Expression of Style and Elegance', offered with three powertrain stories: Strong Hybrid (can run in pure electric, petrol-only or hybrid mode; 27.97 km/l*), petrol/Smart Hybrid (20.58 to 21.11 km/l*) and S-CNG (26.6 km/kg*), plus ALLGRIP SELECT 4x4 on Alpha and Alpha (O). Ex-showroom prices run from ₹10.77 lakh to ₹19.77 lakh (Delhi). The site says the Strong Hybrid can travel over 1,200 km on a single tank.",
+    "features": [
+      "Strong Hybrid with EV mode and e-CVT",
+      "ALLGRIP SELECT 4x4 with Auto, Sport, Snow and Lock modes",
+      "Head Up Display",
+      "Smart Play Pro+ 22.86 cm touchscreen with wireless connectivity",
+      "Panoramic sunroof with dual sliding mechanism",
+      "6 airbags as standard",
+      "360 view camera, Hill-Descent Control, Hill-Hold Assist",
+      "Tyre Pressure Monitoring System, Electronic Parking Brake",
+      "Suzuki Connect with 40+ features and a free 3 year subscription",
+      "Paddle shifters"
+    ],
+    "highlights": [
+      "Strong Hybrid 27.97 km/l* with no external charging needed",
+      "Over 1,200 km on a single tank (Strong Hybrid, per the site)",
+      "Ground clearance 210 mm",
+      "Boot space 265 to 373 litres"
+    ],
+    "specs": {
+      "exShowroomLakh": "10.77 to 19.77 (Delhi)",
+      "strongHybridCardsFromINR": 1668300,
+      "mileage": {
+        "strongHybrid": "27.97 km/l*",
+        "smartHybridPetrol": "20.58 km/l (AT), 21.11 km/l (MT)*",
+        "sCNG": "26.6 km/kg*"
+      },
+      "engines": "1490 cc strong hybrid, 1462 cc petrol/CNG",
+      "strongHybridPowerKW": 68,
+      "lengthMm": 4345,
+      "widthMm": 1795,
+      "heightMm": 1645,
+      "wheelbaseMm": 2600,
+      "seats": 5,
+      "fuelTankL": 45,
+      "turningRadiusM": 5.4,
+      "groundClearanceMm": 210,
+      "bootL": "265 to 373"
+    },
+    "unverified": [
+      "whether any Strong Hybrid variant has 4x4",
+      "the unlabelled 19.20 km/l figure on one 1462 cc automatic card"
+    ],
+    "persona": "family-getaway-buyer",
+    "useCase": "long-drive",
+    "keywords": [
+      "grand vitara",
+      "strong hybrid",
+      "hybrid suv",
+      "suv",
+      "hybrid",
+      "mileage",
+      "fuel efficiency",
+      "allgrip",
+      "4x4",
+      "long drive",
+      "panoramic sunroof",
+      "head up display"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/grand-vitara/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/grand-vitara/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/grand-vitara/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/grand-vitara/4.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/grand-vitara/5.jpg"
+    ]
+  },
+  {
+    "id": "jimny",
+    "name": "Jimny",
+    "category": "SUV (Off-road, Petrol 4x4)",
+    "price": 1269000,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply. The SUV FAQ page quotes about ₹12,31,500 for Jimny; the model price page and navigation show ₹12,69,000.",
+    "url": "https://www.nexaexperience.com/jimny",
+    "description": "The Jimny is NEXA's off-road specialist: 'Where the roads end, your story begins'. It has a 1.5 L K15B petrol engine (104.8 PS, 134.2 Nm), ALLGRIP PRO 4WD with a low-range transfer gear, a ladder frame chassis and 3-link rigid axle suspension. Variants are Zeta and Alpha in 4-speed automatic or 5-speed manual. Ground clearance is 210 mm. It seats four with a 332 L boot (rear seats folded, per the FAQ).",
+    "features": [
+      "ALLGRIP PRO 4WD with low range (2H / 4H / 4L)",
+      "Ladder frame chassis",
+      "3-link rigid axle suspension",
+      "1.5 L K15B engine, 104.8 PS @ 6000 rpm, 134.2 Nm @ 4000 rpm",
+      "Brake Limited Slip Differential",
+      "Hill Hold Assist and Hill Descent Control",
+      "6 airbags across all variants",
+      "Automatic climate control and touchscreen infotainment",
+      "Seven colour options"
+    ],
+    "highlights": [
+      "Ground clearance 210 mm",
+      "16.94 km/l* (manual), 16.39 km/l* (automatic)",
+      "Ex-showroom ₹12.69 to ₹14.77 lakh (Delhi)"
+    ],
+    "specs": {
+      "exShowroomLakh": "12.69 to 14.77 (Delhi)",
+      "variants": [
+        "Zeta MT",
+        "Alpha MT",
+        "Zeta AT",
+        "Alpha AT"
+      ],
+      "mileage": "16.94 km/l (MT), 16.39 km/l (AT)*",
+      "fuelTankL": 40,
+      "lengthMm": 3985,
+      "widthMm": 1645,
+      "heightMm": 1720,
+      "wheelbaseMm": 2590,
+      "seats": 4,
+      "bootL": 332,
+      "turningRadiusM": 5.7,
+      "groundClearanceMm": 210,
+      "transmission": "5MT or 4AT"
+    },
+    "unverified": [],
+    "persona": "off-road-adventurer",
+    "useCase": "off-road-adventure",
+    "keywords": [
+      "jimny",
+      "off road",
+      "offroad",
+      "4x4",
+      "4wd",
+      "allgrip pro",
+      "adventure",
+      "rugged",
+      "trail",
+      "terrain",
+      "ladder frame",
+      "ground clearance"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/jimny/1.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/jimny/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/jimny/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/jimny/4.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/jimny/5.jpg"
+    ]
+  },
+  {
+    "id": "fronx",
+    "name": "FRONX",
+    "category": "SUV (Compact crossover)",
+    "price": 694900,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply. The SUV FAQ page quotes ₹6,84,900; the navigation shows ₹6,94,900.",
+    "url": "https://www.nexaexperience.com/fronx",
+    "description": "The FRONX is NEXA's compact crossover ('Thrill has a new shape'). Engines: 1.0 L K-Series Turbo Boosterjet (73.6 kW / 100.06 PS, 147.6 Nm), 1.2 L K-Series Dual Jet Dual VVT with Smart Hybrid, and S-CNG. Features include a Head Up Display, 22.86 cm SmartPlay Pro+ with Surround Sense by ARKAMYS, wireless charging, a 360 degree camera and paddle shifters on the 6-speed automatic. Ex-showroom ₹6.95 to ₹12.08 lakh (Delhi).",
+    "features": [
+      "1.0 L Turbo Boosterjet engine",
+      "1.2 L Dual Jet Dual VVT engine with Smart Hybrid",
+      "S-CNG option",
+      "6-speed automatic with paddle shifters, Auto Gear Shift",
+      "Head Up Display",
+      "SmartPlay Pro+ 22.86 cm with Surround Sense by ARKAMYS",
+      "Wireless charging dock",
+      "360 degree view camera",
+      "Cruise control"
+    ],
+    "highlights": [
+      "Turbo Boosterjet 100.06 PS, 147.6 Nm",
+      "Boot space 308 L"
+    ],
+    "specs": {
+      "exShowroomLakh": "6.95 to 12.08 (Delhi)",
+      "lengthMm": 3995,
+      "widthMm": 1765,
+      "heightMm": 1550,
+      "wheelbaseMm": 2520,
+      "seats": 5,
+      "bootL": 308,
+      "fuelTankL": 37,
+      "turningRadiusM": 4.9
+    },
+    "unverified": [
+      "mileage figures",
+      "ground clearance"
+    ],
+    "persona": "performance-seeker",
+    "useCase": "urban-commute",
+    "keywords": [
+      "fronx",
+      "compact suv",
+      "crossover",
+      "turbo",
+      "boosterjet",
+      "sporty",
+      "paddle shifters",
+      "head up display",
+      "city suv",
+      "affordable suv"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/fronx/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/fronx/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/fronx/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/fronx/4.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/fronx/5.png"
+    ]
+  },
+  {
+    "id": "baleno",
+    "name": "Baleno",
+    "category": "Hatchback",
+    "price": 598900,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply.",
+    "url": "https://www.nexaexperience.com/baleno",
+    "description": "The Baleno is NEXA's hatchback, 'A Glam Expression of Contemporary Design', with the all-new Z12E series 1197 cc petrol engine and an S-CNG option (34.47 km/kg*). Petrol mileage is 23.80 km/l* (manual) and 24.77 km/l* (AGS). Alpha (O) variants add ADAS L2; ventilated front seats and a wireless charging dock with active cooling are listed. Ex-showroom ₹5.99 to ₹9.99 lakh (Delhi).",
+    "features": [
+      "Z12E 1197 cc petrol engine (61 kW / 82.93 PS, 112.4 Nm)",
+      "S-CNG with dual ECU and intelligent injection",
+      "5-speed Auto Gear Shift (AGS)",
+      "ADAS L2 on Alpha (O)",
+      "Front ventilated seats",
+      "Wireless charging dock with active cooling",
+      "Signature NEXwave grille",
+      "Automatic climate control"
+    ],
+    "highlights": [
+      "34.47 km/kg* (S-CNG)",
+      "24.77 km/l* (AGS), 23.80 km/l* (MT)",
+      "Boot space 318 L on petrol"
+    ],
+    "specs": {
+      "exShowroomLakh": "5.99 to 9.99 (Delhi)",
+      "lengthMm": 3990,
+      "widthMm": 1745,
+      "heightMm": 1530,
+      "wheelbaseMm": 2520,
+      "seats": 5,
+      "bootL": 318,
+      "fuelTankL": 37,
+      "turningRadiusM": 4.85
+    },
+    "unverified": [
+      "ground clearance"
+    ],
+    "persona": "eco-conscious-commuter",
+    "useCase": "fuel-efficiency",
+    "keywords": [
+      "baleno",
+      "hatchback",
+      "s-cng",
+      "cng",
+      "mileage",
+      "fuel efficient",
+      "city car",
+      "first car",
+      "affordable",
+      "ags",
+      "ventilated seats"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/baleno/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/baleno/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/baleno/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/baleno/4.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/baleno/5.png"
+    ]
+  },
+  {
+    "id": "xl6",
+    "name": "XL6",
+    "category": "MPV",
+    "price": 1167300,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply.",
+    "url": "https://www.nexaexperience.com/xl6",
+    "description": "The XL6 is NEXA's six-seat MPV ('Step into the world of luxury and pure indulgence'). It has the K-series 1.5 L Dual Jet Dual VVT engine with Progressive Smart Hybrid and an S-CNG variant in Zeta. Mileage is 20.27 km/l* (AT) and 20.97 km/l* (MT). Features include SmartPlay Pro, cruise control, a 360-degree view camera, steering-mounted paddle shifters and 6 airbags as standard. Ex-showroom ₹11.67 to ₹14.73 lakh (Delhi).",
+    "features": [
+      "1.5 L Dual Jet Dual VVT engine with Smart Hybrid",
+      "K15C S-CNG engine in Zeta",
+      "SmartPlay Pro 17.78 cm touchscreen",
+      "Cruise control",
+      "360-degree view camera",
+      "HEARTECT platform",
+      "6 airbags as standard",
+      "Steering-mounted paddle shifters with 6-speed automatic"
+    ],
+    "highlights": [
+      "Six seats",
+      "20.97 km/l* (MT), 20.27 km/l* (AT)"
+    ],
+    "specs": {
+      "exShowroomLakh": "11.67 to 14.73 (Delhi)",
+      "lengthMm": 4485,
+      "widthMm": 1775,
+      "heightMm": 1745,
+      "wheelbaseMm": 2740,
+      "seats": 6,
+      "fuelTankL": 45,
+      "turningRadiusM": 5.2
+    },
+    "unverified": [
+      "boot space",
+      "ground clearance"
+    ],
+    "persona": "family-getaway-buyer",
+    "useCase": "family-road-trip",
+    "keywords": [
+      "xl6",
+      "mpv",
+      "6 seater",
+      "six seater",
+      "family car",
+      "smart hybrid",
+      "cng",
+      "spacious",
+      "captain seats",
+      "road trip"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/xl6/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/xl6/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/xl6/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/xl6/4.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/xl6/5.png"
+    ]
+  },
+  {
+    "id": "invicto",
+    "name": "Invicto",
+    "category": "MPV (Strong Hybrid)",
+    "price": 2527400,
+    "currency": "INR",
+    "priceNote": "Starting price; varies by city (Delhi shown). Prices prevailing at the time of invoice apply.",
+    "url": "https://www.nexaexperience.com/invicto",
+    "description": "The Invicto is NEXA's flagship MPV ('Welcome to the League of Extraordinary'), with a 2.0 L (1987 cc) Intelligent Electric Hybrid powertrain and e-CVT delivering 22.16 km/l*. Seating is 7 or 8. It offers a panoramic sunroof with ambient lights, 8-way power driver seat with memory, rear AC vents, paddle shifters and regenerative braking. Ex-showroom ₹25.27 to ₹29.05 lakh (Delhi).",
+    "features": [
+      "2.0 L Strong Hybrid with e-CVT, 112 kW, 188 Nm",
+      "Panoramic sunroof with ambient lights",
+      "8-way power driver seat with memory",
+      "Rear auto AC",
+      "EV mode and Energy Flow Monitor",
+      "SmartPlay Magnum+ with Apple CarPlay and Android Auto",
+      "Paddle shifters",
+      "Regenerative braking"
+    ],
+    "highlights": [
+      "22.16 km/l*",
+      "7 or 8 seats",
+      "Wheelbase 2850 mm"
+    ],
+    "specs": {
+      "exShowroomLakh": "25.27 to 29.05 (Delhi)",
+      "lengthMm": 4755,
+      "widthMm": 1850,
+      "heightMm": 1790,
+      "wheelbaseMm": 2850,
+      "seats": "7 or 8",
+      "fuelTankL": 52
+    },
+    "unverified": [
+      "boot space",
+      "ground clearance"
+    ],
+    "persona": "luxury-enthusiast",
+    "useCase": "luxury-comfort",
+    "keywords": [
+      "invicto",
+      "luxury mpv",
+      "7 seater",
+      "seven seater",
+      "8 seater",
+      "strong hybrid",
+      "premium",
+      "chauffeur",
+      "captain seats",
+      "big family",
+      "sunroof"
+    ],
+    "images": [
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/invicto/1.jpg",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/invicto/2.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/invicto/3.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/invicto/4.png",
+      "https://main--msil-nexa-of1--anoopr07.aem.page/assets/products/invicto/5.png"
+    ]
+  }
+]
