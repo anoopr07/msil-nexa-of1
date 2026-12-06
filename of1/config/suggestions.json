@@ -1,0 +1,67 @@
+{
+  "title": "Find Your Perfect NEXA",
+  "subtitle": "Tell us how you drive. We will shortlist the car, the powertrain and the next step.",
+  "placeholder": "Try: electric or hybrid SUV for my city commute",
+  "suggestions": [
+    {
+      "type": "explore",
+      "label": "e VITARA vs Grand Vitara",
+      "query": "Compare the e VITARA electric SUV with the Grand Vitara Strong Hybrid"
+    },
+    {
+      "type": "explore",
+      "label": "Electric or hybrid SUV?",
+      "query": "Should I buy an electric SUV or a hybrid SUV for my daily commute?"
+    },
+    {
+      "type": "explore",
+      "label": "Tell me about the e VITARA",
+      "query": "Tell me about the e VITARA: range, charging, battery and safety"
+    },
+    {
+      "type": "explore",
+      "label": "How long does the e VITARA charge?",
+      "query": "How long does the e VITARA take to charge at home and on a fast charger?"
+    },
+    {
+      "type": "explore",
+      "label": "Best SUV for family trips",
+      "query": "What is the best NEXA SUV for family road trips and long drives?"
+    },
+    {
+      "type": "explore",
+      "label": "Best NEXA SUV for off-roading",
+      "query": "Which NEXA SUV is best for off-roading and rough terrain?"
+    },
+    {
+      "type": "explore",
+      "label": "NEXA cars under 15 lakhs",
+      "query": "Show me NEXA cars under 15 lakhs"
+    },
+    {
+      "type": "explore",
+      "label": "S-CNG cars under 10 lakhs",
+      "query": "Show me S-CNG cars under 10 lakhs"
+    },
+    {
+      "type": "explore",
+      "label": "Show me NEXA SUVs",
+      "query": "Show me all NEXA SUVs and what makes each one different"
+    },
+    {
+      "type": "explore",
+      "label": "What is a strong hybrid?",
+      "query": "What is a strong hybrid and does it need charging?"
+    },
+    {
+      "type": "explore",
+      "label": "Book a test drive",
+      "query": "I want to book a test drive, which car should I try first?"
+    },
+    {
+      "type": "explore",
+      "label": "Help me choose a car",
+      "query": "Help me choose between the NEXA models for my lifestyle"
+    }
+  ]
+}
