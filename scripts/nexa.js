@@ -29,7 +29,7 @@ export function el(tag, cls, ...kids) {
 }
 
 /** Image element from a URL string */
-export function imgFrom(url, alt = '', cls = '', eager = false) {
+export function imgFrom(url, alt = '', cls = '', eager = true) {
   if (!url) return null;
   const i = document.createElement('img');
   i.src = url;

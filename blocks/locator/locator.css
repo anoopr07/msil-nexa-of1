@@ -1,5 +1,5 @@
 .locator { position: relative; min-height: 858px; background: var(--color-ink); }
-.locator .lo-left { position: absolute; left: var(--pad); top: 80px; width: 40%; }
+.locator .lo-left { position: absolute; left: var(--pad); top: 80px; }
 .locator h2 { font-size: var(--heading-font-size-xxl); letter-spacing: 1.28px; }
 .locator .lo-left > p { margin-top: 48px; font-size: 18px; font-weight: 300; }
 .locator .lo-cta { margin-top: 48px; }

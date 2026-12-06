@@ -34,4 +34,3 @@ header nav .nav-tools svg { width: 166px; height: 19px; display: block; }
   header nav .nav-tools svg { width: 110px; }
 }
 
-body { padding-top: var(--nav-height); }

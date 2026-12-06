@@ -11,7 +11,7 @@ export default function decorate(block) {
     if (cellText(sub)) body.append(el('p', 'mc-sub', cellText(sub)));
     if (cellText(desc)) body.append(el('p', '', cellText(desc)));
     if (list && list.querySelector('li')) body.append(el('ul', '', ...[...list.querySelectorAll('li')].map((li) => el('li', '', cellText(li)))));
-    return el('div', 'mc-card', imgFrom(cellText(im), cellText(t)), body);
+    return el('div', 'mc-card', imgFrom(cellText(im), cellText(t), '', false), body);
   });
   block.replaceChildren(el('h2', '', cellText(title)), el('p', 'mc-lead', cellText(lead)), el('div', 'mc-grid', ...cards));
 }
