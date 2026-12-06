@@ -39,16 +39,25 @@ li{margin-bottom:4px}
 </head>
 <body>
 <div class="wrap">
-<div class="brand">of1 &middot; discovery &middot; revision 2</div>
+<div class="brand">of1 &middot; discovery &middot; revision 3 (decisions applied)</div>
 <h1>Site Discovery: <span>www.nexaexperience.com</span></h1>
-<p class="dim">Maruti Suzuki NEXA, the premium car retail brand in India. Revision 2 adds a model-page scan (/e-vitara, /grand-vitara, /jimny and their /price pages) and a second demo scenario, <b>SUV vs Electric</b>. Everything marked "verified" was read from the live pages; items marked <span class="uv">UNVERIFIED</span> were not found and must not be shown as fact.</p>
+<p class="dim">Maruti Suzuki NEXA, the premium car retail brand in India. Revision 3 records the decisions on revision 2: <b>Scenario A, SUV vs Electric, is chosen and leads with the e VITARA</b>. Everything marked "verified" was read from the live pages; items marked <span class="uv">UNVERIFIED</span> were not found and must not be shown as fact.</p>
+
+<h2>Decisions</h2>
+<div class="card hl"><ol>
+<li><b>Scenario:</b> A, SUV vs Electric. Scenario B is kept below only as an optional note.</li>
+<li><b>Comparison:</b> Grand Vitara Strong Hybrid vs e VITARA (hybrid vs electric is acceptable). Jimny stays a secondary callout; the full-column question was not answered, so it is not treated as decided.</li>
+<li><b>Lead model:</b> e VITARA, the latest model released by Maruti Suzuki.</li>
+<li><b>Prices:</b> use the "starting at" prices as shown on the pages, labelled as starting prices that depend on the city (Delhi is the site default).</li>
+<li><b>Running-cost calculator:</b> out of scope. Removed from the content list, and the running-cost dimension is dropped.</li>
+</ol></div>
 
 <h2>Scenarios at a Glance</h2>
 <div class="grid">
-<div class="card hl"><h3>A &middot; SUV vs Electric <span class="rec">Recommended</span></h3>
+<div class="card hl"><h3>A &middot; SUV vs Electric <span class="rec">Chosen</span></h3>
 <p>A buyer compares a hybrid or petrol SUV (Grand Vitara, with Jimny as the capability option) against the all-electric e VITARA, from Help Me Select to a test drive.</p>
-<p class="dim">Why: requested by the user, the three model pages have verified specs and prices to compare, and the contrast (range, refuelling, running cost, terrain) is concrete and easy to generate content for.</p></div>
-<div class="card"><h3>B &middot; Powertrain-led discovery <span class="opt">Optional</span></h3>
+<p class="dim">Why: requested by the user, the three model pages have verified specs and prices to compare, and the contrast (range, refuelling, performance, terrain) is concrete and easy to generate content for. The demo leads with the e VITARA.</p></div>
+<div class="card"><h3>B &middot; Powertrain-led discovery <span class="opt">Optional note</span></h3>
 <p>The earlier scenario: a buyer unsure whether Strong Hybrid, Smart Hybrid, S-CNG or electric fits their commute, led by the powertrain pages (/strong-hybrid, /smart-hybrid, /cng).</p>
 <p class="dim">Kept as an alternative. It is broader and less data-rich, and it overlaps with A on the hybrid-vs-electric question.</p></div>
 </div>
@@ -120,43 +129,41 @@ li{margin-bottom:4px}
 
 <div class="note"><b>Not found on any of the three pages (UNVERIFIED, do not state in demo content):</b> ground clearance, approach/departure angles, e VITARA real-world range or kWh/100 km efficiency, e VITARA boot capacity, e VITARA off-road capability beyond the 2WD and Snow mode, on-road price or the e VITARA price basis, running cost per km for any model, electricity or petrol price, charging time at a home wall socket other than the AC 7.4 kW figure, e VITARA battery warranty.</div>
 
-<h2>Scenario A: SUV vs Electric <span class="rec">Recommended</span></h2>
+<h2>Scenario A: SUV vs Electric <span class="rec">Chosen</span></h2>
 <div class="grid">
 <div class="card hl"><h3>Persona (fictional, for the demo)</h3>
-<p><b>Rohan, 36, Delhi NCR.</b> Product manager with a family of four. Daily city commute plus a long weekend drive every month. Has a hatchback today, has a place to park at home, is unsure whether to go electric or stay with a hybrid or petrol SUV, and keeps hearing about Jimny from friends who like road trips.</p>
+<p><b>Rohan, 36, Delhi NCR.</b> Product manager with a family of four. Daily city commute plus a long weekend drive every month. Has a hatchback today, has a place to park at home, is drawn to the new e VITARA but unsure whether to go electric or stay with a hybrid SUV such as the Grand Vitara, and keeps hearing about Jimny from friends who like road trips.</p>
 <p class="dim">Persona traits are invented to drive the demo; none are claims about NEXA customers.</p></div>
 <div class="card hl"><h3>Journey</h3>
 <ol>
-<li><b>Home</b>: lands on "Discover Your Perfect Car".</li>
+<li><b>Home</b>: lands on "Discover Your Perfect Car" and the e VITARA promotion.</li>
 <li><b>Help Me Select</b>: answers budget, daily distance, trip pattern, home charging access, terrain.</li>
-<li><b>Generated comparison</b>: Grand Vitara Strong Hybrid vs e VITARA, with Jimny as the "capability" third option.</li>
-<li><b>Model pages</b>: drills into /e-vitara or /grand-vitara.</li>
+<li><b>Generated comparison</b>: e VITARA (lead) vs Grand Vitara Strong Hybrid, with Jimny as a "capability" callout.</li>
+<li><b>Model pages</b>: drills into /e-vitara first, or /grand-vitara.</li>
 <li><b>Convert</b>: Book Test Drive, Build Your Own, Locate Dealer or Register Interest.</li>
 </ol></div>
 </div>
 
 <h3 style="margin-top:24px">Comparison dimensions</h3>
 <table>
-<tr><th>Dimension</th><th>Grand Vitara (Strong Hybrid)</th><th>e VITARA</th><th>Jimny</th></tr>
-<tr><td>Powertrain</td><td>1490 cc petrol strong hybrid, e-CVT</td><td>Single-speed electric 2WD, 61 kWh or 49 kWh</td><td>1.5 L K15B petrol, 4AT or 5MT</td></tr>
-<tr><td>Range and refuelling</td><td>27.97 km/l*; 45 L tank</td><td>543 km* (61 kWh), 440 km* (49 kWh); DC 10-80% in 45 min; AC 7.4 kW 10-100% about 9.0 h / 6.5 h</td><td>16.39 to 16.94 km/l*; 40 L tank</td></tr>
-<tr><td>Performance</td><td>68 kW (92.45 PS) petrol engine; electric assist, EV mode</td><td>128 kW or 105.8 kW; 193 Nm</td><td>104.8 PS; 134.2 Nm</td></tr>
-<tr><td>Terrain capability</td><td>ALLGRIP SELECT 4x4 on Alpha, Alpha (O) petrol variants (not Strong Hybrid)</td><td>2WD; Snow mode; ESP</td><td>ALLGRIP PRO 4WD with low range, ladder frame</td></tr>
-<tr><td>Ownership and charging</td><td>No plug needed: hybrid battery recharges from the engine and braking</td><td>Home Charger, Fast Charger, e for me app, Service on Wheels; 3 yr / 1,00,000 km warranty</td><td>Conventional petrol refuelling</td></tr>
-<tr><td>Price (Delhi)</td><td>Strong Hybrid cards &#8377;16,68,300 to &#8377;19,77,400 (starting at)</td><td>&#8377;16,19,000 to &#8377;20,21,000 (starting at, basis not labelled)</td><td>&#8377;12,69,000 to &#8377;14,77,100 (starting at)</td></tr>
-<tr><td>Space</td><td>5 seats; 4345 mm long</td><td>5 seats; 4275 mm long; wheelbase 2700 mm; sliding and reclining rear seats</td><td>4 seats; 3985 mm long; boot 332 L*</td></tr>
-<tr class="uv"><td>Running cost per km</td><td colspan="3">UNVERIFIED: not on the pages. Generate as a user-input calculator (km per day, electricity tariff, petrol price entered by the visitor), clearly labelled illustrative.</td></tr>
+<tr><th>Dimension</th><th>e VITARA (lead)</th><th>Grand Vitara (Strong Hybrid)</th><th>Jimny (callout)</th></tr>
+<tr><td>Powertrain</td><td>Single-speed electric 2WD, 61 kWh or 49 kWh</td><td>1490 cc petrol strong hybrid, e-CVT</td><td>1.5 L K15B petrol, 4AT or 5MT</td></tr>
+<tr><td>Range and refuelling</td><td>543 km* (61 kWh), 440 km* (49 kWh); DC 10-80% in 45 min; AC 7.4 kW 10-100% about 9.0 h / 6.5 h</td><td>27.97 km/l*; 45 L tank</td><td>16.39 to 16.94 km/l*; 40 L tank</td></tr>
+<tr><td>Performance</td><td>128 kW or 105.8 kW; 193 Nm</td><td>68 kW (92.45 PS) petrol engine; electric assist, EV mode</td><td>104.8 PS; 134.2 Nm</td></tr>
+<tr><td>Terrain capability</td><td>2WD; Snow mode; ESP</td><td>ALLGRIP SELECT 4x4 on Alpha, Alpha (O) petrol variants (not Strong Hybrid)</td><td>ALLGRIP PRO 4WD with low range, ladder frame</td></tr>
+<tr><td>Ownership and charging</td><td>Home Charger, Fast Charger, e for me app, Service on Wheels; 3 yr / 1,00,000 km warranty</td><td>No plug needed: hybrid battery recharges from the engine and braking</td><td>Conventional petrol refuelling</td></tr>
+<tr><td>Starting price (city-dependent; Delhi shown)</td><td>&#8377;16,19,000 to &#8377;20,21,000 (starting at; basis not labelled on the page)</td><td>Strong Hybrid cards &#8377;16,68,300 to &#8377;19,77,400 (starting at)</td><td>&#8377;12,69,000 to &#8377;14,77,100 (starting at)</td></tr>
+<tr><td>Space</td><td>5 seats; 4275 mm long; wheelbase 2700 mm; sliding and reclining rear seats</td><td>5 seats; 4345 mm long</td><td>4 seats; 3985 mm long; boot 332 L*</td></tr>
 </table>
-<p class="dim">Grand Vitara Strong Hybrid specifics (price floor, km/l, power) are matched by the "27.97 km/l" and 1490 cc cards on /grand-vitara/price. The 4x4 variants are listed as a separate powertrain on the page; whether any Strong Hybrid variant has 4x4 is not stated.</p>
+<p class="dim">Running cost is not a dimension: it is not on the pages and the calculator is out of scope. Grand Vitara Strong Hybrid specifics (price floor, km/l, power) are matched by the "27.97 km/l" and 1490 cc cards on /grand-vitara/price. The 4x4 variants are listed as a separate powertrain; whether any Strong Hybrid variant has 4x4 is not stated. Always label prices "starting at" and note that they vary by city.</p>
 
 <h3 style="margin-top:24px">Content to generate for this scenario</h3>
 <div class="grid">
-<div class="card"><h3>1. Comparison page</h3><p>"Electric or hybrid SUV? Grand Vitara vs e VITARA" with a side-by-side table built only from the verified rows above, and a Jimny callout for terrain-first buyers.</p></div>
-<div class="card"><h3>2. Persona-driven recommendation</h3><p>A generated "Best fit for you" card from Help Me Select answers: home charging and mostly city use points to e VITARA; frequent long trips without charging access points to Grand Vitara Strong Hybrid; rough terrain points to Jimny. Each claim is tied to a verified spec.</p></div>
+<div class="card"><h3>1. Comparison page</h3><p>"Electric or hybrid SUV? e VITARA vs Grand Vitara" leading with the e VITARA, with a side-by-side table built only from the verified rows above, starting prices labelled city-dependent, and a Jimny callout for terrain-first buyers.</p></div>
+<div class="card"><h3>2. Persona-driven recommendation</h3><p>A generated "Best fit for you" card from Help Me Select answers: home charging and mostly city use points to e VITARA (the lead recommendation); frequent long trips without charging access points to Grand Vitara Strong Hybrid; rough terrain points to Jimny. Each claim is tied to a verified spec.</p></div>
 <div class="card"><h3>3. Range and refuelling explainer</h3><p>"What 543 km* means in practice" with the AC and DC charging times from the e VITARA spec table, and the no-plug hybrid story for Grand Vitara. No real-world range claims.</p></div>
-<div class="card"><h3>4. Running-cost calculator (dip)</h3><p>Visitor enters km per day, electricity price per kWh and petrol price per litre; calculation uses the verified km/l and the visitor's own inputs. kWh per km is UNVERIFIED, so the EV side needs either a visitor-entered figure or is omitted.</p></div>
-<div class="card"><h3>5. Quick suggestions</h3><ul><li>"Is the e VITARA right for my daily drive?"</li><li>"Grand Vitara Strong Hybrid vs e VITARA"</li><li>"How long does it take to charge the e VITARA?"</li><li>"Which NEXA SUV is best for off-roading?"</li></ul></div>
-<div class="card"><h3>6. CTAs</h3><ul><li>Book a test drive of the model you are leaning towards (/book-a-test-drive, model-prefilled where the site allows).</li><li>Build Your Own (/configurator/e-vitara, /configurator/grand-vitara, /configurator/jimny).</li><li>Locate Dealer (/connect-to-dealer?modelCd=VE for e VITARA).</li><li>Download Brochure, Register Your Interest.</li></ul></div>
+<div class="card"><h3>4. Quick suggestions</h3><ul><li>"Is the e VITARA right for my daily drive?"</li><li>"e VITARA vs Grand Vitara Strong Hybrid"</li><li>"How long does it take to charge the e VITARA?"</li><li>"Which NEXA SUV is best for off-roading?"</li></ul></div>
+<div class="card"><h3>5. CTAs</h3><ul><li>Book a test drive of the model you are leaning towards (/book-a-test-drive, model-prefilled where the site allows).</li><li>Build Your Own (/configurator/e-vitara, /configurator/grand-vitara, /configurator/jimny).</li><li>Locate Dealer (/connect-to-dealer?modelCd=VE for e VITARA).</li><li>Download Brochure, Register Your Interest.</li></ul></div>
 </div>
 
 <h3 style="margin-top:24px">Key pages (Scenario A)</h3>
@@ -164,13 +171,13 @@ li{margin-bottom:4px}
 <tr><th>Page</th><th>Why</th></tr>
 <tr><td><a href="https://www.nexaexperience.com/">/</a></td><td>Entry; "Discover Your Perfect Car" and showroom locator</td></tr>
 <tr><td><a href="https://www.nexaexperience.com/help-me-select">/help-me-select</a></td><td>Inputs for persona-driven recommendation</td></tr>
-<tr><td><a href="https://www.nexaexperience.com/e-vitara">/e-vitara</a></td><td>The electric side; richest feature, charging and FAQ content</td></tr>
+<tr><td><a href="https://www.nexaexperience.com/e-vitara">/e-vitara</a></td><td>Lead model; the electric side, richest feature, charging and FAQ content</td></tr>
 <tr><td><a href="https://www.nexaexperience.com/grand-vitara">/grand-vitara</a></td><td>The hybrid and petrol SUV side; three powertrain stories</td></tr>
 <tr><td><a href="https://www.nexaexperience.com/jimny">/jimny</a></td><td>The capability option; clear contrast on terrain</td></tr>
 <tr><td>/e-vitara/price, /grand-vitara/price, /jimny/price</td><td>Source of verified variants, prices and spec tables (supporting, not reproduced)</td></tr>
 </table>
 
-<h2>Scenario B: Powertrain-led Discovery <span class="opt">Optional</span></h2>
+<h2>Scenario B: Powertrain-led Discovery <span class="opt">Optional note, not chosen</span></h2>
 <div class="grid">
 <div class="card"><h3>Focus</h3><p>Strong Hybrid, Smart Hybrid, S-CNG and electric, from Help Me Select to a model and a test drive.</p></div>
 <div class="card"><h3>Persona</h3><p><b>Aarav, 32, Delhi.</b> Upgrading from a hatchback and unsure which powertrain fits a 60 km/day commute.</p></div>
@@ -192,16 +199,17 @@ li{margin-bottom:4px}
 <tr><td>Strong Hybrid, Smart Hybrid, S-CNG</td><td>Hero, essence, benefits, range, FAQ, register-interest</td><td>hero, columns, cards, accordion, form</td></tr>
 </table>
 
-<h2>Notes, Constraints and Open Questions</h2>
+<h2>Notes, Constraints and Resolved Questions</h2>
 <div class="card"><ul>
 <li>The site already runs on AEM Edge Delivery (martech plugin, AEM assets), so block mapping should be straightforward.</li>
 <li>Model pages carry legal footnotes (ARAI range, ownership and buyback plan, warranty, "prices prevailing at invoice"). Any generated price or range claim should keep the asterisk and the wording.</li>
 <li>Prices are shown with a Delhi default; other cities may differ.</li>
 <li>Configurator, service and dealer locator are app-driven. Reproduce the look only.</li>
-<li><b>Open:</b> is a hybrid-vs-electric comparison acceptable, or must it be strictly petrol SUV vs EV? Should Jimny be a full third column or a callout?</li>
-<li><b>Open:</b> may the demo use "starting at" prices as shown, given the e VITARA price basis is not labelled?</li>
-<li><b>Open:</b> is a visitor-input running-cost calculator in scope, given no running-cost data exists on the pages?</li>
-<li><b>Open:</b> which model should the demo lead with: e VITARA (electric story) or Grand Vitara (the incumbent SUV)?</li>
+<li><b>Resolved:</b> hybrid vs electric (Grand Vitara Strong Hybrid vs e VITARA) is acceptable.</li>
+<li><b>Resolved:</b> "starting at" prices as shown are fine; label them as starting prices that vary by city.</li>
+<li><b>Resolved:</b> the running-cost calculator is out of scope and has been removed.</li>
+<li><b>Resolved:</b> lead with the e VITARA, the latest model released by Maruti Suzuki.</li>
+<li><b>Still open (minor):</b> whether Jimny should be a full comparison column or stay a callout. The default is a callout.</li>
 </ul></div>
 </div>
 </body>
