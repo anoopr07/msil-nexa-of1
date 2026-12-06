@@ -1,0 +1,1930 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright-cli",
+    "fetchedAt": "2026-12-06T08:43:51.018Z",
+    "waitMs": 12000,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "viewport": "default (playwright-cli tab)",
+    "note": "Captured by in-page eval via playwright-cli; the bundled crawl.mjs could not run (no Node playwright module in this runtime)."
+  },
+  "url": "https://www.nexaexperience.com/grand-vitara",
+  "slug": "grand-vitara",
+  "path": "/grand-vitara",
+  "title": "Maruti Suzuki Grand Vitara 2026 – Features, Interior, Exterior, Technology, Performance",
+  "lang": "en",
+  "metaDescription": "Nexa Advanced Grand Vitara, dominates the roads powered by strong hybrid technology. Discover Grand Vitara features, premium design, advanced technology and safety. Starting from 10.77 Lakh *ex-showroom. Book a test drive.",
+  "og": {
+    "title": "Maruti Suzuki Grand Vitara 2026 – Features, Interior, Exterior, Technology, Performance",
+    "description": "Maruti Suzuki NEXA Grand Vitara, a strong hybrid SUV with premium design, advanced technology and safety. Prices start at ₹10.76 lakh*. Book a test drive.",
+    "image": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:af9ad84d-5c1e-4f92-ba30-bf9b0f4cb6a0/as/Nexa-Logo.png?width=2000"
+  },
+  "themeColor": null,
+  "canonical": "https://www.nexaexperience.com/grand-vitara",
+  "heroHeadline": "Panoramic Sunroof",
+  "heroLede": "Experience a work of art with NEXA’s Crafted Futurism Design Language and indulge in refined, sharp exteriors and stylish sophisticated interiors.",
+  "headings": [
+    {
+      "level": 2,
+      "text": "Panoramic Sunroof",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 5606
+    },
+    {
+      "level": 2,
+      "text": "Robust Technology and Intellect",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 7421
+    },
+    {
+      "level": 3,
+      "text": "EV Mode",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 7573
+    },
+    {
+      "level": 3,
+      "text": "Drive Modes",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7629
+    },
+    {
+      "level": 3,
+      "text": "e-CVT",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7681
+    },
+    {
+      "level": 3,
+      "text": "Drive Mode Selector",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7733
+    },
+    {
+      "level": 3,
+      "text": "Head Up Display",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7785
+    },
+    {
+      "level": 3,
+      "text": "Smart Play Pro+ with Wireless Connectivity",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7837
+    },
+    {
+      "level": 3,
+      "text": "Wireless Charging",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7889
+    },
+    {
+      "level": 3,
+      "text": "Paddle Shifters",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7941
+    },
+    {
+      "level": 4,
+      "text": "The EV mode in the Grand Vitara enables a quiet, zero-emission driving experience.",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 7869
+    },
+    {
+      "level": 2,
+      "text": "Dominate with Performance and Power.",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8189
+    },
+    {
+      "level": 3,
+      "text": "Strong Hybrid Technology",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8601
+    },
+    {
+      "level": 3,
+      "text": "ALLGRIP SELECT 4X4",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 8657
+    },
+    {
+      "level": 3,
+      "text": "Smart Hybrid Technology",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 8709
+    },
+    {
+      "level": 4,
+      "text": "It’s Unbelievable, It’s Strong Hybrid.",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8657
+    },
+    {
+      "level": 2,
+      "text": "Grand Vitara Safety Shield",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8957
+    },
+    {
+      "level": 3,
+      "text": "6 Airbags As Standard",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 9161
+    },
+    {
+      "level": 3,
+      "text": "Suzuki TECT Platform",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9217
+    },
+    {
+      "level": 3,
+      "text": "Hill-Descent Control",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9269
+    },
+    {
+      "level": 3,
+      "text": "Hill-Hold Assist",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9321
+    },
+    {
+      "level": 3,
+      "text": "Tyre Pressure Monitoring System",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9373
+    },
+    {
+      "level": 3,
+      "text": "360 View Camera",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9425
+    },
+    {
+      "level": 3,
+      "text": "Electronic Parking Brake",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 9477
+    },
+    {
+      "level": 2,
+      "text": "Customize Your Grand Vitara",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.28px",
+      "lineHeight": "72px",
+      "color": "rgb(24, 23, 26)",
+      "y": 9725
+    },
+    {
+      "level": 2,
+      "text": "Grand Vitara Variants",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "normal",
+      "color": "rgb(24, 23, 26)",
+      "y": 10793
+    },
+    {
+      "level": 3,
+      "text": "Strong Hybrid",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10995
+    },
+    {
+      "level": 4,
+      "text": "Alpha+ (O)| Alpha+| Zeta+ (O)| Zeta+| Delta+",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11040
+    },
+    {
+      "level": 3,
+      "text": "Petrol",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10995
+    },
+    {
+      "level": 4,
+      "text": "Alpha (O)| Alpha| Zeta (O)| Zeta| Delta| Sigma",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11040
+    },
+    {
+      "level": 3,
+      "text": "ALLGRIP SELECT 4X4",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10995
+    },
+    {
+      "level": 4,
+      "text": "Alpha (O)| Alpha",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11040
+    },
+    {
+      "level": 2,
+      "text": "Drive Smart with Suzuki Connect",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11594
+    },
+    {
+      "level": 3,
+      "text": "Smartwatch Connectivity",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11798
+    },
+    {
+      "level": 3,
+      "text": "Remote Operations",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 11854
+    },
+    {
+      "level": 3,
+      "text": "Alexa Remote Capability",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 11906
+    },
+    {
+      "level": 3,
+      "text": "Vehicle Tracking",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 11958
+    },
+    {
+      "level": 3,
+      "text": "Safety & Security Alerts",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 12010
+    },
+    {
+      "level": 3,
+      "text": "Vehicle Status & Alerts",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 12062
+    },
+    {
+      "level": 3,
+      "text": "Trips & Driving Behaviour",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 12114
+    },
+    {
+      "level": 4,
+      "text": "Connect to your smartwatch for real time alerts",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 11942
+    },
+    {
+      "level": 3,
+      "text": "Find the NEXA Showroom Near You.",
+      "fontSize": "28px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.64px",
+      "lineHeight": "36px",
+      "color": "rgb(24, 23, 26)",
+      "y": 12358
+    },
+    {
+      "level": 3,
+      "text": "Hello, Register your interest!",
+      "fontSize": "28px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.64px",
+      "lineHeight": "36px",
+      "color": "rgb(24, 23, 26)",
+      "y": 12358
+    },
+    {
+      "level": 2,
+      "text": "What makes the Grand Vitara a good choice for long drives?",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 12887
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Delhi",
+      "href": null,
+      "cls": "location-btn no-overlay overlay_click",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(242, 242, 242)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Exterior",
+      "href": "https://www.nexaexperience.com/grand-vitara#exterior-carousel",
+      "cls": "nav-button active",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Interior",
+      "href": "https://www.nexaexperience.com/grand-vitara#interior-carousel",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Technology",
+      "href": "https://www.nexaexperience.com/grand-vitara#technology-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Performance",
+      "href": "https://www.nexaexperience.com/grand-vitara#performance-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Safety",
+      "href": "https://www.nexaexperience.com/grand-vitara#safety-tab-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Powertrains",
+      "href": "https://www.nexaexperience.com/grand-vitara#powertrain-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Suzuki Connect",
+      "href": "https://www.nexaexperience.com/grand-vitara#suzuki-connect",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "View in 3D",
+      "href": "/configurator/grand-vitara",
+      "cls": "car-detail-text-content--cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(24, 23, 26)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Previous Slide",
+      "href": null,
+      "cls": "prev-arrow splide__arrow splide__arrow--prev",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Next Slide",
+      "href": null,
+      "cls": "next-arrow splide__arrow splide__arrow--next",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Previous Slide",
+      "href": null,
+      "cls": "prev-arrow splide__arrow splide__arrow--prev",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Next Slide",
+      "href": null,
+      "cls": "next-arrow splide__arrow splide__arrow--next",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Read more",
+      "href": null,
+      "cls": "expand-collapse-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "12px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Read more",
+      "href": null,
+      "cls": "expand-collapse-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "12px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore",
+      "href": "#",
+      "cls": "powertrain-item-top-cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore",
+      "href": "#",
+      "cls": "powertrain-item-top-cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore",
+      "href": "#",
+      "cls": "powertrain-item-top-cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore All Variants",
+      "href": "https://www.nexaexperience.com/grand-vitara/price#variant-filter-list",
+      "cls": "primary-black-btn",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Locate Now",
+      "href": "/connect-to-dealer?modelCd=GV",
+      "cls": "button primary__btn",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(235, 235, 235)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Grand Vitara",
+      "href": "https://www.nexaexperience.com/grand-vitara",
+      "cls": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "12px",
+      "fw": "500",
+      "tt": "none"
+    },
+    {
+      "text": "Strong Hybrid",
+      "href": "https://www.nexaexperience.com/strong-hybrid",
+      "cls": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "12px",
+      "fw": "500",
+      "tt": "none"
+    },
+    {
+      "text": "View More FAQs",
+      "href": null,
+      "cls": "faq-toggle-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "500",
+      "tt": "none"
+    },
+    {
+      "text": "TERMS OF USE",
+      "href": "https://www.nexaexperience.com/terms-of-use",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "PRIVACY POLICY",
+      "href": "https://www.nexaexperience.com/privacy-policy#0",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CCP TERMS AND CONDITIONS",
+      "href": "https://www.nexaexperience.com/ccp-terms-and-conditions",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "SITE MAP",
+      "href": "https://www.nexaexperience.com/sitemap",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CONTACT US",
+      "href": "https://www.nexaexperience.com/contact-us",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:af9ad84d-5c1e-4f92-ba30-bf9b0f4cb6a0/as/Nexa-Logo.svg",
+      "alt": "Nexa Logo",
+      "w": 105,
+      "h": 20,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e22ba045-a850-4c6f-83ac-419eede3e1a7/as/ev-icon-tab.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--f2729c79-aaa0-4b66-bdaa-9db245476240/Baleno_Nav_final.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Baleno ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--bc579285-7150-46e4-a296-ba0a8a7fc07c/NEXA_Invicto_Front_left_3_4_shot_op_02_v3_6.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Invicto ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--579b148e-a2cc-4fdd-b8c5-e334563a9b62/NEXA_Evitara.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "e VITARA ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--aeca43f2-bf7f-4230-9ca1-f6964c6a4535/jimny_header_image_front_tilted_view.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Jimny ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--918d528f-4d3f-4612-a6f5-ab893889d689/XL6_FrontTilted_335x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "XL6  ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--cc9b0bc0-7133-42d1-b085-e6acead078b2/Grand_Vitara_Header_Image.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Grand Vitara ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--7fbe558e-dbc9-4f91-97ed-7ef0b0e6403f/_35x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Fronx ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:09fbe60a-a984-4f74-93c7-7c30c428c742/as/GV-Homepage-Menu-Image.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Find your perfect match",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?height=114&width=391",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a18d4d0a-b28d-467b-bf39-9bf327cc47d5/as/search-1.svg",
+      "alt": "Search",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9ce4ef62-39ff-4dc7-9b07-34283ca6320d/as/compare.svg",
+      "alt": "Compare",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fc7f4b0c-25d7-4a0d-a133-e445f7224ecf/as/buy.svg",
+      "alt": "Buy",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:161e4a2b-d275-4a0c-9df6-86214a96aa23/as/owners.svg",
+      "alt": "Owners",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:21ed61a1-077f-480e-9bd5-e968ab4976b3/as/world.svg",
+      "alt": "NEXA World",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:328adeac-4e87-4703-8063-f30f7b238bac/as/Profile_Icon.svg",
+      "alt": "Profile",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:49997edc-1e0c-438b-892d-bb0a6c7fdd93/as/ios-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "ios app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:198c7d55-6060-4092-8327-ee1f4a7aec36/as/android-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "Android app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:15d5ba20-d055-4b82-b8ef-985d685e9a8a/as/GV-Desktop-Banner.jpg?height=2160&width=2000&id=1&preferwebp=true",
+      "alt": "LCP Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:43746077-9a6c-4716-9d32-65c114476b83/as/Nexa_GV_white_15_05.png?width=750&id=1&preferwebp=true",
+      "alt": "",
+      "w": 750,
+      "h": 29,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:dcbbfdc7-1f71-45b0-b649-541452afb097/as/GV-Poster---Desktop.jpg?height=1112&width=2000&id=1&preferwebp=true",
+      "alt": "video poster",
+      "w": 1980,
+      "h": 1112,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:cacc89f3-d51d-465c-971b-9e795578d9d5/as/Grand-Vitara.svg",
+      "alt": "grand-vitara",
+      "w": 134,
+      "h": 21,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/undefined",
+      "alt": "grand-vitara",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:8b1d7e96-9d73-49d0-ba97-a692e00df488/as/GV_mob_EV-MODE.png?width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara EV Mode",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:6a2e67c7-9c5e-4e28-92b9-12f02dd0d5ca/as/AR-AM-Rangeman-Mid-Speedo-Meter-Shot-v4-edited.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand-Vitara-Drive-Modes",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fa5c9376-9d01-4135-897d-231c88625a3c/as/GV_mob_AGS.png?width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara e-CVT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e97d8822-60bc-427a-a95c-cc3537787f3c/as/AR-AM-Maruti-Grand-Vitara-Allgrip-EPB-AT-ONLY-SHOT-2025-v2_mob.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara ALLGRIP SELECT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:802aeefd-5e6b-46f2-a342-bf48e28caf62/as/AR-AM-Rangeman-HUD-update-shot-v3.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Head Up Display",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:bd0e40a1-403c-44ce-8c30-fc8ab2b54a6d/as/GV_Smart_Play_Mobile_Image.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Infotainment system",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:33d59de3-85be-4810-aed4-05f3dbfcfc42/as/wireless-charging_mob.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Wireless Charging",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:38e390c1-cf99-429d-afe1-9ca88b65f3c7/as/Fronx_mob-Paddle-Shifters.png?width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Paddle Shifters",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:42999c52-634d-4d3b-8161-85376e29cb15/as/GV_EV-mode-1_v2.png?width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara EV Mode",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:bf9da52d-c125-409a-a5c5-16a2aeff1dee/as/GV_Speedo-Meter-Desktop_Image.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand-Vitara-Drive-Modes",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:ee357e3c-02c4-456f-8f59-8358b7f18aad/as/GV_Auto-Gear-Shot-1_v2.png?width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara e-CVT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a4541c4e-087a-4f6b-8b03-acefc8be7fda/as/AR-AM-Maruti-Grand-Vitara-Allgrip-EPB-AT-ONLY-SHOT-2025-v2.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara ALLGRIP SELECT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d91d1243-f765-4348-8a05-392c040240de/as/AR-AM-Rangeman-HUD-update-shot-v3.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Head Up Display",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:89dce121-4066-4fb8-8219-d0fb9cac8451/as/GV_Smart_Play_Pro_Desktop.jpg?height=1080&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Infotainment system",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9f10058a-a750-42ab-9c0d-28a810bb5511/as/wireless-charging.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Wireless Charging",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c090fc33-f57d-4159-965e-bf947b1e0c44/as/GV_paddle_shifter_Desktop.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Paddle Shifters",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f257ad49-cac6-4715-abd7-aba023ffaa07/as/Ar_Am_Maruti-Grand-Vitara-Hybrid_rame_Engine_new-alloy-wheel-UPDATED-2025-v1_mob.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Strong Hybrid",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c7653bae-cefc-461b-be7e-8fff30670795/as/AR-AM-Maruti-Grand-Vitara-All-Grip-Engine-Frame-shot-new-Alloy-wheel-update-2025-V2_Mob.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand-Vitara-ALLGRIP SELECT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:748bfb71-f326-4d8e-a351-055521715026/as/Ar_Vk_Maruti_Rangeman_Smart-Hybrid---Engine-Shot_New-Alloy_V1.jpg?height=2808&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Smart Hybrid",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a9b9a602-b607-4b65-a80b-21fed574ac2d/as/Ar_Am_Maruti-Grand-Vitara-Hybrid_rame_Engine_new-alloy-wheel-UPDATED-2025-v1.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Strong Hybrid",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:894f3ec6-10ac-4aa8-9486-73107f3bd470/as/AR-AM-Maruti-Grand-Vitara-All-Grip-Engine-Frame-shot-new-Alloy-wheel-update-2025-V1.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand-Vitara-ALLGRIP SELECT",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9b084afc-c9c6-4471-b76f-b2ea39ed8ecf/as/Ar_Vk_Maruti_Rangeman_Smart-Hybrid---Engine-Shot_New-Alloy_V1.jpg?height=1125&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Smart Hybrid",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d1192b8c-06b6-4c12-b3bf-13a7b59a01b7/as/Ar_Pk_Maruti_RangeMan_Hybrid_2022_AIRBAG_SIDE_CUT_V-4_mob.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Safety",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:8c0e2591-15b8-4a69-9d82-65cfa9425c51/as/Suzuki-Tect-Body.jpg?height=540&width=750&id=1&preferwebp=true",
+      "alt": "Grand Vitara Safety",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    }
+  ],
+  "cssBackgrounds": [
+    {
+      "sel": "button.prev-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "button.next-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "button.prev-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "button.next-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "div.slide-icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/slide-left.svg\")"
+    },
+    {
+      "sel": "div.slide-icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/slide_right.svg\")"
+    },
+    {
+      "sel": "span.toggle_icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/minus.svg\")"
+    }
+  ],
+  "sections": [
+    {
+      "cls": "section secondary-navigation-container fragment-co",
+      "heading": "Panoramic Sunroof",
+      "y": 2227,
+      "h": 10972,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 4612
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 2331,
+      "h": 417,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 190
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 2747,
+      "h": 801,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 374
+    },
+    {
+      "cls": "car-detail-interior-video-wrapper withAnimation",
+      "heading": null,
+      "y": 3547,
+      "h": 1947,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 60
+    },
+    {
+      "cls": "sun-roof-wrapper",
+      "heading": "Panoramic Sunroof",
+      "y": 5494,
+      "h": 1080,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 95
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 6573,
+      "h": 751,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 449
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Robust Technology and Intellect",
+      "y": 7325,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 263
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Dominate with Performance and Power.",
+      "y": 8093,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 153
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Grand Vitara Safety Shield",
+      "y": 8861,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 250
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": "Customize Your Grand Vitara",
+      "y": 9613,
+      "h": 1085,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 112
+    },
+    {
+      "cls": "powertrains-wrapper",
+      "heading": "Grand Vitara Variants",
+      "y": 10697,
+      "h": 800,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 933
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Drive Smart with Suzuki Connect",
+      "y": 11498,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 567
+    },
+    {
+      "cls": "teaser-list-wrapper",
+      "heading": "Find the NEXA Showroom Near You.",
+      "y": 12266,
+      "h": 510,
+      "bg": "rgb(24, 23, 26)",
+      "textLen": 233
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": "What makes the Grand Vitara a good choice for long drives?",
+      "y": 12775,
+      "h": 424,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 846
+    }
+  ],
+  "header": {
+    "h": 64,
+    "links": [
+      {
+        "t": "",
+        "h": "/"
+      },
+      {
+        "t": "",
+        "h": "https://www.marutisuzuki.com/"
+      }
+    ],
+    "bg": "rgb(24, 23, 26)"
+  },
+  "footer": {
+    "headings": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "bg": "rgb(24, 23, 26)",
+    "links": 5
+  },
+  "media": {
+    "videos": 13,
+    "iframes": 1,
+    "inlineSvgs": 2,
+    "forms": 2,
+    "images": 60
+  },
+  "computed": {
+    "body": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "fontSize": "22px",
+      "lineHeight": "33px"
+    },
+    "census": {
+      "color": [
+        [
+          "rgb(0, 0, 0)",
+          258
+        ],
+        [
+          "rgb(255, 255, 255)",
+          82
+        ],
+        [
+          "rgb(178, 178, 178)",
+          42
+        ],
+        [
+          "rgb(24, 23, 26)",
+          19
+        ],
+        [
+          "rgb(242, 242, 242)",
+          17
+        ],
+        [
+          "rgb(0, 0, 238)",
+          13
+        ],
+        [
+          "rgb(81, 81, 81)",
+          11
+        ],
+        [
+          "rgb(235, 235, 235)",
+          1
+        ]
+      ],
+      "bg": [
+        [
+          "rgb(24, 23, 26)",
+          11
+        ],
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(0, 0, 0)",
+          3
+        ],
+        [
+          "rgb(242, 242, 242)",
+          1
+        ],
+        [
+          "rgb(23, 26, 28)",
+          1
+        ]
+      ],
+      "fontFamily": [
+        [
+          "Fira Sans",
+          434
+        ],
+        [
+          "Arial",
+          9
+        ]
+      ],
+      "fontSize": [
+        [
+          "22px",
+          257
+        ],
+        [
+          "16px",
+          69
+        ],
+        [
+          "12px",
+          36
+        ],
+        [
+          "14px",
+          26
+        ],
+        [
+          "20px",
+          18
+        ],
+        [
+          "18px",
+          9
+        ],
+        [
+          "13.3333px",
+          9
+        ],
+        [
+          "48px",
+          8
+        ],
+        [
+          "24px",
+          7
+        ],
+        [
+          "32px",
+          2
+        ],
+        [
+          "28px",
+          2
+        ]
+      ],
+      "fontWeight": [
+        [
+          "400",
+          378
+        ],
+        [
+          "500",
+          46
+        ],
+        [
+          "300",
+          19
+        ]
+      ],
+      "radius": [],
+      "shadow": [
+        [
+          "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0) 0px 0px 0px 200px inset, rgb(24, 23, 26) 0px 0px 0px 1px inset",
+          1
+        ]
+      ]
+    },
+    "fonts": [
+      {
+        "family": "roboto-fallback",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "300",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "font-awesome",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "italic",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans",
+        "weight": "600",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans Bengali",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Noto Sans Bengali",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "cssCustomProperties": {
+      "--primary-main": "#18171a",
+      "--primary-blue": "#19458b",
+      "--secondary-main": "#515151",
+      "--tertiary-white": "#fff",
+      "--tertiary-light-grey": "#f2f2f2",
+      "--tertiary-medium-grey": "#b2b2b2",
+      "--tertiary-deep-Grey": "#767879",
+      "--tertiary-medium-dark-grey": "#7b7777",
+      "--tertiary-black": "#000",
+      "--primary-red": "#c2220a",
+      "--secondary-red": "#f8dada",
+      "--list-bg-black": "#252525",
+      "--secondary-blue": "#d1e3ff",
+      "--shadow-color": "#0000000f",
+      "--tertiary-grey": "#e3e3e3",
+      "--secondary-gray-10": "#fff",
+      "--secondary-gray-20": "#f5f5f5",
+      "--secondary-gray-30": "#f1f1f1",
+      "--secondary-gray-40": "#dfdfdf",
+      "--secondary-gray-50": "#f4f4f4",
+      "--secondary-gray-60": "#f2f2f2f2",
+      "--secondary-gray-80": "#f7f7f7",
+      "--secondary-gray-90": "#ddd",
+      "--secondary-gray-100": "#ededed",
+      "--secondary-gray-200": "#d8d8d8",
+      "--secondary-gray-300": "#c4c4c4",
+      "--secondary-gray-400": "#aeafaf",
+      "--secondary-gray-500": "#97999b",
+      "--secondary-gray-600": "#818487",
+      "--secondary-gray-700": "#6c6f72",
+      "--secondary-gray-800": "#575a5e",
+      "--secondary-gray-900": "#434649",
+      "--grayish-blue": "#c9d3d7",
+      "--link-color": "#035fe6",
+      "--link-hover-color": "#136ff6",
+      "--background-color": "white",
+      "--light-color": "#eee",
+      "--dark-color": "#ccc",
+      "--text-color": "black",
+      "--nav-background-color": "#f2f2f2",
+      "--primary-red-500": "#f00",
+      "--primary-red-515": "#ff1515",
+      "--primary-red-545": "#dc3545",
+      "--tertiary-red": "#dc3545",
+      "--tertiary-blue": "#408cf4",
+      "--tertiary-green": "#28a745",
+      "--primary-blue-350": "var(--tertiary-black)",
+      "--tertiary-tight-grey": "#f2f2f2",
+      "--table-border-color": "#dee2e6",
+      "--backdrop-color": "rgba(0, 0, 0, 0.8)",
+      "--anchor-nexa-color": "#00b2ff",
+      "--body-font-family": "var(--font-primary-nexa)",
+      "--heading-font-family": "var(--body-font-family)",
+      "--font-primary-nexa": "'Fira Sans', 'Fira Sans Fallback', sans-serif",
+      "--body-font-size-xxl": "64px",
+      "--body-font-size-xlm": "56px",
+      "--body-font-size-xl": "32px",
+      "--body-font-size-x": "24px",
+      "--body-font-size-m": "22px",
+      "--body-font-size-sm": "20px",
+      "--body-font-size-s": "18px",
+      "--body-font-size-xs": "16px",
+      "--body-font-size-xxs": "14px",
+      "--body-font-size-xxxs": "12px",
+      "--body-font-size-xxxxs": "10px",
+      "--heading-font-size-xxl": "48px",
+      "--heading-font-size-xl": "40px",
+      "--heading-font-size-l": "32px",
+      "--heading-font-size-m": "24px",
+      "--heading-font-size-s": "20px",
+      "--heading-font-size-xs": "18px",
+      "--heading-font-1-mob": "1.25rem",
+      "--heading-font-2-mob": "2.5rem",
+      "--heading-font-3-mob": "1.75rem",
+      "--heading-font-4-mob": "1.25rem",
+      "--heading-font-5-mob": "1.375rem",
+      "--heading-font-6-mob": "2rem",
+      "--heading-font-7-mob": "3.875rem",
+      "--heading-font-8-mob": "1rem",
+      "--heading-font-9-mob": "3rem",
+      "--heading-font-11-mob-text-small": "0.75rem",
+      "--heading-font-12-mob": "1.125rem",
+      "--heading-font-15-mob-sub-heading": "1.5rem",
+      "--heading-font-16-mob-display": "2.25rem",
+      "--heading-font-17-mob-text-medium": "1.625rem",
+      "--heading-font-18-mob-text-small": "0.875rem",
+      "--heading-font-19-mob-text-small": "0.625rem",
+      "--heading-font-20-mob-text-small": "0.9375rem",
+      "--heading-font-21-mob-text-small": "1.0625rem",
+      "--heading-font-22-mob-text-small": "0.688rem",
+      "--heading-font-23-mob-text-small": "0.6875rem",
+      "--heading-font-1-mob-kepler": "1.125rem",
+      "--heading-font-2-mob-kepler": "1.5rem",
+      "--heading-font-3-mob-kepler": "2rem",
+      "--heading-font-4-mob-kepler": "3rem",
+      "--heading-font-1-des-kepler": "1.5rem",
+      "--heading-font-2-des-kepler": "2rem",
+      "--heading-font-3-des-kepler": "3rem",
+      "--heading-font-4-des-kepler": "4rem",
+      "--heading-font-5-des-kepler": "5.25rem",
+      "--heading-font-6-des-kepler": "3.5rem",
+      "--heading-font-7-des-kepler": "2.5rem",
+      "--heading-font-1-des": "2rem",
+      "--heading-font-2-des": "2.5rem",
+      "--heading-font-3-des": "2rem",
+      "--heading-font-4-des": "3.625rem",
+      "--heading-font-5-des": "3rem",
+      "--heading-font-6-des": "2.25rem",
+      "--heading-font-7-des": "1.25rem",
+      "--heading-font-12-des": "1.5rem",
+      "--heading-font-13-des": "3rem",
+      "--heading-font-14-des": "1.625rem",
+      "--heading-font-15-des": "4rem",
+      "--heading-font-16-des": "1.125rem",
+      "--heading-font-17-des": "1.75rem",
+      "--heading-font-18-des": "1.875rem",
+      "--heading-font-19-des": "1.375rem",
+      "--heading-font-20-des": "1rem",
+      "--heading-font-21-des": "0.75rem",
+      "--heading-font-22-des": "0.875rem",
+      "--heading-font-23-des": ".8125rem",
+      "--heading-font-24-des": "3.5rem",
+      "--primary-main-color": "#18171a",
+      "--secondary-main-color": "#fff",
+      "--tertiary-main-color": "#18171a"
+    }
+  },
+  "docHeight": 14217,
+  "screenshot": "assets/screenshots/grand-vitara.png",
+  "_signals": {
+    "screenshotMode": "fullPage"
+  },
+  "renderedHtml": "pages/grand-vitara.html"
+}

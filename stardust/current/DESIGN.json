@@ -1,0 +1,124 @@
+{
+  "_provenance": {
+    "generatedBy": "of1-demo step 4 (manual aggregation of per-page captures)",
+    "fetchedAt": "2026-12-06T08:43:51.018Z",
+    "pages": [
+      "home",
+      "help-me-select",
+      "e-vitara",
+      "grand-vitara",
+      "jimny"
+    ]
+  },
+  "name": "Maruti Suzuki NEXA (current site)",
+  "extensions": {
+    "motifs": {
+      "radius": "0px square; 50% only on carousel dots",
+      "shadow": "near-flat",
+      "patterns": [
+        "Full-bleed video or photo hero with two CTAs",
+        "Sticky model sub-nav (Overview, Design, Comfort, Performance, Safety, Suzuki Connect, Configure, Eco-Solutions)",
+        "Numbered feature carousels",
+        "Variant cards with starting price",
+        "FAQ accordion",
+        "Register-interest modal (multi-step)",
+        "Showroom locator card",
+        "Dark footer with 6 link columns plus legal disclaimers"
+      ]
+    },
+    "voice": {
+      "register": "premium, aspirational, concise; Title Case headings; short imperative CTAs; no exclamation marks observed",
+      "tagline": "Created To Inspire Next-gen Greatness",
+      "samples": [
+        "Discover Your Perfect Car",
+        "Where the roads end, your story begins",
+        "Expression of Style and Elegance",
+        "Polyhedral Muscular Stance. Shaped by aerodynamics. Designed by your imagination.",
+        "Take a short quiz and discover the ideal car tailored for your lifestyle"
+      ]
+    },
+    "componentStyle": {
+      "buttons": [
+        {
+          "name": "primary",
+          "style": "#FFFFFF fill, #18171A text, 0 radius, 16-18px / 400",
+          "examples": [
+            "Explore Now",
+            "Help Me Select",
+            "Test Drive",
+            "Check Now"
+          ]
+        },
+        {
+          "name": "secondary-outline",
+          "style": "transparent, #FFFFFF text on dark, 18px / 400",
+          "examples": [
+            "Build Your Own",
+            "Book Test Drive",
+            "Download Brochure"
+          ]
+        },
+        {
+          "name": "dark-fill",
+          "style": "#18171A fill, #FFFFFF text",
+          "examples": [
+            "Build Your Own",
+            "Download Brochure",
+            "Show Interest",
+            "Locate Now"
+          ]
+        },
+        {
+          "name": "text-link",
+          "style": "transparent, light text",
+          "examples": [
+            "Know More",
+            "Read more",
+            "Explore NEXA World"
+          ]
+        }
+      ]
+    },
+    "systemComponents": {
+      "header": {
+        "height": 64,
+        "background": "#18171A",
+        "logos": [
+          "Nexa logo (left, white)",
+          "Maruti Suzuki logo (right)"
+        ],
+        "items": "Cars, Search, Compare, Buy, Owners, NEXA World, Profile; city selector (Delhi)"
+      },
+      "footer": "dark, 6 link columns (NEXA Cars, Technology, Services & Parts, More From Us, Quick Links, Contact Us) plus legal disclaimers"
+    },
+    "scaleAudit": {
+      "kind": "No modular scale; named token steps",
+      "note": "Heading and body tokens are separate lists with overlapping values."
+    },
+    "breakpoints": {
+      "note": "not measured (cap-probe.mjs could not run)"
+    },
+    "tensions": [
+      {
+        "id": "subnav-default-links",
+        "evidence": "On /e-vitara the sticky sub-nav links computed to rgb(0,0,238) (browser default blue) at 14px and 22px; the model pages otherwise use white/grey on near-black.",
+        "confidence": "medium; measured computed style, not visually confirmed in the screenshot"
+      },
+      {
+        "id": "unused-font-declarations",
+        "evidence": "Kepler Std and roboto are declared with @font-face but status \"unloaded\" on all 5 pages; only Fira Sans is used.",
+        "confidence": "high"
+      },
+      {
+        "id": "css-variable-sprawl",
+        "evidence": "Over 320 :root custom properties per page, including three different red scales and six blue shades, while the visible palette is neutral.",
+        "confidence": "high"
+      },
+      {
+        "id": "heavy-media",
+        "evidence": "Video elements per page: home 1, e-vitara 3, jimny 12, grand-vitara 13. Grand Vitara page height 14,217px.",
+        "confidence": "high; performance impact not measured"
+      }
+    ]
+  }
+}

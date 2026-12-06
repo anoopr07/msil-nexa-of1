@@ -1,0 +1,1001 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright-cli",
+    "fetchedAt": "2026-12-06T08:43:51.018Z",
+    "waitMs": 12000,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "viewport": "default (playwright-cli tab)",
+    "note": "Captured by in-page eval via playwright-cli; the bundled crawl.mjs could not run (no Node playwright module in this runtime)."
+  },
+  "url": "https://www.nexaexperience.com/help-me-select",
+  "slug": "help-me-select",
+  "path": "/help-me-select",
+  "title": "NEXA Cars: Help Me Select the Perfect Car",
+  "lang": "en",
+  "metaDescription": "Check the NEXA Car Help Me Select tool. Answer a few questions about your lifestyle and budget, and let us help you find the ideal car that matches your lifestyle.",
+  "og": {
+    "title": "NEXA Cars: Help Me Select the Perfect Car",
+    "description": "Check the NEXA Car Help Me Select tool. Answer a few questions about your lifestyle and budget, and let us help you find the ideal car that matches your lifestyle.",
+    "image": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0e314071-0007-4732-bb27-8f2de3e522b7/as/Help_Me_Select_Mobile_0304.jpg?height=469&width=1200&format=pjpg&optimize=medium"
+  },
+  "themeColor": null,
+  "canonical": "https://www.nexaexperience.com/help-me-select",
+  "heroHeadline": "Help Me Select",
+  "heroLede": "Let us know about your lifestyle, priorities and drive preferences and we will help you shortlist a few options for your car.",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Help Me Select",
+      "fontSize": "58px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.28px",
+      "lineHeight": "70px",
+      "color": "rgb(255, 255, 255)",
+      "y": 424
+    },
+    {
+      "level": 2,
+      "text": "Let us know the options that best reflect your lifestyle and preferences.",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(24, 23, 26)",
+      "y": 841
+    },
+    {
+      "level": 3,
+      "text": "Urban Commutes",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 913
+    },
+    {
+      "level": 3,
+      "text": "Sports Car Enthusiast",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 913
+    },
+    {
+      "level": 3,
+      "text": "Off-road Adventures",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 964
+    },
+    {
+      "level": 3,
+      "text": "Family Getaways",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 964
+    },
+    {
+      "level": 3,
+      "text": "Long Drives",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 1015
+    },
+    {
+      "level": 3,
+      "text": "Luxury Enthusiast",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 1015
+    },
+    {
+      "level": 3,
+      "text": "Business Professional",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 1066
+    },
+    {
+      "level": 3,
+      "text": "Eco-Conscious",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(81, 81, 81)",
+      "y": 1066
+    },
+    {
+      "level": 2,
+      "text": "Created To Inspire Next-gen Greatness",
+      "fontSize": "40px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.96px",
+      "lineHeight": "54px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1546
+    },
+    {
+      "level": 3,
+      "text": "NEXA Cars",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    },
+    {
+      "level": 3,
+      "text": "Technology",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    },
+    {
+      "level": 3,
+      "text": "Services & Parts",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    },
+    {
+      "level": 3,
+      "text": "More From Us",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    },
+    {
+      "level": 3,
+      "text": "Quick Links",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    },
+    {
+      "level": 3,
+      "text": "Contact Us",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1718
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Delhi",
+      "href": null,
+      "cls": "location-btn no-overlay overlay_click",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(242, 242, 242)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Next",
+      "href": null,
+      "cls": "button-cta button-cta--black-bg",
+      "bg": "rgb(178, 178, 178)",
+      "color": "rgb(242, 242, 242)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "TERMS OF USE",
+      "href": "https://www.nexaexperience.com/terms-of-use",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "PRIVACY POLICY",
+      "href": "https://www.nexaexperience.com/privacy-policy#0",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CCP TERMS AND CONDITIONS",
+      "href": "https://www.nexaexperience.com/ccp-terms-and-conditions",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "SITE MAP",
+      "href": "https://www.nexaexperience.com/sitemap",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CONTACT US",
+      "href": "https://www.nexaexperience.com/contact-us",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:af9ad84d-5c1e-4f92-ba30-bf9b0f4cb6a0/as/Nexa-Logo.svg",
+      "alt": "Nexa Logo",
+      "w": 105,
+      "h": 20,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e22ba045-a850-4c6f-83ac-419eede3e1a7/as/ev-icon-tab.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--f2729c79-aaa0-4b66-bdaa-9db245476240/Baleno_Nav_final.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Baleno ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--bc579285-7150-46e4-a296-ba0a8a7fc07c/NEXA_Invicto_Front_left_3_4_shot_op_02_v3_6.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Invicto ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--579b148e-a2cc-4fdd-b8c5-e334563a9b62/NEXA_Evitara.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "e VITARA ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--aeca43f2-bf7f-4230-9ca1-f6964c6a4535/jimny_header_image_front_tilted_view.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Jimny ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--918d528f-4d3f-4612-a6f5-ab893889d689/XL6_FrontTilted_335x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "XL6  ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--cc9b0bc0-7133-42d1-b085-e6acead078b2/Grand_Vitara_Header_Image.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Grand Vitara ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--7fbe558e-dbc9-4f91-97ed-7ef0b0e6403f/_35x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Fronx ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:09fbe60a-a984-4f74-93c7-7c30c428c742/as/GV-Homepage-Menu-Image.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Find your perfect match",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?height=114&width=391",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a18d4d0a-b28d-467b-bf39-9bf327cc47d5/as/search-1.svg",
+      "alt": "Search",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9ce4ef62-39ff-4dc7-9b07-34283ca6320d/as/compare.svg",
+      "alt": "Compare",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fc7f4b0c-25d7-4a0d-a133-e445f7224ecf/as/buy.svg",
+      "alt": "Buy",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:161e4a2b-d275-4a0c-9df6-86214a96aa23/as/owners.svg",
+      "alt": "Owners",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:21ed61a1-077f-480e-9bd5-e968ab4976b3/as/world.svg",
+      "alt": "NEXA World",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:328adeac-4e87-4703-8063-f30f7b238bac/as/Profile_Icon.svg",
+      "alt": "Profile",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:49997edc-1e0c-438b-892d-bb0a6c7fdd93/as/ios-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "ios app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:198c7d55-6060-4092-8327-ee1f4a7aec36/as/android-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "Android app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:bb25491b-2d46-4e76-9924-8bdc3ca3938d/as/Help-me-select_Desktop-modified.jpg?height=786&width=2000&id=1&preferwebp=true",
+      "alt": "Help Me Select",
+      "w": 2000,
+      "h": 772,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--d77a41d1-1f55-43b4-b229-566109ef1836/Help_Me_Select_XL6_9_4.jpg?quality=80&preferwebp=true",
+      "alt": "Family Gateway-Nexa Cars",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:56c36d73-c238-41b1-acfe-4407a513d7d0/as/iconoir_facebook.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5e1139b7-6597-4dfc-9056-80e44ea03f98/as/prime_twitter.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9fa8a5ec-6cf2-4a2e-853f-e3104ae68b89/as/mingcute_youtube-line.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:ce28aa53-1820-4bd8-b48d-b26d7914e61e/as/mdi_instagram.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fc3a63ca-d925-41b6-a942-453c819467c7/as/ant-design_linkedin-outlined.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0e4b3c46-367a-4e73-a5a7-d36b8b594f5e/as/ic_baseline-whatsapp.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:4159ae94-f7bd-466e-be52-018d5201e8c5/as/ios-app-download-img-white.jpg?height=28&width=750&id=1&preferwebp=true",
+      "alt": "ios app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:beaee519-a4ff-4919-92de-efadec82b127/as/android-app-download-img-white.jpg?height=28&width=750&id=1&preferwebp=true",
+      "alt": "Android app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    }
+  ],
+  "cssBackgrounds": [],
+  "sections": [
+    {
+      "cls": "section immersive-teaser-container",
+      "heading": "Help Me Select",
+      "y": 64,
+      "h": 486,
+      "bg": "rgb(242, 242, 242)",
+      "textLen": 140
+    },
+    {
+      "cls": "immersive-teaser-wrapper",
+      "heading": "Help Me Select",
+      "y": 64,
+      "h": 486,
+      "bg": "rgb(24, 23, 26)",
+      "textLen": 140
+    },
+    {
+      "cls": "section help-me-select-container",
+      "heading": "Let us know the options that best reflect your lifestyle and preferences.",
+      "y": 549,
+      "h": 934,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 348
+    },
+    {
+      "cls": "help-me-select-wrapper",
+      "heading": "Let us know the options that best reflect your lifestyle and preferences.",
+      "y": 549,
+      "h": 934,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 348
+    }
+  ],
+  "header": {
+    "h": 64,
+    "links": [
+      {
+        "t": "",
+        "h": "/"
+      },
+      {
+        "t": "",
+        "h": "https://www.marutisuzuki.com/"
+      }
+    ],
+    "bg": "rgb(24, 23, 26)"
+  },
+  "footer": {
+    "headings": [
+      "Created To Inspire Next-gen Greatness",
+      "NEXA Cars",
+      "Technology",
+      "",
+      "Services & Parts",
+      "More From Us",
+      "Quick Links",
+      "Contact Us"
+    ],
+    "bg": "rgb(24, 23, 26)",
+    "links": 5
+  },
+  "media": {
+    "videos": 0,
+    "iframes": 0,
+    "inlineSvgs": 16,
+    "forms": 3,
+    "images": 41
+  },
+  "computed": {
+    "body": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "fontSize": "22px",
+      "lineHeight": "33px"
+    },
+    "census": {
+      "color": [
+        [
+          "rgb(0, 0, 0)",
+          96
+        ],
+        [
+          "rgb(255, 255, 255)",
+          32
+        ],
+        [
+          "rgb(242, 242, 242)",
+          27
+        ],
+        [
+          "rgb(81, 81, 81)",
+          24
+        ],
+        [
+          "rgb(178, 178, 178)",
+          10
+        ],
+        [
+          "rgb(0, 0, 238)",
+          6
+        ],
+        [
+          "rgb(24, 23, 26)",
+          5
+        ]
+      ],
+      "bg": [
+        [
+          "rgb(24, 23, 26)",
+          7
+        ],
+        [
+          "rgb(242, 242, 242)",
+          1
+        ],
+        [
+          "rgb(178, 178, 178)",
+          1
+        ],
+        [
+          "rgb(123, 119, 119)",
+          1
+        ]
+      ],
+      "fontFamily": [
+        [
+          "Fira Sans",
+          200
+        ]
+      ],
+      "fontSize": [
+        [
+          "22px",
+          105
+        ],
+        [
+          "16px",
+          46
+        ],
+        [
+          "18px",
+          23
+        ],
+        [
+          "14px",
+          12
+        ],
+        [
+          "12px",
+          10
+        ],
+        [
+          "58px",
+          1
+        ],
+        [
+          "26px",
+          1
+        ],
+        [
+          "10px",
+          1
+        ],
+        [
+          "40px",
+          1
+        ]
+      ],
+      "fontWeight": [
+        [
+          "400",
+          183
+        ],
+        [
+          "500",
+          16
+        ],
+        [
+          "300",
+          1
+        ]
+      ],
+      "radius": [],
+      "shadow": [
+        [
+          "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+          1
+        ]
+      ]
+    },
+    "fonts": [
+      {
+        "family": "roboto-fallback",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "300",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "font-awesome",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "italic",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "cssCustomProperties": {
+      "--primary-main": "#18171a",
+      "--primary-blue": "#19458b",
+      "--secondary-main": "#515151",
+      "--tertiary-white": "#fff",
+      "--tertiary-light-grey": "#f2f2f2",
+      "--tertiary-medium-grey": "#b2b2b2",
+      "--tertiary-deep-Grey": "#767879",
+      "--tertiary-medium-dark-grey": "#7b7777",
+      "--tertiary-black": "#000",
+      "--primary-red": "#c2220a",
+      "--secondary-red": "#f8dada",
+      "--list-bg-black": "#252525",
+      "--secondary-blue": "#d1e3ff",
+      "--shadow-color": "#0000000f",
+      "--tertiary-grey": "#e3e3e3",
+      "--secondary-gray-10": "#fff",
+      "--secondary-gray-20": "#f5f5f5",
+      "--secondary-gray-30": "#f1f1f1",
+      "--secondary-gray-40": "#dfdfdf",
+      "--secondary-gray-50": "#f4f4f4",
+      "--secondary-gray-60": "#f2f2f2f2",
+      "--secondary-gray-80": "#f7f7f7",
+      "--secondary-gray-90": "#ddd",
+      "--secondary-gray-100": "#ededed",
+      "--secondary-gray-200": "#d8d8d8",
+      "--secondary-gray-300": "#c4c4c4",
+      "--secondary-gray-400": "#aeafaf",
+      "--secondary-gray-500": "#97999b",
+      "--secondary-gray-600": "#818487",
+      "--secondary-gray-700": "#6c6f72",
+      "--secondary-gray-800": "#575a5e",
+      "--secondary-gray-900": "#434649",
+      "--grayish-blue": "#c9d3d7",
+      "--link-color": "#035fe6",
+      "--link-hover-color": "#136ff6",
+      "--background-color": "white",
+      "--light-color": "#eee",
+      "--dark-color": "#ccc",
+      "--text-color": "black",
+      "--nav-background-color": "#f2f2f2",
+      "--primary-red-500": "#f00",
+      "--primary-red-515": "#ff1515",
+      "--primary-red-545": "#dc3545",
+      "--tertiary-red": "#dc3545",
+      "--tertiary-blue": "#408cf4",
+      "--tertiary-green": "#28a745",
+      "--primary-blue-350": "var(--tertiary-black)",
+      "--tertiary-tight-grey": "#f2f2f2",
+      "--table-border-color": "#dee2e6",
+      "--backdrop-color": "rgba(0, 0, 0, 0.8)",
+      "--anchor-nexa-color": "#00b2ff",
+      "--body-font-family": "var(--font-primary-nexa)",
+      "--heading-font-family": "var(--body-font-family)",
+      "--font-primary-nexa": "'Fira Sans', 'Fira Sans Fallback', sans-serif",
+      "--body-font-size-xxl": "64px",
+      "--body-font-size-xlm": "56px",
+      "--body-font-size-xl": "32px",
+      "--body-font-size-x": "24px",
+      "--body-font-size-m": "22px",
+      "--body-font-size-sm": "20px",
+      "--body-font-size-s": "18px",
+      "--body-font-size-xs": "16px",
+      "--body-font-size-xxs": "14px",
+      "--body-font-size-xxxs": "12px",
+      "--body-font-size-xxxxs": "10px",
+      "--heading-font-size-xxl": "48px",
+      "--heading-font-size-xl": "40px",
+      "--heading-font-size-l": "32px",
+      "--heading-font-size-m": "24px",
+      "--heading-font-size-s": "20px",
+      "--heading-font-size-xs": "18px",
+      "--heading-font-1-mob": "1.25rem",
+      "--heading-font-2-mob": "2.5rem",
+      "--heading-font-3-mob": "1.75rem",
+      "--heading-font-4-mob": "1.25rem",
+      "--heading-font-5-mob": "1.375rem",
+      "--heading-font-6-mob": "2rem",
+      "--heading-font-7-mob": "3.875rem",
+      "--heading-font-8-mob": "1rem",
+      "--heading-font-9-mob": "3rem",
+      "--heading-font-11-mob-text-small": "0.75rem",
+      "--heading-font-12-mob": "1.125rem",
+      "--heading-font-15-mob-sub-heading": "1.5rem",
+      "--heading-font-16-mob-display": "2.25rem",
+      "--heading-font-17-mob-text-medium": "1.625rem",
+      "--heading-font-18-mob-text-small": "0.875rem",
+      "--heading-font-19-mob-text-small": "0.625rem",
+      "--heading-font-20-mob-text-small": "0.9375rem",
+      "--heading-font-21-mob-text-small": "1.0625rem",
+      "--heading-font-22-mob-text-small": "0.688rem",
+      "--heading-font-23-mob-text-small": "0.6875rem",
+      "--heading-font-1-mob-kepler": "1.125rem",
+      "--heading-font-2-mob-kepler": "1.5rem",
+      "--heading-font-3-mob-kepler": "2rem",
+      "--heading-font-4-mob-kepler": "3rem",
+      "--heading-font-1-des-kepler": "1.5rem",
+      "--heading-font-2-des-kepler": "2rem",
+      "--heading-font-3-des-kepler": "3rem",
+      "--heading-font-4-des-kepler": "4rem",
+      "--heading-font-5-des-kepler": "5.25rem",
+      "--heading-font-6-des-kepler": "3.5rem",
+      "--heading-font-7-des-kepler": "2.5rem",
+      "--heading-font-1-des": "2rem",
+      "--heading-font-2-des": "2.5rem",
+      "--heading-font-3-des": "2rem",
+      "--heading-font-4-des": "3.625rem",
+      "--heading-font-5-des": "3rem",
+      "--heading-font-6-des": "2.25rem",
+      "--heading-font-7-des": "1.25rem",
+      "--heading-font-12-des": "1.5rem",
+      "--heading-font-13-des": "3rem",
+      "--heading-font-14-des": "1.625rem",
+      "--heading-font-15-des": "4rem",
+      "--heading-font-16-des": "1.125rem",
+      "--heading-font-17-des": "1.75rem",
+      "--heading-font-18-des": "1.875rem",
+      "--heading-font-19-des": "1.375rem",
+      "--heading-font-20-des": "1rem",
+      "--heading-font-21-des": "0.75rem",
+      "--heading-font-22-des": "0.875rem",
+      "--heading-font-23-des": ".8125rem",
+      "--heading-font-24-des": "3.5rem",
+      "--primary-main-color": "#18171a",
+      "--secondary-main-color": "#fff",
+      "--tertiary-main-color": "#18171a"
+    }
+  },
+  "docHeight": 2093,
+  "screenshot": "assets/screenshots/help-me-select.png",
+  "_signals": {
+    "screenshotMode": "fullPage"
+  },
+  "renderedHtml": "pages/help-me-select.html"
+}

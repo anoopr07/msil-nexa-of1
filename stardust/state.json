@@ -1,0 +1,37 @@
+{
+  "site": {
+    "originUrl": "https://www.nexaexperience.com",
+    "name": "Maruti Suzuki NEXA"
+  },
+  "flow": "of1-pixel-perfect",
+  "phases": {
+    "extract": {
+      "status": "review",
+      "at": "2026-12-06T08:44:27.608Z",
+      "pages": [
+        "home",
+        "help-me-select",
+        "e-vitara",
+        "grand-vitara",
+        "jimny"
+      ]
+    }
+  },
+  "pages": {
+    "home": {
+      "extract": "extracted"
+    },
+    "help-me-select": {
+      "extract": "extracted"
+    },
+    "e-vitara": {
+      "extract": "extracted"
+    },
+    "grand-vitara": {
+      "extract": "extracted"
+    },
+    "jimny": {
+      "extract": "extracted"
+    }
+  }
+}

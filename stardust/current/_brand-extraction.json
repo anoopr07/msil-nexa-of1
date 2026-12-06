@@ -1,0 +1,572 @@
+{
+  "_provenance": {
+    "generatedBy": "of1-demo step 4 (manual aggregation of per-page captures)",
+    "fetchedAt": "2026-12-06T08:43:51.018Z",
+    "pages": [
+      "home",
+      "help-me-select",
+      "e-vitara",
+      "grand-vitara",
+      "jimny"
+    ]
+  },
+  "site": {
+    "name": "Maruti Suzuki NEXA",
+    "origin": "https://www.nexaexperience.com",
+    "lang": "en",
+    "market": "India",
+    "cityDefault": "Delhi"
+  },
+  "palette": {
+    "tokens": {
+      "#18171A": {
+        "role": "primary / page, header and footer background (--primary-main)"
+      },
+      "#FFFFFF": {
+        "role": "text and primary-button fill on dark"
+      },
+      "#F2F2F2": {
+        "role": "light surface, secondary text on dark (--nav-background-color)"
+      },
+      "#B2B2B2": {
+        "role": "muted text on dark, disabled button fill"
+      },
+      "#7B7777": {
+        "role": "tertiary grey fill"
+      },
+      "#515151": {
+        "role": "secondary text on light"
+      },
+      "#000000": {
+        "role": "text on light surfaces"
+      }
+    },
+    "cssDefinedAccents": {
+      "--primary-blue": "#19458B",
+      "--secondary-blue": "#D1E3FF",
+      "--tertiary-blue": "#408CF4",
+      "--anchor-nexa-color": "#00B2FF",
+      "--link-color": "#035FE6",
+      "--primary-red": "#C2220A",
+      "--tat-green-color": "#6B997E"
+    },
+    "accentNote": "Accent colours are defined as CSS variables but were not observed on the 5 captured pages; the visible palette is neutral (near-black, white, greys). Vehicle imagery supplies colour.",
+    "textColorsByUse": [
+      {
+        "value": "#000000",
+        "count": 1052,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#FFFFFF",
+        "count": 321,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#B2B2B2",
+        "count": 159,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#F2F2F2",
+        "count": 121,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#18171A",
+        "count": 92,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#0000EE",
+        "count": 69,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#515151",
+        "count": 59,
+        "pages": [
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#EBEBEB",
+        "count": 5,
+        "pages": [
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      }
+    ],
+    "backgroundsByUse": [
+      {
+        "value": "#18171A",
+        "count": 60,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#FFFFFF",
+        "count": 28,
+        "pages": [
+          "home",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#F2F2F2",
+        "count": 13,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#000000",
+        "count": 13,
+        "pages": [
+          "e-vitara",
+          "grand-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#B2B2B2",
+        "count": 11,
+        "pages": [
+          "help-me-select",
+          "e-vitara"
+        ]
+      },
+      {
+        "value": "#7B7777",
+        "count": 4,
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "value": "#171A1C",
+        "count": 1,
+        "pages": [
+          "grand-vitara"
+        ]
+      }
+    ]
+  },
+  "type": {
+    "families": [
+      {
+        "family": "Fira Sans",
+        "weights": [
+          300,
+          400,
+          500
+        ],
+        "role": "all UI, headings and body",
+        "files": [
+          "assets/fonts/firasans-light-300.woff2",
+          "assets/fonts/firasans-regular-400.woff2",
+          "assets/fonts/firasans-medium-500.woff2"
+        ],
+        "licensing": "unverified (self-hosted on the site; Fira Sans is published under the SIL OFL, confirm the served files)"
+      },
+      {
+        "family": "Kepler Std",
+        "weights": [
+          400,
+          700
+        ],
+        "role": "declared via @font-face, status unloaded on all captured pages; not observed in use"
+      },
+      {
+        "family": "roboto",
+        "weights": [
+          400,
+          700
+        ],
+        "role": "declared, unloaded; not observed in use"
+      }
+    ],
+    "scale": {
+      "heading": {
+        "xxl": "48px",
+        "xl": "40px",
+        "l": "32px",
+        "m": "24px",
+        "s": "20px",
+        "xs": "18px"
+      },
+      "body": {
+        "xxl": "64px",
+        "xlm": "56px",
+        "xl": "32px",
+        "x": "24px",
+        "m": "22px",
+        "sm": "20px",
+        "s": "18px",
+        "xs": "16px",
+        "xxs": "14px",
+        "xxxs": "12px"
+      },
+      "source": ":root variables --heading-font-size-* and --body-font-size-*"
+    },
+    "observed": {
+      "h1": "58px / 500 / letter-spacing 1.28px (home)",
+      "h2": "28px, 40px, 48px, 58px / 500, letter-spacing 0.36-1.28px",
+      "h3": "16-18px / 400-500",
+      "cta": "16-18px / 400, no text-transform",
+      "bodyBase": "22px / 33px line-height on body, most text 14-18px"
+    },
+    "scaleAudit": {
+      "kind": "No modular scale; named token steps",
+      "note": "Heading and body tokens are separate lists with overlapping values."
+    }
+  },
+  "shape": {
+    "radius": "0px on buttons, cards and inputs (square). 50% on carousel dots, 70px on one pill element.",
+    "shadows": "Almost none: one rgba(0,0,0,0.1) 0 2px 4px 0 and an inset focus ring.",
+    "headerHeight": "64px"
+  },
+  "components": {
+    "header": {
+      "height": 64,
+      "background": "#18171A",
+      "logos": [
+        "Nexa logo (left, white)",
+        "Maruti Suzuki logo (right)"
+      ],
+      "items": "Cars, Search, Compare, Buy, Owners, NEXA World, Profile; city selector (Delhi)"
+    },
+    "buttons": [
+      {
+        "name": "primary",
+        "style": "#FFFFFF fill, #18171A text, 0 radius, 16-18px / 400",
+        "examples": [
+          "Explore Now",
+          "Help Me Select",
+          "Test Drive",
+          "Check Now"
+        ]
+      },
+      {
+        "name": "secondary-outline",
+        "style": "transparent, #FFFFFF text on dark, 18px / 400",
+        "examples": [
+          "Build Your Own",
+          "Book Test Drive",
+          "Download Brochure"
+        ]
+      },
+      {
+        "name": "dark-fill",
+        "style": "#18171A fill, #FFFFFF text",
+        "examples": [
+          "Build Your Own",
+          "Download Brochure",
+          "Show Interest",
+          "Locate Now"
+        ]
+      },
+      {
+        "name": "text-link",
+        "style": "transparent, light text",
+        "examples": [
+          "Know More",
+          "Read more",
+          "Explore NEXA World"
+        ]
+      }
+    ],
+    "patterns": [
+      "Full-bleed video or photo hero with two CTAs",
+      "Sticky model sub-nav (Overview, Design, Comfort, Performance, Safety, Suzuki Connect, Configure, Eco-Solutions)",
+      "Numbered feature carousels",
+      "Variant cards with starting price",
+      "FAQ accordion",
+      "Register-interest modal (multi-step)",
+      "Showroom locator card",
+      "Dark footer with 6 link columns plus legal disclaimers"
+    ]
+  },
+  "voice": {
+    "heroHeadlines": [
+      {
+        "page": "home",
+        "text": "Discover Your Perfect Car"
+      },
+      {
+        "page": "help-me-select",
+        "text": "Help Me Select"
+      },
+      {
+        "page": "e-vitara",
+        "text": "e VITARA"
+      },
+      {
+        "page": "grand-vitara",
+        "text": "Panoramic Sunroof"
+      },
+      {
+        "page": "jimny",
+        "text": "Jimny: Where the roads end, your story begins"
+      }
+    ],
+    "tagline": "Created To Inspire Next-gen Greatness",
+    "metaDescription": "Experience Nexa's Premium and Luxury cars in India. Explore cars, new launches, offers, finance, locate dealers and more. Dive into the Nexa World.",
+    "samples": [
+      "Discover Your Perfect Car",
+      "Where the roads end, your story begins",
+      "Expression of Style and Elegance",
+      "Polyhedral Muscular Stance. Shaped by aerodynamics. Designed by your imagination.",
+      "Take a short quiz and discover the ideal car tailored for your lifestyle"
+    ],
+    "ctaFrequency": [
+      [
+        "Build Your Own",
+        5
+      ],
+      [
+        "TERMS OF USE",
+        5
+      ],
+      [
+        "PRIVACY POLICY",
+        5
+      ],
+      [
+        "CCP TERMS AND CONDITIONS",
+        5
+      ],
+      [
+        "SITE MAP",
+        5
+      ],
+      [
+        "CONTACT US",
+        5
+      ],
+      [
+        "Explore",
+        5
+      ],
+      [
+        "Download Brochure",
+        4
+      ],
+      [
+        "e VITARA",
+        3
+      ],
+      [
+        "Performance",
+        3
+      ],
+      [
+        "Safety",
+        3
+      ],
+      [
+        "Know More",
+        3
+      ]
+    ],
+    "register": "premium, aspirational, concise; Title Case headings; short imperative CTAs; no exclamation marks observed",
+    "repeatedHeadings": [
+      {
+        "text": "Created To Inspire Next-gen Greatness",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "NEXA Cars",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Technology",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Services & Parts",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "More From Us",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Quick Links",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Contact Us",
+        "pages": [
+          "home",
+          "help-me-select",
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "e VITARA",
+        "pages": [
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Vehicle Status & Alerts",
+        "pages": [
+          "e-vitara",
+          "grand-vitara"
+        ]
+      },
+      {
+        "text": "Frequently asked questions",
+        "pages": [
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "More From NEXA",
+        "pages": [
+          "e-vitara",
+          "jimny"
+        ]
+      },
+      {
+        "text": "Invicto",
+        "pages": [
+          "e-vitara",
+          "jimny"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "file": "assets/logo.svg",
+    "wordmark": "NEXA",
+    "fill": "white (for dark backgrounds)",
+    "size": "105x20",
+    "complete": true,
+    "secondary": "assets/logo-maruti-suzuki.svg",
+    "variantsNotCaptured": [
+      "light-background version",
+      "symbol-only mark"
+    ]
+  },
+  "favicon": {
+    "file": "assets/favicon.ico",
+    "note": "No <link rel=icon> in markup; /favicon.ico fetched directly (200, 1150 bytes)."
+  },
+  "tensions": [
+    {
+      "id": "subnav-default-links",
+      "evidence": "On /e-vitara the sticky sub-nav links computed to rgb(0,0,238) (browser default blue) at 14px and 22px; the model pages otherwise use white/grey on near-black.",
+      "confidence": "medium; measured computed style, not visually confirmed in the screenshot"
+    },
+    {
+      "id": "unused-font-declarations",
+      "evidence": "Kepler Std and roboto are declared with @font-face but status \"unloaded\" on all 5 pages; only Fira Sans is used.",
+      "confidence": "high"
+    },
+    {
+      "id": "css-variable-sprawl",
+      "evidence": "Over 320 :root custom properties per page, including three different red scales and six blue shades, while the visible palette is neutral.",
+      "confidence": "high"
+    },
+    {
+      "id": "heavy-media",
+      "evidence": "Video elements per page: home 1, e-vitara 3, jimny 12, grand-vitara 13. Grand Vitara page height 14,217px.",
+      "confidence": "high; performance impact not measured"
+    }
+  ],
+  "coverage": {
+    "pagesExtracted": 5,
+    "capped": true,
+    "note": "Scoped to the 5 key pages from step 3 decisions, not a site-wide crawl (sitemap lists about 26,000 URLs)."
+  }
+}

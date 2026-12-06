@@ -1,0 +1,1966 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright-cli",
+    "fetchedAt": "2026-12-06T08:43:51.018Z",
+    "waitMs": 12000,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "viewport": "default (playwright-cli tab)",
+    "note": "Captured by in-page eval via playwright-cli; the bundled crawl.mjs could not run (no Node playwright module in this runtime)."
+  },
+  "url": "https://www.nexaexperience.com/jimny",
+  "slug": "jimny",
+  "path": "/jimny",
+  "title": "Maruti Suzuki Nexa Jimny - Interior, Exterior, Off-roading Performance and Safety Features",
+  "lang": "en",
+  "metaDescription": "Maruti Suzuki Nexa Jimny, off-roading SUV, designed for purity of function. Discover Jimny features, tough design, and powerful performance. Starting from 12.32 Lakh *ex-showroom. Book a test drive.",
+  "og": {
+    "title": "Maruti Suzuki Nexa Jimny - Interior, Exterior, Off-roading Performance and Safety Features",
+    "description": "Maruti Suzuki NEXA Jimny, off-roading SUV designed for purity of function. Discover Jimny features, tough design and performance. Starting from ₹12.32 lakh*. Book a test drive.",
+    "image": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:af9ad84d-5c1e-4f92-ba30-bf9b0f4cb6a0/as/Nexa-Logo.png?width=2000"
+  },
+  "themeColor": null,
+  "canonical": "https://www.nexaexperience.com/jimny",
+  "heroHeadline": "Jimny: Where the roads end, your story begins",
+  "heroLede": "Over 5 decades of legacy, chiseled with a modern edge.",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Jimny: Where the roads end, your story begins",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "54px",
+      "color": "rgb(255, 255, 255)",
+      "y": 1084
+    },
+    {
+      "level": 2,
+      "text": "Built Tough, Inside and Out",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "normal",
+      "color": "rgb(24, 23, 26)",
+      "y": 2403
+    },
+    {
+      "level": 2,
+      "text": "Performance to Conquer Any Terrain",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 5847
+    },
+    {
+      "level": 3,
+      "text": "ALLGRIP PRO",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 6207
+    },
+    {
+      "level": 3,
+      "text": "Rigid Axle Suspension",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 6263
+    },
+    {
+      "level": 3,
+      "text": "Ladder Frame Chassis",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 6315
+    },
+    {
+      "level": 3,
+      "text": "Responsive 1.5 L K15B Engine with Wide Rpm Range",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 6367
+    },
+    {
+      "level": 4,
+      "text": "Versatile 4-wheel drive with ALLGRIP PRO.",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 6315
+    },
+    {
+      "level": 2,
+      "text": "Safety First with Jimny",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "58px",
+      "color": "rgb(255, 255, 255)",
+      "y": 6615
+    },
+    {
+      "level": 3,
+      "text": "6 Airbags",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 6975
+    },
+    {
+      "level": 3,
+      "text": "Hill Hold Assist",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7031
+    },
+    {
+      "level": 3,
+      "text": "Hill Descent Control",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7083
+    },
+    {
+      "level": 3,
+      "text": "Brake Limited Slip Differential",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(178, 178, 178)",
+      "y": 7135
+    },
+    {
+      "level": 2,
+      "text": "Customize Your Jimny",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.28px",
+      "lineHeight": "72px",
+      "color": "rgb(24, 23, 26)",
+      "y": 7383
+    },
+    {
+      "level": 2,
+      "text": "Jimny Variants",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "normal",
+      "color": "rgb(24, 23, 26)",
+      "y": 8452
+    },
+    {
+      "level": 3,
+      "text": "Automatic Transmission",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8597
+    },
+    {
+      "level": 4,
+      "text": "Zeta AT| Alpha AT",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8641
+    },
+    {
+      "level": 3,
+      "text": "Manual Transmission",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "32px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8597
+    },
+    {
+      "level": 4,
+      "text": "Zeta MT| Alpha MT",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 8641
+    },
+    {
+      "level": 3,
+      "text": "Find the NEXA Showroom Near You.",
+      "fontSize": "28px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.64px",
+      "lineHeight": "36px",
+      "color": "rgb(24, 23, 26)",
+      "y": 9142
+    },
+    {
+      "level": 3,
+      "text": "Hello, Register your interest!",
+      "fontSize": "28px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.64px",
+      "lineHeight": "36px",
+      "color": "rgb(24, 23, 26)",
+      "y": 9142
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked questions",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "1.12px",
+      "lineHeight": "normal",
+      "color": "rgb(255, 255, 255)",
+      "y": 9656
+    },
+    {
+      "level": 2,
+      "text": "What is the mileage of Jimny?",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "20px",
+      "color": "rgb(255, 255, 255)",
+      "y": 9672
+    },
+    {
+      "level": 2,
+      "text": "More From NEXA",
+      "fontSize": "40px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.96px",
+      "lineHeight": "54px",
+      "color": "rgb(255, 255, 255)",
+      "y": 9949
+    },
+    {
+      "level": 3,
+      "text": "e VITARA",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "Invicto",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "Jimny",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "XL6",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "Grand Vitara",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "FRONX",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 3,
+      "text": "Baleno",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(178, 178, 178)",
+      "y": 10027
+    },
+    {
+      "level": 2,
+      "text": "Created To Inspire Next-gen Greatness",
+      "fontSize": "40px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "0.96px",
+      "lineHeight": "54px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10378
+    },
+    {
+      "level": 3,
+      "text": "NEXA Cars",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    },
+    {
+      "level": 3,
+      "text": "Technology",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    },
+    {
+      "level": 3,
+      "text": "Services & Parts",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    },
+    {
+      "level": 3,
+      "text": "More From Us",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    },
+    {
+      "level": 3,
+      "text": "Quick Links",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    },
+    {
+      "level": 3,
+      "text": "Contact Us",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "transform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "y": 10550
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Delhi",
+      "href": null,
+      "cls": "location-btn no-overlay overlay_click",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(242, 242, 242)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Download Brochure",
+      "href": "https://www.nexaexperience.com/pdf-viewer?pdf=%2Fcontent%2Fdam%2Fmsil%2Fnexa%2Fin%2Fen%2Fassets%2Fcars%2Fjimny%2Fdocuments%2FNEXA-Jimny-Brochure.pdf",
+      "cls": "button cta__new-outlined btn-lg",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Book Now",
+      "href": "/ebook?modelCd=JM&variantCd=JMA4EZ2&colorcd=WBH&step=select-vehicle",
+      "cls": "button primary-white-btn btn-lg",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(24, 23, 26)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Overview",
+      "href": "https://www.nexaexperience.com/jimny#design-highlights",
+      "cls": "nav-button active",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Variants and Pricing",
+      "href": "https://www.nexaexperience.com/jimny/price#variant-filter-list",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Build Your Own",
+      "href": "https://www.nexaexperience.com/configurator/jimny",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Exterior",
+      "href": "https://www.nexaexperience.com/jimny#exterior-carousel",
+      "cls": "nav-button active",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Interior",
+      "href": "https://www.nexaexperience.com/jimny#interior-carousel",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Performance",
+      "href": "https://www.nexaexperience.com/jimny#performance-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Safety",
+      "href": "https://www.nexaexperience.com/jimny#safety-tab-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Configure",
+      "href": "https://www.nexaexperience.com/jimny#config-360-view",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Powertrains",
+      "href": "https://www.nexaexperience.com/jimny#powertrain-block",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Register Your Interest",
+      "href": "https://www.nexaexperience.com/jimny#dealer-cards",
+      "cls": "nav-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 238)",
+      "radius": "0px",
+      "fs": "22px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "View in 3D",
+      "href": "/configurator/jimny",
+      "cls": "car-detail-text-content--cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(24, 23, 26)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Previous Slide",
+      "href": null,
+      "cls": "prev-arrow splide__arrow splide__arrow--prev",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Next Slide",
+      "href": null,
+      "cls": "next-arrow splide__arrow splide__arrow--next",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Test Drive",
+      "href": "/book-a-test-drive",
+      "cls": "cta-btn ",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Previous Slide",
+      "href": null,
+      "cls": "prev-arrow splide__arrow splide__arrow--prev",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Next Slide",
+      "href": null,
+      "cls": "next-arrow splide__arrow splide__arrow--next",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Read more",
+      "href": null,
+      "cls": "expand-collapse-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "12px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Build Your Own",
+      "href": "/configurator/jimny",
+      "cls": "view360__primary-btn",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore",
+      "href": "#",
+      "cls": "powertrain-item-top-cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore",
+      "href": "#",
+      "cls": "powertrain-item-top-cta",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Explore All Variants",
+      "href": "https://www.nexaexperience.com/jimny/price#variant-filter-list",
+      "cls": "primary-black-btn",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Download Brochure",
+      "href": "https://www.nexaexperience.com/content/dam/msil/nexa/in/en/assets/cars/jimny/documents/NEXA-Jimny-Brochure.pdf",
+      "cls": "secondary-black-btn",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(24, 23, 26)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Locate Now",
+      "href": "/connect-to-dealer?modelCd=JM",
+      "cls": "button primary__btn",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(235, 235, 235)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Show Interest",
+      "href": "#ComponentId",
+      "cls": "button primary__btn open-ryi-modal",
+      "bg": "rgb(24, 23, 26)",
+      "color": "rgb(235, 235, 235)",
+      "radius": "0px",
+      "fs": "16px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "What is the mileage of Jimny?",
+      "href": null,
+      "cls": "faq-item-title active",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "0px",
+      "fs": "13.3333px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "View More FAQs",
+      "href": null,
+      "cls": "faq-toggle-button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "500",
+      "tt": "none"
+    },
+    {
+      "text": "e VITARA",
+      "href": "/e-vitara",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Invicto",
+      "href": "/invicto",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Jimny",
+      "href": "/jimny",
+      "cls": "car-link active",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "500",
+      "tt": "none"
+    },
+    {
+      "text": "XL6",
+      "href": "/xl6",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Grand Vitara",
+      "href": "/grand-vitara",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "FRONX",
+      "href": "/fronx",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "Baleno",
+      "href": "/baleno",
+      "cls": "car-link",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(178, 178, 178)",
+      "radius": "0px",
+      "fs": "18px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "TERMS OF USE",
+      "href": "https://www.nexaexperience.com/terms-of-use",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "PRIVACY POLICY",
+      "href": "https://www.nexaexperience.com/privacy-policy#0",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CCP TERMS AND CONDITIONS",
+      "href": "https://www.nexaexperience.com/ccp-terms-and-conditions",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "SITE MAP",
+      "href": "https://www.nexaexperience.com/sitemap",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    },
+    {
+      "text": "CONTACT US",
+      "href": "https://www.nexaexperience.com/contact-us",
+      "cls": "link-column__list",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "fs": "14px",
+      "fw": "400",
+      "tt": "none"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:af9ad84d-5c1e-4f92-ba30-bf9b0f4cb6a0/as/Nexa-Logo.svg",
+      "alt": "Nexa Logo",
+      "w": 105,
+      "h": 20,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e22ba045-a850-4c6f-83ac-419eede3e1a7/as/ev-icon-tab.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--f2729c79-aaa0-4b66-bdaa-9db245476240/Baleno_Nav_final.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Baleno ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--bc579285-7150-46e4-a296-ba0a8a7fc07c/NEXA_Invicto_Front_left_3_4_shot_op_02_v3_6.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Invicto ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--579b148e-a2cc-4fdd-b8c5-e334563a9b62/NEXA_Evitara.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "e VITARA ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--aeca43f2-bf7f-4230-9ca1-f6964c6a4535/jimny_header_image_front_tilted_view.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Jimny ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--918d528f-4d3f-4612-a6f5-ab893889d689/XL6_FrontTilted_335x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "XL6  ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--cc9b0bc0-7133-42d1-b085-e6acead078b2/Grand_Vitara_Header_Image.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Grand Vitara ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/dynamicmedia/deliver/dm-aid--7fbe558e-dbc9-4f91-97ed-7ef0b0e6403f/_35x185.jpg?quality=80&preferwebp=true&width=300",
+      "alt": "Fronx ",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:09fbe60a-a984-4f74-93c7-7c30c428c742/as/GV-Homepage-Menu-Image.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Find your perfect match",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:3d9872f9-75e4-4a90-a18c-a7ec38b534f9/as/Compare_Car_Header_Navigation.png?height=114&width=391",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:365828d4-fbbe-4793-a9e5-45ec0d6374b3/as/MarutiSuzuki-Logo.svg",
+      "alt": "Maruti Suzuki",
+      "w": 166,
+      "h": 19,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a18d4d0a-b28d-467b-bf39-9bf327cc47d5/as/search-1.svg",
+      "alt": "Search",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:9ce4ef62-39ff-4dc7-9b07-34283ca6320d/as/compare.svg",
+      "alt": "Compare",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fc7f4b0c-25d7-4a0d-a133-e445f7224ecf/as/buy.svg",
+      "alt": "Buy",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:161e4a2b-d275-4a0c-9df6-86214a96aa23/as/owners.svg",
+      "alt": "Owners",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:21ed61a1-077f-480e-9bd5-e968ab4976b3/as/world.svg",
+      "alt": "NEXA World",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:328adeac-4e87-4703-8063-f30f7b238bac/as/Profile_Icon.svg",
+      "alt": "Profile",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1fbdb197-1a63-4f37-b9a5-7791df821762/as/GV-Thumbnail.jpg?height=328&width=750&id=1&preferwebp=true",
+      "alt": "Image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e19f6ef7-6f06-4bfd-b5bc-3b006661f349/as/call_24dp_FILL0_wght300_GRAD0_opsz24-1.svg",
+      "alt": "Phone",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d28e9467-c1c8-4550-8609-384176abb599/as/outgoing_mail.svg",
+      "alt": "email",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:64b94acd-90a8-4baa-991d-87ecdd004604/as/ic_baseline-whatsapp.svg",
+      "alt": "whatsapp",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:49997edc-1e0c-438b-892d-bb0a6c7fdd93/as/ios-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "ios app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:198c7d55-6060-4092-8327-ee1f4a7aec36/as/android-app-download.jpg?height=40&width=750&id=1&preferwebp=true",
+      "alt": "Android app download",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5716197a-a15e-424a-ad05-52b52dada745/as/JIMNY_fold_desktop_image.png?width=2000&id=1&preferwebp=true",
+      "alt": "LCP Image",
+      "w": 2000,
+      "h": 1125,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a5e30073-29b2-4840-a81e-3d1f25f60b5e/as/Nexa_Jimny_black_15_05.png?width=750&id=1&preferwebp=true",
+      "alt": "",
+      "w": 450,
+      "h": 179,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:65369676-307b-43a0-a0b5-1c995495ed23/as/JIMNY_fold_desktop_image.png?width=2000&id=1&preferwebp=true",
+      "alt": "video poster",
+      "w": 2000,
+      "h": 1125,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:b4845794-4a5c-4a35-82e1-f8a4e95f8a91/as/jimny-logo.svg",
+      "alt": "Jimny",
+      "w": 200,
+      "h": 67,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:b4845794-4a5c-4a35-82e1-f8a4e95f8a91/as/jimny-logo.svg",
+      "alt": "Jimny",
+      "w": 200,
+      "h": 67,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:b3af7210-4c94-45ea-9063-8e44d3c3baa5/as/Jimny_mob_ALLGRIP-PRO.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5ebe6169-cab8-4238-9085-69b791c600de/as/Jimny_mob_Ladder-Frame-Chassis.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f6a44fef-0dc9-4a5a-b88b-eb51e65c4bc8/as/Jimny_mob_Rigid-Axle-Suspension.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d708bc57-d561-4276-aaf2-4261089e3cfa/as/Jimny_mob_Responsive-1.5-L-K15B-Engine-with-Wide-Rpm-Range.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e1f71819-1ba7-4856-8fe1-be95e4674ec2/as/Jimny_All-Grip-Pro-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e78989ce-fe2e-4c96-8690-9f130a7a96e2/as/Jimny_image_Ladder-Frane-Chasis-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:014986fa-abff-4ecc-843d-f8ead83d4bf8/as/Jimny_Rigid-Axle-Suspension-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:dc57ebc6-2eb3-4885-a437-dd1e248ed45f/as/Jimny_Engine-Performance-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d3a83699-f4c0-48e7-b2c2-0cedeca6fd48/as/Jimny_mob_6-Airbags.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a61ad930-207d-4a35-8ead-3e84a1cf392c/as/Jimny_mob_Hill-Descent-Control.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fb5df69d-ec60-4258-b87f-5593e137782f/as/Jimny_mob_Hill-Hold-Assist.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:471fbc06-4e65-440e-95d8-574cb09973c9/as/Jimny_mob_Brake-Limited-Slip-Differential.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:17162065-58db-4704-85de-851ac45dc011/as/Jimny_6-Airbags-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:8d492296-3c91-48ee-8b66-53de5695e87f/as/Jimny_Hill-Hold-Assist-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:1ca0a5c7-164b-49cc-84b3-4efe9c2149fc/as/Jimny_Hill-Descent-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:4da5d5ba-c2d8-46d6-a2f3-bc27c26b8e1e/as/Jimny_Brake-LSD-13.png?width=750&id=1&preferwebp=true",
+      "alt": "Image Description",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:65257d76-246f-4126-9e4f-737e201e9044/as/Interior-Loader.jpg?height=1969&width=750&id=1&preferwebp=true",
+      "alt": "Loader",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:2a31eb9e-6b3a-4013-b103-b27531fd5a2f/as/front-tilted-335x185.png?width=750&id=1&preferwebp=true",
+      "alt": "carImage",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:332cd900-f9f0-4e59-8b8f-91f6ddbcd0d6/as/Vector.png?width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:332cd900-f9f0-4e59-8b8f-91f6ddbcd0d6/as/Vector.png?height=8&width=14",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:2a31eb9e-6b3a-4013-b103-b27531fd5a2f/as/front-tilted-335x185.png?width=750&id=1&preferwebp=true",
+      "alt": "carImage",
+      "w": 0,
+      "h": 0,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:332cd900-f9f0-4e59-8b8f-91f6ddbcd0d6/as/Vector.png?width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:332cd900-f9f0-4e59-8b8f-91f6ddbcd0d6/as/Vector.png?height=8&width=14",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:4060df6c-db0c-47c2-8895-64589424487a/as/Showroom_Teaser_800x584.jpg?height=584&width=2000&id=1&preferwebp=true",
+      "alt": "image",
+      "w": 800,
+      "h": 584,
+      "visible": true
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f0a7c0a6-6b79-47d4-a08b-595faed85438/as/RegisterInterest_Jimny_desk.jpg?height=1037&width=750&id=1&preferwebp=true",
+      "alt": "/adobe/assets/urn:aaid:aem:f0a7c0a6-6b79-47d4-a08b-595faed85438/as/RegisterInterest_Jimny_desk.jpg?height=1037&width=1038",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "src": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:56c36d73-c238-41b1-acfe-4407a513d7d0/as/iconoir_facebook.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    }
+  ],
+  "cssBackgrounds": [
+    {
+      "sel": "span.brand-film__play-btn",
+      "bg": "url(\"https://www.nexaexperience.com/icons/play-icon.svg\")"
+    },
+    {
+      "sel": "button.prev-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "button.next-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "span.north-east_arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/north_east-white-20x20.svg\")"
+    },
+    {
+      "sel": "button.prev-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "button.next-arrow",
+      "bg": "url(\"https://www.nexaexperience.com/icons/carousel-black.svg\")"
+    },
+    {
+      "sel": "div.slide-icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/slide-left.svg\")"
+    },
+    {
+      "sel": "div.slide-icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/slide_right.svg\")"
+    },
+    {
+      "sel": "span.toggle_icon",
+      "bg": "url(\"https://www.nexaexperience.com/icons/minus.svg\")"
+    },
+    {
+      "sel": "div.scroll-icon",
+      "bg": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"20\\\" height=\\\"36\\\" viewBox=\\\"0 0 20 36\\\" fill=\\\"none\\\"><rect x=\\\"1\\\" y=\\\"1\\\" width=\\\"18\\\" height=\\\"28\\\" rx=\\\"8\\\" stroke=\\\"%23f"
+    }
+  ],
+  "sections": [
+    {
+      "cls": "section fragment-container hero-banner-car-detail-",
+      "heading": null,
+      "y": 64,
+      "h": 924,
+      "bg": "rgb(0, 0, 0)",
+      "textLen": 76
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 64,
+      "h": 924,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 76
+    },
+    {
+      "cls": "section brand-film-carousel-container",
+      "heading": "Jimny: Where the roads end, your story begins",
+      "y": 988,
+      "h": 1240,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 45
+    },
+    {
+      "cls": "brand-film-carousel-wrapper",
+      "heading": "Jimny: Where the roads end, your story begins",
+      "y": 988,
+      "h": 1240,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 45
+    },
+    {
+      "cls": "section secondary-navigation-container fragment-co",
+      "heading": "Built Tough, Inside and Out",
+      "y": 2227,
+      "h": 7680,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 3008
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": "Built Tough, Inside and Out",
+      "y": 2331,
+      "h": 385,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 93
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 2715,
+      "h": 825,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 492
+    },
+    {
+      "cls": "car-detail-interior-video-wrapper withOutAnimation",
+      "heading": null,
+      "y": 3540,
+      "h": 1436,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 69
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": null,
+      "y": 4975,
+      "h": 776,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 611
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Performance to Conquer Any Terrain",
+      "y": 5751,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 190
+    },
+    {
+      "cls": "highlight-tabs-wrapper",
+      "heading": "Safety First with Jimny",
+      "y": 6519,
+      "h": 768,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 216
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": "Customize Your Jimny",
+      "y": 7271,
+      "h": 1085,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 120
+    },
+    {
+      "cls": "powertrains-wrapper",
+      "heading": "Jimny Variants",
+      "y": 8356,
+      "h": 695,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 608
+    },
+    {
+      "cls": "teaser-list-wrapper",
+      "heading": "Find the NEXA Showroom Near You.",
+      "y": 9050,
+      "h": 510,
+      "bg": "rgb(24, 23, 26)",
+      "textLen": 240
+    },
+    {
+      "cls": "fragment-wrapper",
+      "heading": "Frequently asked questions",
+      "y": 9560,
+      "h": 347,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 233
+    },
+    {
+      "cls": "section more-from-nexa-container scrollbar-contain",
+      "heading": "More From NEXA",
+      "y": 9905,
+      "h": 409,
+      "bg": "rgb(24, 23, 26)",
+      "textLen": 79
+    },
+    {
+      "cls": "more-from-nexa-wrapper",
+      "heading": "More From NEXA",
+      "y": 9905,
+      "h": 206,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 67
+    },
+    {
+      "cls": "scrollbar-wrapper",
+      "heading": null,
+      "y": 10111,
+      "h": 203,
+      "bg": "rgba(0, 0, 0, 0)",
+      "textLen": 11
+    }
+  ],
+  "header": {
+    "h": 64,
+    "links": [
+      {
+        "t": "",
+        "h": "/"
+      },
+      {
+        "t": "",
+        "h": "https://www.marutisuzuki.com/"
+      }
+    ],
+    "bg": "rgb(24, 23, 26)"
+  },
+  "footer": {
+    "headings": [
+      "Created To Inspire Next-gen Greatness",
+      "NEXA Cars",
+      "Technology",
+      "",
+      "Services & Parts",
+      "More From Us",
+      "Quick Links",
+      "Contact Us"
+    ],
+    "bg": "rgb(24, 23, 26)",
+    "links": 5
+  },
+  "media": {
+    "videos": 12,
+    "iframes": 1,
+    "inlineSvgs": 2,
+    "forms": 2,
+    "images": 60
+  },
+  "computed": {
+    "body": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "fontFamily": "\"Fira Sans\", \"Fira Sans Fallback\", sans-serif",
+      "fontSize": "22px",
+      "lineHeight": "33px"
+    },
+    "census": {
+      "color": [
+        [
+          "rgb(0, 0, 0)",
+          302
+        ],
+        [
+          "rgb(255, 255, 255)",
+          66
+        ],
+        [
+          "rgb(178, 178, 178)",
+          34
+        ],
+        [
+          "rgb(24, 23, 26)",
+          23
+        ],
+        [
+          "rgb(242, 242, 242)",
+          19
+        ],
+        [
+          "rgb(0, 0, 238)",
+          15
+        ],
+        [
+          "rgb(81, 81, 81)",
+          13
+        ],
+        [
+          "rgb(222, 220, 220)",
+          2
+        ],
+        [
+          "rgb(235, 235, 235)",
+          2
+        ],
+        [
+          "rgb(201, 211, 215)",
+          1
+        ]
+      ],
+      "bg": [
+        [
+          "rgb(24, 23, 26)",
+          16
+        ],
+        [
+          "rgb(255, 255, 255)",
+          9
+        ],
+        [
+          "rgb(0, 0, 0)",
+          5
+        ],
+        [
+          "rgb(242, 242, 242)",
+          2
+        ],
+        [
+          "rgb(123, 119, 119)",
+          1
+        ]
+      ],
+      "fontFamily": [
+        [
+          "Fira Sans",
+          468
+        ],
+        [
+          "Arial",
+          9
+        ]
+      ],
+      "fontSize": [
+        [
+          "22px",
+          303
+        ],
+        [
+          "16px",
+          39
+        ],
+        [
+          "18px",
+          31
+        ],
+        [
+          "12px",
+          30
+        ],
+        [
+          "14px",
+          27
+        ],
+        [
+          "20px",
+          19
+        ],
+        [
+          "13.3333px",
+          9
+        ],
+        [
+          "48px",
+          6
+        ],
+        [
+          "24px",
+          5
+        ],
+        [
+          "40px",
+          3
+        ],
+        [
+          "32px",
+          2
+        ],
+        [
+          "28px",
+          2
+        ],
+        [
+          "10px",
+          1
+        ]
+      ],
+      "fontWeight": [
+        [
+          "400",
+          419
+        ],
+        [
+          "500",
+          46
+        ],
+        [
+          "300",
+          12
+        ]
+      ],
+      "radius": [
+        [
+          "70px",
+          1
+        ]
+      ],
+      "shadow": [
+        [
+          "rgba(0, 0, 0, 0.1) 0px 2px 4px 0px",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0) 0px 0px 0px 200px inset, rgb(255, 255, 255) 0px 0px 0px 1px ins",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0) 0px 0px 0px 200px inset, rgb(24, 23, 26) 0px 0px 0px 1px inset",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0) 0px 0px 0px 200px inset, rgb(0, 0, 0) 0px 0px 0px 1px inset",
+          1
+        ]
+      ]
+    },
+    "fonts": [
+      {
+        "family": "roboto-fallback",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "roboto",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "300",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "400",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "Fira Sans",
+        "weight": "500",
+        "style": "normal",
+        "status": "loaded"
+      },
+      {
+        "family": "font-awesome",
+        "weight": "normal",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "700",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "italic",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Kepler Std Fallback",
+        "weight": "400",
+        "style": "normal",
+        "status": "unloaded"
+      }
+    ],
+    "cssCustomProperties": {
+      "--primary-main": "#18171a",
+      "--primary-blue": "#19458b",
+      "--secondary-main": "#515151",
+      "--tertiary-white": "#fff",
+      "--tertiary-light-grey": "#f2f2f2",
+      "--tertiary-medium-grey": "#b2b2b2",
+      "--tertiary-deep-Grey": "#767879",
+      "--tertiary-medium-dark-grey": "#7b7777",
+      "--tertiary-black": "#000",
+      "--primary-red": "#c2220a",
+      "--secondary-red": "#f8dada",
+      "--list-bg-black": "#252525",
+      "--secondary-blue": "#d1e3ff",
+      "--shadow-color": "#0000000f",
+      "--tertiary-grey": "#e3e3e3",
+      "--secondary-gray-10": "#fff",
+      "--secondary-gray-20": "#f5f5f5",
+      "--secondary-gray-30": "#f1f1f1",
+      "--secondary-gray-40": "#dfdfdf",
+      "--secondary-gray-50": "#f4f4f4",
+      "--secondary-gray-60": "#f2f2f2f2",
+      "--secondary-gray-80": "#f7f7f7",
+      "--secondary-gray-90": "#ddd",
+      "--secondary-gray-100": "#ededed",
+      "--secondary-gray-200": "#d8d8d8",
+      "--secondary-gray-300": "#c4c4c4",
+      "--secondary-gray-400": "#aeafaf",
+      "--secondary-gray-500": "#97999b",
+      "--secondary-gray-600": "#818487",
+      "--secondary-gray-700": "#6c6f72",
+      "--secondary-gray-800": "#575a5e",
+      "--secondary-gray-900": "#434649",
+      "--grayish-blue": "#c9d3d7",
+      "--link-color": "#035fe6",
+      "--link-hover-color": "#136ff6",
+      "--background-color": "white",
+      "--light-color": "#eee",
+      "--dark-color": "#ccc",
+      "--text-color": "black",
+      "--nav-background-color": "#f2f2f2",
+      "--primary-red-500": "#f00",
+      "--primary-red-515": "#ff1515",
+      "--primary-red-545": "#dc3545",
+      "--tertiary-red": "#dc3545",
+      "--tertiary-blue": "#408cf4",
+      "--tertiary-green": "#28a745",
+      "--primary-blue-350": "var(--tertiary-black)",
+      "--tertiary-tight-grey": "#f2f2f2",
+      "--table-border-color": "#dee2e6",
+      "--backdrop-color": "rgba(0, 0, 0, 0.8)",
+      "--anchor-nexa-color": "#00b2ff",
+      "--body-font-family": "var(--font-primary-nexa)",
+      "--heading-font-family": "var(--body-font-family)",
+      "--font-primary-nexa": "'Fira Sans', 'Fira Sans Fallback', sans-serif",
+      "--body-font-size-xxl": "64px",
+      "--body-font-size-xlm": "56px",
+      "--body-font-size-xl": "32px",
+      "--body-font-size-x": "24px",
+      "--body-font-size-m": "22px",
+      "--body-font-size-sm": "20px",
+      "--body-font-size-s": "18px",
+      "--body-font-size-xs": "16px",
+      "--body-font-size-xxs": "14px",
+      "--body-font-size-xxxs": "12px",
+      "--body-font-size-xxxxs": "10px",
+      "--heading-font-size-xxl": "48px",
+      "--heading-font-size-xl": "40px",
+      "--heading-font-size-l": "32px",
+      "--heading-font-size-m": "24px",
+      "--heading-font-size-s": "20px",
+      "--heading-font-size-xs": "18px",
+      "--heading-font-1-mob": "1.25rem",
+      "--heading-font-2-mob": "2.5rem",
+      "--heading-font-3-mob": "1.75rem",
+      "--heading-font-4-mob": "1.25rem",
+      "--heading-font-5-mob": "1.375rem",
+      "--heading-font-6-mob": "2rem",
+      "--heading-font-7-mob": "3.875rem",
+      "--heading-font-8-mob": "1rem",
+      "--heading-font-9-mob": "3rem",
+      "--heading-font-11-mob-text-small": "0.75rem",
+      "--heading-font-12-mob": "1.125rem",
+      "--heading-font-15-mob-sub-heading": "1.5rem",
+      "--heading-font-16-mob-display": "2.25rem",
+      "--heading-font-17-mob-text-medium": "1.625rem",
+      "--heading-font-18-mob-text-small": "0.875rem",
+      "--heading-font-19-mob-text-small": "0.625rem",
+      "--heading-font-20-mob-text-small": "0.9375rem",
+      "--heading-font-21-mob-text-small": "1.0625rem",
+      "--heading-font-22-mob-text-small": "0.688rem",
+      "--heading-font-23-mob-text-small": "0.6875rem",
+      "--heading-font-1-mob-kepler": "1.125rem",
+      "--heading-font-2-mob-kepler": "1.5rem",
+      "--heading-font-3-mob-kepler": "2rem",
+      "--heading-font-4-mob-kepler": "3rem",
+      "--heading-font-1-des-kepler": "1.5rem",
+      "--heading-font-2-des-kepler": "2rem",
+      "--heading-font-3-des-kepler": "3rem",
+      "--heading-font-4-des-kepler": "4rem",
+      "--heading-font-5-des-kepler": "5.25rem",
+      "--heading-font-6-des-kepler": "3.5rem",
+      "--heading-font-7-des-kepler": "2.5rem",
+      "--heading-font-1-des": "2rem",
+      "--heading-font-2-des": "2.5rem",
+      "--heading-font-3-des": "2rem",
+      "--heading-font-4-des": "3.625rem",
+      "--heading-font-5-des": "3rem",
+      "--heading-font-6-des": "2.25rem",
+      "--heading-font-7-des": "1.25rem",
+      "--heading-font-12-des": "1.5rem",
+      "--heading-font-13-des": "3rem",
+      "--heading-font-14-des": "1.625rem",
+      "--heading-font-15-des": "4rem",
+      "--heading-font-16-des": "1.125rem",
+      "--heading-font-17-des": "1.75rem",
+      "--heading-font-18-des": "1.875rem",
+      "--heading-font-19-des": "1.375rem",
+      "--heading-font-20-des": "1rem",
+      "--heading-font-21-des": "0.75rem",
+      "--heading-font-22-des": "0.875rem",
+      "--heading-font-23-des": ".8125rem",
+      "--heading-font-24-des": "3.5rem",
+      "--primary-main-color": "#18171a",
+      "--secondary-main-color": "#fff",
+      "--tertiary-main-color": "#18171a"
+    }
+  },
+  "docHeight": 10925,
+  "screenshot": "assets/screenshots/jimny.png",
+  "_signals": {
+    "screenshotMode": "fullPage"
+  },
+  "renderedHtml": "pages/jimny.html"
+}

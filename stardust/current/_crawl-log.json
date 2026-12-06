@@ -1,0 +1,80 @@
+{
+  "_provenance": {
+    "generatedBy": "of1-demo step 4",
+    "fetchedAt": "2026-12-06T08:43:51.018Z"
+  },
+  "origin": "https://www.nexaexperience.com",
+  "discovery": {
+    "method": "step 3 decisions (key pages); sitemap.xml has about 26,000 URLs, not crawled",
+    "fetchTechnique": "playwright-cli open + in-page eval (headless-friendly, no bot block encountered)",
+    "userChoice": "/, /help-me-select, /e-vitara, /grand-vitara, /jimny"
+  },
+  "consent": {
+    "method": "none needed; no consent banner observed on the 5 pages"
+  },
+  "crawl": {
+    "pages": [
+      {
+        "slug": "home",
+        "url": "https://www.nexaexperience.com/",
+        "status": "extracted"
+      },
+      {
+        "slug": "help-me-select",
+        "url": "https://www.nexaexperience.com/help-me-select",
+        "status": "extracted"
+      },
+      {
+        "slug": "e-vitara",
+        "url": "https://www.nexaexperience.com/e-vitara",
+        "status": "extracted"
+      },
+      {
+        "slug": "grand-vitara",
+        "url": "https://www.nexaexperience.com/grand-vitara",
+        "status": "extracted"
+      },
+      {
+        "slug": "jimny",
+        "url": "https://www.nexaexperience.com/jimny",
+        "status": "extracted"
+      }
+    ],
+    "failures": []
+  },
+  "visionCheck": [
+    {
+      "slug": "home",
+      "verdict": "ok",
+      "notes": "dark landing, hero, cards render"
+    },
+    {
+      "slug": "help-me-select",
+      "verdict": "ok",
+      "notes": "quiz intro with Jimny hero image"
+    },
+    {
+      "slug": "e-vitara",
+      "verdict": "ok",
+      "notes": "viewport-only screenshot (full-page capture failed with a call-stack error); hero blue e VITARA visible"
+    },
+    {
+      "slug": "grand-vitara",
+      "verdict": "suspect",
+      "notes": "full-page capture is mostly black below the fold (lazy video/carousels did not paint); text and structure captured from DOM"
+    },
+    {
+      "slug": "jimny",
+      "verdict": "ok",
+      "notes": "hero Jimny and dark sections render; some lower sections dark"
+    }
+  ],
+  "notRun": [
+    "bundled crawl.mjs (no Node playwright module)",
+    "style-census.mjs",
+    "cap-probe.mjs",
+    "thumb.mjs (needs esbuild-wasm)",
+    "network-intercept font capture (fonts fetched directly from /fonts/)",
+    "--dynamics"
+  ]
+}
