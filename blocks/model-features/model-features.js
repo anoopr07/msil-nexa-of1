@@ -1,4 +1,4 @@
-import { cellText, el, imgFrom } from '../../scripts/nexa.js';
+import { cellText, el, imgFrom, imgUrl } from '../../scripts/nexa.js';
 
 /* rows: 1 image URL | 2 headline | 3 description of the active item | 4 item titles (list; first is active) */
 export default function decorate(block) {
@@ -7,7 +7,7 @@ export default function decorate(block) {
   const more = el('a', '', 'Know More \u2192');
   more.href = '#';
   block.replaceChildren(
-    el('div', 'mf-bg', imgFrom(cellText(im), '', 'fill-img')),
+    el('div', 'mf-bg', imgFrom(imgUrl(im), '', 'fill-img')),
     el('h2', '', cellText(title)),
     el('div', 'mf-desc', el('p', '', cellText(desc)), more),
     el('ul', 'mf-list', ...lis),

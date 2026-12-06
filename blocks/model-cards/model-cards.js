@@ -1,4 +1,4 @@
-import { cellText, el, imgFrom } from '../../scripts/nexa.js';
+import { cellText, el, imgFrom, imgUrl } from '../../scripts/nexa.js';
 
 /* rows: 1 headline | 2 lead text | 3 variant: dark | black | wide2 | tiles | 4.. cards: image URL | title | subtitle | description | list */
 export default function decorate(block) {
@@ -11,7 +11,7 @@ export default function decorate(block) {
     if (cellText(sub)) body.append(el('p', 'mc-sub', cellText(sub)));
     if (cellText(desc)) body.append(el('p', '', cellText(desc)));
     if (list && list.querySelector('li')) body.append(el('ul', '', ...[...list.querySelectorAll('li')].map((li) => el('li', '', cellText(li)))));
-    return el('div', 'mc-card', imgFrom(cellText(im), cellText(t)), body);
+    return el('div', 'mc-card', imgFrom(imgUrl(im), cellText(t)), body);
   });
   block.replaceChildren(el('h2', '', cellText(title)), el('p', 'mc-lead', cellText(lead)), el('div', 'mc-grid', ...cards));
 }

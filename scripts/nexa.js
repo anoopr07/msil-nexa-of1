@@ -38,3 +38,11 @@ export function imgFrom(url, alt = '', cls = '', eager = true) {
   i.loading = eager ? 'eager' : 'lazy';
   return i;
 }
+
+/** Image URL from a cell: an <img>/<picture> (generated content) or plain text (DA-authored content). */
+export function imgUrl(cell) {
+  if (!cell) return '';
+  const img = cell.querySelector('img');
+  if (img) return img.currentSrc || img.src || img.getAttribute('src') || '';
+  return cell.textContent.trim();
+}

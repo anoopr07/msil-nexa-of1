@@ -1,4 +1,4 @@
-import { cellText, el, imgFrom } from '../../scripts/nexa.js';
+import { cellText, el, imgFrom, imgUrl } from '../../scripts/nexa.js';
 
 /* rows (one card each): 1 image URL (optional) | 2 title | 3 text | 4 link | 5 variant: tall | light | dark | wide */
 export default function decorate(block) {
@@ -6,7 +6,7 @@ export default function decorate(block) {
     const [im, title, text, link, variant] = [...row.children];
     const v = cellText(variant) || 'light';
     const card = el('div', `hb-card hb-${v}`);
-    const image = imgFrom(cellText(im), '', 'fill-img');
+    const image = imgFrom(imgUrl(im), '', 'fill-img');
     if (image) card.append(image, el('div', 'hb-shade'));
     const body = el('div', 'hb-body', el('h2', '', cellText(title)), el('p', '', cellText(text)));
     card.append(body);
