@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Site Discovery: www.nexaexperience.com</title>
+<title>Site Discovery: www.nexaexperience.com (rev 2)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
@@ -10,7 +10,7 @@
 :root{--bg:#1C1917;--fg:#F5F0E8;--accent:#FF3D00;--teal:#00E5A0;--fg-dim:rgba(245,240,232,.55);--border:rgba(245,240,232,.1);--font:'JetBrains Mono',monospace;--heading-font:'Cormorant Garamond',serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:13px;line-height:1.6}
-.wrap{max-width:1040px;margin:0 auto;padding:40px 24px 80px}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
 .brand{color:var(--accent);letter-spacing:.2em;text-transform:uppercase;font-size:11px}
 h1{font-family:var(--heading-font);font-size:46px;font-weight:600;margin:8px 0 4px}
 h1 span{color:var(--teal)}
@@ -18,85 +18,190 @@ h2{font-family:var(--heading-font);font-size:28px;font-weight:600;margin:48px 0 
 h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
 p{margin:0 0 10px}
 .dim{color:var(--fg-dim)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .card{border:1px solid var(--border);border-radius:8px;padding:18px;background:rgba(245,240,232,.03)}
 .card.hl{border-color:var(--accent)}
 .pill{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:11px;color:var(--fg)}
 .pill.t{border-color:var(--teal);color:var(--teal)}
 .pill.a{border-color:var(--accent);color:var(--accent)}
+.rec{display:inline-block;background:var(--accent);color:#1C1917;border-radius:4px;padding:1px 8px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-left:8px;vertical-align:middle}
+.opt{display:inline-block;border:1px solid var(--fg-dim);color:var(--fg-dim);border-radius:4px;padding:1px 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-left:8px;vertical-align:middle}
+.uv{color:var(--accent)}
 a{color:var(--teal)}
 img{max-width:100%;border:1px solid var(--border);border-radius:6px;display:block}
 table{width:100%;border-collapse:collapse}
 td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top}
 th{color:var(--fg-dim);font-weight:400;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-ul{margin:0;padding-left:18px}
+ul,ol{margin:0;padding-left:18px}
+li{margin-bottom:4px}
+.note{border-left:3px solid var(--accent);padding:8px 14px;background:rgba(255,61,0,.06);margin:12px 0}
 </style>
 </head>
 <body>
 <div class="wrap">
-<div class="brand">of1 &middot; discovery</div>
+<div class="brand">of1 &middot; discovery &middot; revision 2</div>
 <h1>Site Discovery: <span>www.nexaexperience.com</span></h1>
-<p class="dim">Maruti Suzuki NEXA, the premium car retail brand. Crawled the homepage, sitemap (about 26,000 URLs, most of them NEXA World articles) and 12 key pages.</p>
+<p class="dim">Maruti Suzuki NEXA, the premium car retail brand in India. Revision 2 adds a model-page scan (/e-vitara, /grand-vitara, /jimny and their /price pages) and a second demo scenario, <b>SUV vs Electric</b>. Everything marked "verified" was read from the live pages; items marked <span class="uv">UNVERIFIED</span> were not found and must not be shown as fact.</p>
+
+<h2>Scenarios at a Glance</h2>
+<div class="grid">
+<div class="card hl"><h3>A &middot; SUV vs Electric <span class="rec">Recommended</span></h3>
+<p>A buyer compares a hybrid or petrol SUV (Grand Vitara, with Jimny as the capability option) against the all-electric e VITARA, from Help Me Select to a test drive.</p>
+<p class="dim">Why: requested by the user, the three model pages have verified specs and prices to compare, and the contrast (range, refuelling, running cost, terrain) is concrete and easy to generate content for.</p></div>
+<div class="card"><h3>B &middot; Powertrain-led discovery <span class="opt">Optional</span></h3>
+<p>The earlier scenario: a buyer unsure whether Strong Hybrid, Smart Hybrid, S-CNG or electric fits their commute, led by the powertrain pages (/strong-hybrid, /smart-hybrid, /cng).</p>
+<p class="dim">Kept as an alternative. It is broader and less data-rich, and it overlaps with A on the hybrid-vs-electric question.</p></div>
+</div>
 
 <h2>Site Overview</h2>
 <div class="grid">
-<div class="card"><h3>Purpose</h3><p>Premium car discovery, configuration, test-drive booking, service and accessories for Maruti Suzuki NEXA in India, plus a large editorial section (NEXA World).</p></div>
-<div class="card"><h3>Product lines</h3>
-<span class="pill">e VITARA (EV)</span><span class="pill">Grand Vitara</span><span class="pill">Invicto</span><span class="pill">Jimny</span><span class="pill">Fronx</span><span class="pill">Baleno</span><span class="pill">XL6</span><span class="pill">Ignis</span><span class="pill">Ciaz (legacy)</span></div>
-<div class="card"><h3>Powertrain stories</h3><span class="pill t">Strong Hybrid</span><span class="pill t">Smart Hybrid</span><span class="pill t">S-CNG</span><span class="pill t">Electric</span></div>
-<div class="card"><h3>Audience</h3><p>Urban, aspirational Indian car buyers comparing models and powertrains, and existing owners booking service or buying accessories.</p></div>
+<div class="card"><h3>Purpose</h3><p>Premium car discovery, configuration, test-drive booking, service and accessories, plus a large editorial section (NEXA World).</p></div>
+<div class="card"><h3>Models seen</h3>
+<span class="pill t">e VITARA</span><span class="pill t">Grand Vitara</span><span class="pill t">Jimny</span><span class="pill">Invicto</span><span class="pill">Fronx</span><span class="pill">Baleno</span><span class="pill">XL6</span><span class="pill">Ignis</span></div>
+<div class="card"><h3>Primary nav</h3><p>Cars &middot; Search &middot; Compare &middot; Buy &middot; Owners &middot; NEXA World &middot; Profile. City selector defaults to Delhi, so prices shown are Delhi-based unless stated.</p></div>
 </div>
-
-<h2>Navigation</h2>
-<div class="card">
-<p>Primary nav: <b>Cars &middot; Search &middot; Compare &middot; Buy &middot; Owners &middot; NEXA World &middot; Profile</b>, with a city selector (Delhi default).</p>
-<table>
+<div class="card" style="margin-top:16px"><table>
 <tr><th>Area</th><th>Path</th><th>Type</th></tr>
 <tr><td>Home</td><td>/</td><td>Landing, hero video, journey cards</td></tr>
 <tr><td>Help Me Select</td><td>/help-me-select</td><td>Interactive quiz</td></tr>
-<tr><td>Configurator</td><td>/configurator, /configurator/{model}</td><td>Build your own, per model</td></tr>
-<tr><td>Powertrains</td><td>/strong-hybrid, /smart-hybrid, /cng</td><td>Technology and range pages</td></tr>
-<tr><td>Test drive</td><td>/book-a-test-drive</td><td>Booking form</td></tr>
-<tr><td>Dealers</td><td>/connect-to-dealer</td><td>Showroom locator</td></tr>
-<tr><td>Service</td><td>/service</td><td>Login-gated booking and cost calculator</td></tr>
-<tr><td>Accessories</td><td>/genuine-accessories</td><td>Category browse</td></tr>
-<tr><td>NEXA World</td><td>/nexaworld</td><td>Editorial hub: lifestyle, music, travel</td></tr>
+<tr><td>Model pages</td><td>/e-vitara, /grand-vitara, /jimny (+ /price each)</td><td>Overview, features, variants, pricing and spec compare</td></tr>
+<tr><td>Configurator</td><td>/configurator/{model}</td><td>Build your own (app)</td></tr>
+<tr><td>Powertrains</td><td>/strong-hybrid, /smart-hybrid, /cng</td><td>Technology explainers</td></tr>
+<tr><td>Test drive / dealers</td><td>/book-a-test-drive, /connect-to-dealer</td><td>Forms, showroom locator</td></tr>
+<tr><td>Service, accessories, NEXA World</td><td>/service, /genuine-accessories, /nexaworld</td><td>Owner and editorial areas</td></tr>
+</table></div>
+
+<h2>Model Page Scan (verified)</h2>
+<div class="grid">
+<div class="card"><img src="discovery-e-vitara.png" alt="e VITARA page"><h3 style="margin-top:12px">e VITARA <span class="pill t">EV</span></h3>
+<p><a href="https://www.nexaexperience.com/e-vitara">/e-vitara</a> &middot; <a href="https://www.nexaexperience.com/e-vitara/price">/price</a></p>
+<p><b>Positioning:</b> "the SUV eBorn", built on the HEARTECT-e pure electric platform; "Crafted Futurism" design with a "Polyhedral Muscular Stance".</p>
+<p><b>Variants (3, automatic, single-speed electric 2WD):</b></p>
+<table>
+<tr><th>Variant</th><th>Battery</th><th>Range*</th><th>Starting at</th></tr>
+<tr><td>Alpha</td><td>61 kWh</td><td>543 km</td><td>&#8377;20,21,000</td></tr>
+<tr><td>Zeta</td><td>61 kWh</td><td>543 km</td><td>&#8377;17,94,000</td></tr>
+<tr><td>Delta</td><td>49 kWh</td><td>440 km</td><td>&#8377;16,19,000</td></tr>
 </table>
+<p class="dim">*543 km is stated as ARAI certified for the 61 kWh variant; may vary with driving style, road conditions and other factors. Price basis (ex-showroom or on-road) is not labelled on the page.</p>
+<p><b>Specs:</b> 128 kW (Alpha, Zeta) / 105.8 kW (Delta); 193 Nm; 4275 x 1800 x 1640 mm; wheelbase 2700 mm; 5 seats; kerb weight 1815 / 1785 / 1725 kg; AC 7.4 kW 10-100% about 9.0 h (61 kWh) / 6.5 h (49 kWh); DC 10-80% 45 min; 225/55 R18 alloys; 3 kW portable charging cable.</p>
+<p><b>Drive:</b> Eco / Normal / Sport, Snow mode switch, multi-level regenerative braking (Low / Medium / High).</p>
+<p><b>Headline features:</b> ADAS Level 2 (15+ features), 6 airbags plus driver knee airbag, ventilated front seats, 10-way power driver seat, sliding and reclining 40:20:40 rear seats, fixed-glass sunroof, 10.1" infotainment plus 10.25" MID, wireless charger, 10 colours, Suzuki Connect (charging status, scheduled charging, charger navigation).</p>
+<p><b>Charging ecosystem:</b> Home Charger, Fast Charger, "e for me" app and e Charging Locator, Service on Wheels. 3 year / 1,00,000 km standard warranty, extendable on payment (price page footnote).</p>
+<p><b>CTAs:</b> Variants and Pricing, Build Your Own (/configurator/e-vitara), Locate Dealer, Download Brochure, Register Your Interest, Book Test Drive.</p>
+<p><b>Structure:</b> sticky sub-nav; Design, Interior, Comfort, Performance, Safety, Suzuki Connect, 360 configurator, Eco-Solutions, dealer cards, FAQ (9 questions).</p></div>
+
+<div class="card"><h3>Grand Vitara <span class="pill t">Strong Hybrid / Petrol / CNG / 4x4</span></h3>
+<p><a href="https://www.nexaexperience.com/grand-vitara">/grand-vitara</a> &middot; <a href="https://www.nexaexperience.com/grand-vitara/price">/price</a></p>
+<p><b>Positioning:</b> "Expression of Style and Elegance"; a premium SUV with three powertrain stories.</p>
+<p><b>Powertrains (page):</b></p>
+<ul>
+<li><b>Strong Hybrid:</b> Alpha+ (O), Alpha+, Zeta+ (O), Zeta+, Delta+. Switches between pure electric, petrol-only or hybrid; e-CVT; regenerative braking. 1490 cc; 27.97 km/l*.</li>
+<li><b>Petrol:</b> Alpha (O), Alpha, Zeta (O), Zeta, Delta, Sigma (smart hybrid with ISG and dual battery). 1462 cc; 20.58 km/l (automatic) and 21.11 km/l (manual)*.</li>
+<li><b>ALLGRIP SELECT 4x4:</b> Alpha (O), Alpha; modes Auto, Sport, Snow, Lock.</li>
+<li><b>S-CNG:</b> listed on the price page; 26.6 km/kg*.</li>
+</ul>
+<p><b>Price:</b> Ex-Showroom &#8377;10.77 Lakh to &#8377;19.77 Lakh (Delhi). Strong Hybrid cards run from &#8377;16,68,300 to &#8377;19,77,400 ("Starting at").</p>
+<p><b>Specs:</b> 4345 x 1795 x 1645 mm; wheelbase 2600 mm; 5 seats; 45 L tank; turning radius 5.4 m; Strong Hybrid 68 kW @ 5500 rpm (92.45 PS).</p>
+<p><b>Headline features:</b> EV mode, Head Up Display, Smart Play Pro+ 22.86 cm touchscreen, panoramic sunroof, 6 airbags standard, 360 camera, Hill-Descent Control, Suzuki Connect (40+ features, free 3 year subscription).</p>
+<p><b>CTAs:</b> Variants and Pricing, Build Your Own, Test Drive, Register Your Interest, Download Brochure, Explore All Variants.</p>
+<p class="dim">Hero video loaded black in the automated capture, so there is no screenshot. The 19.20 km/l figure on one 1462 cc automatic variant is not labelled on the card and is left out here.</p></div>
+
+<div class="card"><img src="discovery-jimny.png" alt="Jimny page"><h3 style="margin-top:12px">Jimny <span class="pill t">Petrol 4x4</span></h3>
+<p><a href="https://www.nexaexperience.com/jimny">/jimny</a> &middot; <a href="https://www.nexaexperience.com/jimny/price">/price</a></p>
+<p><b>Positioning:</b> "Where the roads end, your story begins": the off-road specialist.</p>
+<p><b>Variants (petrol only):</b> Zeta and Alpha in 4-speed automatic and 5-speed manual.</p>
+<p><b>Price:</b> Ex-Showroom &#8377;12.69 Lakh to &#8377;14.77 Lakh (Delhi). Automatic from &#8377;13,75,000, manual from &#8377;12,69,000 ("Starting at").</p>
+<p><b>Specs:</b> 1.5 L K15B, 104.8 PS @ 6000 rpm, 134.2 Nm @ 4000 rpm; 16.39 km/l (AT), 16.94 km/l (MT)*; 40 L tank; 3985 x 1645 x 1720 mm; wheelbase 2590 mm; 4 seats; boot 332 L*; turning radius 5.7 m.</p>
+<p><b>Capability:</b> ALLGRIP PRO 4WD with low-range transfer gear (2H / 4H / 4L), 3-link rigid axle suspension, ladder frame chassis, Brake Limited Slip Differential, Hill Hold Assist, Hill Descent Control, 6 airbags across all variants.</p>
+<p><b>CTAs:</b> Variants and Pricing, Build Your Own, Test Drive, Register Your Interest, Download Brochure, Locate Now.</p></div>
+</div>
+<p class="dim">* As stated on the page, subject to the page's own footnotes. Kerb weights, full dimensions and feature lists per variant are on each /price page.</p>
+
+<div class="note"><b>Not found on any of the three pages (UNVERIFIED, do not state in demo content):</b> ground clearance, approach/departure angles, e VITARA real-world range or kWh/100 km efficiency, e VITARA boot capacity, e VITARA off-road capability beyond the 2WD and Snow mode, on-road price or the e VITARA price basis, running cost per km for any model, electricity or petrol price, charging time at a home wall socket other than the AC 7.4 kW figure, e VITARA battery warranty.</div>
+
+<h2>Scenario A: SUV vs Electric <span class="rec">Recommended</span></h2>
+<div class="grid">
+<div class="card hl"><h3>Persona (fictional, for the demo)</h3>
+<p><b>Rohan, 36, Delhi NCR.</b> Product manager with a family of four. Daily city commute plus a long weekend drive every month. Has a hatchback today, has a place to park at home, is unsure whether to go electric or stay with a hybrid or petrol SUV, and keeps hearing about Jimny from friends who like road trips.</p>
+<p class="dim">Persona traits are invented to drive the demo; none are claims about NEXA customers.</p></div>
+<div class="card hl"><h3>Journey</h3>
+<ol>
+<li><b>Home</b>: lands on "Discover Your Perfect Car".</li>
+<li><b>Help Me Select</b>: answers budget, daily distance, trip pattern, home charging access, terrain.</li>
+<li><b>Generated comparison</b>: Grand Vitara Strong Hybrid vs e VITARA, with Jimny as the "capability" third option.</li>
+<li><b>Model pages</b>: drills into /e-vitara or /grand-vitara.</li>
+<li><b>Convert</b>: Book Test Drive, Build Your Own, Locate Dealer or Register Interest.</li>
+</ol></div>
 </div>
 
-<h2>Proposed Demo</h2>
+<h3 style="margin-top:24px">Comparison dimensions</h3>
+<table>
+<tr><th>Dimension</th><th>Grand Vitara (Strong Hybrid)</th><th>e VITARA</th><th>Jimny</th></tr>
+<tr><td>Powertrain</td><td>1490 cc petrol strong hybrid, e-CVT</td><td>Single-speed electric 2WD, 61 kWh or 49 kWh</td><td>1.5 L K15B petrol, 4AT or 5MT</td></tr>
+<tr><td>Range and refuelling</td><td>27.97 km/l*; 45 L tank</td><td>543 km* (61 kWh), 440 km* (49 kWh); DC 10-80% in 45 min; AC 7.4 kW 10-100% about 9.0 h / 6.5 h</td><td>16.39 to 16.94 km/l*; 40 L tank</td></tr>
+<tr><td>Performance</td><td>68 kW (92.45 PS) petrol engine; electric assist, EV mode</td><td>128 kW or 105.8 kW; 193 Nm</td><td>104.8 PS; 134.2 Nm</td></tr>
+<tr><td>Terrain capability</td><td>ALLGRIP SELECT 4x4 on Alpha, Alpha (O) petrol variants (not Strong Hybrid)</td><td>2WD; Snow mode; ESP</td><td>ALLGRIP PRO 4WD with low range, ladder frame</td></tr>
+<tr><td>Ownership and charging</td><td>No plug needed: hybrid battery recharges from the engine and braking</td><td>Home Charger, Fast Charger, e for me app, Service on Wheels; 3 yr / 1,00,000 km warranty</td><td>Conventional petrol refuelling</td></tr>
+<tr><td>Price (Delhi)</td><td>Strong Hybrid cards &#8377;16,68,300 to &#8377;19,77,400 (starting at)</td><td>&#8377;16,19,000 to &#8377;20,21,000 (starting at, basis not labelled)</td><td>&#8377;12,69,000 to &#8377;14,77,100 (starting at)</td></tr>
+<tr><td>Space</td><td>5 seats; 4345 mm long</td><td>5 seats; 4275 mm long; wheelbase 2700 mm; sliding and reclining rear seats</td><td>4 seats; 3985 mm long; boot 332 L*</td></tr>
+<tr class="uv"><td>Running cost per km</td><td colspan="3">UNVERIFIED: not on the pages. Generate as a user-input calculator (km per day, electricity tariff, petrol price entered by the visitor), clearly labelled illustrative.</td></tr>
+</table>
+<p class="dim">Grand Vitara Strong Hybrid specifics (price floor, km/l, power) are matched by the "27.97 km/l" and 1490 cc cards on /grand-vitara/price. The 4x4 variants are listed as a separate powertrain on the page; whether any Strong Hybrid variant has 4x4 is not stated.</p>
+
+<h3 style="margin-top:24px">Content to generate for this scenario</h3>
 <div class="grid">
-<div class="card hl"><h3>Focus</h3><p>The <b>powertrain-led car discovery journey</b>: Strong Hybrid, Smart Hybrid, S-CNG and the e VITARA, from "Help Me Select" through to a model and a test-drive booking.</p></div>
-<div class="card hl"><h3>Persona and narrative</h3><p><b>Aarav, 32, Delhi.</b> Upgrading from a hatchback and unsure whether hybrid, CNG or electric fits his 60 km/day commute. He takes the quiz, gets a personalised shortlist, compares running cost and range, and books a test drive at a nearby showroom.</p></div>
-<div class="card"><h3>Rationale</h3><ul><li>The most visual, content-rich pages: hero imagery, model galleries, tech explainers.</li><li>The homepage already leads with "Discover Your Perfect Car", which suits generative, intent-driven content.</li><li>Natural fit for personalised CTAs and suggestions (quiz answers, city, powertrain interest).</li><li>Short path to conversion: Help Me Select, then model, then test drive.</li></ul></div>
+<div class="card"><h3>1. Comparison page</h3><p>"Electric or hybrid SUV? Grand Vitara vs e VITARA" with a side-by-side table built only from the verified rows above, and a Jimny callout for terrain-first buyers.</p></div>
+<div class="card"><h3>2. Persona-driven recommendation</h3><p>A generated "Best fit for you" card from Help Me Select answers: home charging and mostly city use points to e VITARA; frequent long trips without charging access points to Grand Vitara Strong Hybrid; rough terrain points to Jimny. Each claim is tied to a verified spec.</p></div>
+<div class="card"><h3>3. Range and refuelling explainer</h3><p>"What 543 km* means in practice" with the AC and DC charging times from the e VITARA spec table, and the no-plug hybrid story for Grand Vitara. No real-world range claims.</p></div>
+<div class="card"><h3>4. Running-cost calculator (dip)</h3><p>Visitor enters km per day, electricity price per kWh and petrol price per litre; calculation uses the verified km/l and the visitor's own inputs. kWh per km is UNVERIFIED, so the EV side needs either a visitor-entered figure or is omitted.</p></div>
+<div class="card"><h3>5. Quick suggestions</h3><ul><li>"Is the e VITARA right for my daily drive?"</li><li>"Grand Vitara Strong Hybrid vs e VITARA"</li><li>"How long does it take to charge the e VITARA?"</li><li>"Which NEXA SUV is best for off-roading?"</li></ul></div>
+<div class="card"><h3>6. CTAs</h3><ul><li>Book a test drive of the model you are leaning towards (/book-a-test-drive, model-prefilled where the site allows).</li><li>Build Your Own (/configurator/e-vitara, /configurator/grand-vitara, /configurator/jimny).</li><li>Locate Dealer (/connect-to-dealer?modelCd=VE for e VITARA).</li><li>Download Brochure, Register Your Interest.</li></ul></div>
 </div>
 
-<h2>Key Pages to Reproduce</h2>
+<h3 style="margin-top:24px">Key pages (Scenario A)</h3>
+<table>
+<tr><th>Page</th><th>Why</th></tr>
+<tr><td><a href="https://www.nexaexperience.com/">/</a></td><td>Entry; "Discover Your Perfect Car" and showroom locator</td></tr>
+<tr><td><a href="https://www.nexaexperience.com/help-me-select">/help-me-select</a></td><td>Inputs for persona-driven recommendation</td></tr>
+<tr><td><a href="https://www.nexaexperience.com/e-vitara">/e-vitara</a></td><td>The electric side; richest feature, charging and FAQ content</td></tr>
+<tr><td><a href="https://www.nexaexperience.com/grand-vitara">/grand-vitara</a></td><td>The hybrid and petrol SUV side; three powertrain stories</td></tr>
+<tr><td><a href="https://www.nexaexperience.com/jimny">/jimny</a></td><td>The capability option; clear contrast on terrain</td></tr>
+<tr><td>/e-vitara/price, /grand-vitara/price, /jimny/price</td><td>Source of verified variants, prices and spec tables (supporting, not reproduced)</td></tr>
+</table>
+
+<h2>Scenario B: Powertrain-led Discovery <span class="opt">Optional</span></h2>
 <div class="grid">
-<div class="card"><h3>1. Homepage</h3><p><a href="https://www.nexaexperience.com/">https://www.nexaexperience.com/</a></p><img src="discovery-home.png" alt="NEXA homepage"><p class="dim" style="margin-top:8px">Hero video, quiz promo, test drive, accessories, services, showroom locator, NEXA World carousel.</p></div>
-<div class="card"><h3>2. Help Me Select</h3><p><a href="https://www.nexaexperience.com/help-me-select">/help-me-select</a></p><img src="discovery-help-me-select.png" alt="Help Me Select"><p class="dim" style="margin-top:8px">Needs-based quiz; the strongest hook for a personalised, generated results page.</p></div>
-<div class="card"><h3>3. Strong Hybrid</h3><p><a href="https://www.nexaexperience.com/strong-hybrid">/strong-hybrid</a></p><p class="dim">Technology explainer: essence, benefits, FAQ, register-interest form. Sibling pages /smart-hybrid and /cng share the same layout. The page blocked automated capture, so there is no screenshot.</p></div>
+<div class="card"><h3>Focus</h3><p>Strong Hybrid, Smart Hybrid, S-CNG and electric, from Help Me Select to a model and a test drive.</p></div>
+<div class="card"><h3>Persona</h3><p><b>Aarav, 32, Delhi.</b> Upgrading from a hatchback and unsure which powertrain fits a 60 km/day commute.</p></div>
+<div class="card"><h3>Key pages</h3><p>/, /help-me-select, /strong-hybrid (siblings /smart-hybrid, /cng).</p></div>
 </div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><img src="discovery-home.png" alt="NEXA homepage"><p class="dim" style="margin-top:8px">Homepage: hero video, quiz promo, test drive, accessories, services, showroom locator, NEXA World carousel.</p></div>
+<div class="card"><img src="discovery-help-me-select.png" alt="Help Me Select"><p class="dim" style="margin-top:8px">Help Me Select: needs-based quiz, the shared entry point for both scenarios.</p></div>
+</div>
+<p class="dim">/strong-hybrid blocked automated capture, so it has no screenshot.</p>
 
 <h2>Page Structure Analysis</h2>
 <table>
 <tr><th>Page</th><th>Sections observed</th><th>Likely EDS blocks</th></tr>
-<tr><td>Home</td><td>Hero video with 2 CTAs; "Discover Your Perfect Car" quiz promo; test drive, accessories, services, book-a-car cards; showroom locator; NEXA World intro and 3-card list (Lifestyle, Music, Travel); footer</td><td>hero, cards, columns, carousel, fragment (footer)</td></tr>
-<tr><td>Help Me Select</td><td>H1, multi-step quiz, results page (/help-me-select-results)</td><td>form / quiz (custom), cards (results)</td></tr>
-<tr><td>Strong Hybrid</td><td>H1 hero; "Essence of" tech; "Benefits of"; range; "Know more" FAQ; register-interest modal</td><td>hero, columns, cards, accordion, form</td></tr>
-<tr><td>Smart Hybrid / S-CNG</td><td>H1; advantages; "Explore range" model grid; "Know about" FAQ; (CNG) pump finder</td><td>hero, cards, accordion</td></tr>
-<tr><td>Configurator</td><td>"Build your own" H1; per-model configurator apps</td><td>cards (model picker); configurator is an app, not reproducible</td></tr>
-<tr><td>Test drive</td><td>H1 plus multi-step booking form</td><td>form</td></tr>
-<tr><td>Accessories</td><td>H1; "Explore by category" (Exterior, Interior, Car care, Lifestyle)</td><td>hero, cards</td></tr>
-<tr><td>NEXA World</td><td>Latest, Discover NEXA, Lifestyle, Recommended, Most Popular, Journeys</td><td>cards, carousel (article lists)</td></tr>
+<tr><td>Home</td><td>Hero video with 2 CTAs; quiz promo; test drive, accessories, services, book-a-car cards; showroom locator; NEXA World list; footer</td><td>hero, cards, columns, carousel, fragment</td></tr>
+<tr><td>Model page (/e-vitara, /grand-vitara, /jimny)</td><td>Sticky sub-nav; hero video; design and interior carousels; technology or comfort feature tabs; performance; safety; powertrain/variant cards; Suzuki Connect; 360 configurator; dealer cards; register-interest modal; FAQ (e VITARA)</td><td>hero, tabs, carousel, cards, accordion, form, fragment</td></tr>
+<tr><td>Model /price page</td><td>Variant cards with starting price, compare table, finance and offers, brochure download</td><td>cards, table</td></tr>
+<tr><td>Help Me Select</td><td>Multi-step quiz and results page</td><td>form (custom), cards</td></tr>
+<tr><td>Strong Hybrid, Smart Hybrid, S-CNG</td><td>Hero, essence, benefits, range, FAQ, register-interest</td><td>hero, columns, cards, accordion, form</td></tr>
 </table>
 
-<h2>Notes and Constraints</h2>
+<h2>Notes, Constraints and Open Questions</h2>
 <div class="card"><ul>
-<li>The site is already built on AEM Edge Delivery (/commons/plugins/martech, AEM assets via /adobe/assets), so the block mapping should be straightforward.</li>
-<li>Service, configurator and dealer locator are login or app driven. Reproduce the look only, not the function.</li>
-<li>Sitemap contains about 26,000 URLs, mostly legacy NEXA World articles (including discontinued Ciaz content), which are out of scope.</li>
-<li>Prices and offers carry legal disclaimers (EV ownership plan, buyback). Keep footer disclaimers intact if reproducing them.</li>
+<li>The site already runs on AEM Edge Delivery (martech plugin, AEM assets), so block mapping should be straightforward.</li>
+<li>Model pages carry legal footnotes (ARAI range, ownership and buyback plan, warranty, "prices prevailing at invoice"). Any generated price or range claim should keep the asterisk and the wording.</li>
+<li>Prices are shown with a Delhi default; other cities may differ.</li>
+<li>Configurator, service and dealer locator are app-driven. Reproduce the look only.</li>
+<li><b>Open:</b> is a hybrid-vs-electric comparison acceptable, or must it be strictly petrol SUV vs EV? Should Jimny be a full third column or a callout?</li>
+<li><b>Open:</b> may the demo use "starting at" prices as shown, given the e VITARA price basis is not labelled?</li>
+<li><b>Open:</b> is a visitor-input running-cost calculator in scope, given no running-cost data exists on the pages?</li>
+<li><b>Open:</b> which model should the demo lead with: e VITARA (electric story) or Grand Vitara (the incumbent SUV)?</li>
 </ul></div>
 </div>
 </body>
