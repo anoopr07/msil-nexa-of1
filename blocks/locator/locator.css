@@ -1,0 +1,17 @@
+.locator { position: relative; min-height: 858px; background: var(--color-ink); }
+.locator .lo-left { position: absolute; left: var(--pad); top: 80px; width: 40%; }
+.locator h2 { font-size: var(--heading-font-size-xxl); letter-spacing: 1.28px; }
+.locator .lo-left > p { margin-top: 48px; font-size: 18px; font-weight: 300; }
+.locator .lo-cta { margin-top: 48px; }
+.locator .lo-cta p { margin: 0; }
+.locator .lo-rows { position: absolute; left: 35%; right: var(--pad); top: 222px; }
+.locator .lo-row { display: block; height: 196px; filter: blur(3px); opacity: .8; border-bottom: 1px solid rgb(255 255 255 / 12%); }
+.locator .lo-row h3 { font-size: var(--heading-font-size-m); letter-spacing: .48px; }
+.locator .lo-row b { display: block; margin-top: 8px; font-size: 18px; font-weight: 500; }
+.locator .lo-row span { font-size: 16px; font-weight: 300; }
+
+@media (width < 900px) {
+  .locator { min-height: 0; padding: 56px var(--pad); }
+  .locator .lo-left, .locator .lo-rows { position: relative; left: 0; right: 0; top: 0; width: auto; }
+  .locator .lo-rows { margin-top: 32px; }
+}

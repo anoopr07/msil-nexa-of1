@@ -1,0 +1,8 @@
+.hms-hero { position: relative; height: 486px; background: #000; overflow: hidden; }
+.hms-hero h1 { position: absolute; left: var(--pad); top: 296px; font-size: var(--heading-font-size-xxl); letter-spacing: 1.28px; }
+.hms-hero p { position: absolute; right: var(--pad); top: 294px; width: 420px; font-size: 18px; font-weight: 300; }
+
+@media (width < 900px) {
+  .hms-hero h1 { top: auto; bottom: 120px; }
+  .hms-hero p { right: var(--pad); left: var(--pad); width: auto; top: auto; bottom: 24px; }
+}

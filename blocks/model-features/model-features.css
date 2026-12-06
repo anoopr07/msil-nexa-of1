@@ -1,0 +1,15 @@
+.model-features { position: relative; height: 36vw; min-height: 560px; background: var(--color-ink); overflow: hidden; }
+.model-features .mf-bg { position: absolute; top: 0; bottom: 0; left: 20%; right: 0; }
+.model-features h2 { position: absolute; left: var(--pad); top: 144px; max-width: 330px; font-size: var(--heading-font-size-xl); letter-spacing: .64px; line-height: 1.1; }
+.model-features .mf-desc { position: absolute; z-index: 2; left: calc(var(--pad) + 120px); top: calc(18vw + 100px); width: 400px; font-size: 14px; font-weight: 300; color: var(--color-mist); text-shadow: 0 0 12px rgb(0 0 0 / 60%); }
+.model-features .mf-desc a { display: block; margin-top: 14px; font-size: 12px; }
+.model-features .mf-list { position: absolute; z-index: 2; left: var(--pad); bottom: 44px; margin: 0; padding: 0; list-style: none; }
+.model-features .mf-list li { padding: 7px 0 7px 4px; border-left: 2px solid transparent; font-size: 16px; color: var(--color-silver); }
+.model-features .mf-list li.on { border-left-color: var(--color-white); font-size: 18px; font-weight: 500; color: var(--color-white); }
+
+@media (width < 900px) {
+  .model-features { height: auto; min-height: 0; padding-bottom: 32px; }
+  .model-features .mf-bg { position: relative; left: 0; height: 56vw; }
+  .model-features h2 { position: relative; top: auto; left: auto; padding: 24px var(--pad) 0; max-width: none; }
+  .model-features .mf-desc, .model-features .mf-list { position: relative; left: auto; top: auto; bottom: auto; width: auto; padding: 12px var(--pad); }
+}

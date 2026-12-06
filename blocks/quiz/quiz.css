@@ -1,0 +1,25 @@
+.quiz { padding: 48px var(--pad) 120px; background: var(--color-ink); }
+.quiz .qz-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px; margin-bottom: 48px; font-size: 14px; font-weight: 500; }
+.quiz .qz-step { display: flex; align-items: center; gap: 10px; color: var(--color-silver); }
+.quiz .qz-step i { display: inline-grid; place-items: center; width: 20px; height: 20px; background: var(--color-graphite); color: var(--color-white); font-size: 12px; font-style: normal; }
+.quiz .qz-step::after { content: ''; flex: 1; height: 1px; background: rgb(255 255 255 / 60%); }
+.quiz .qz-step.on { color: var(--color-white); }
+.quiz .qz-step.on i { background: var(--color-white); color: var(--color-ink); }
+.quiz .qz-card { display: grid; grid-template-columns: 1fr 1fr; min-height: 364px; border: 1px solid rgb(255 255 255 / 15%); }
+.quiz .qz-img { position: relative; min-height: 364px; }
+.quiz .qz-img span { position: absolute; left: 12px; bottom: 10px; font-size: 12px; font-weight: 500; text-shadow: 0 0 8px #000; }
+.quiz .qz-panel { position: relative; padding: 48px 40px 64px; background: linear-gradient(135deg, #e8eaec, #d3d9dc); color: var(--color-ink); }
+.quiz .qz-count { font-size: 18px; font-style: italic; font-weight: 300; }
+.quiz .qz-panel h2 { margin-top: 12px; font-size: 14px; }
+.quiz .qz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; margin: 30px 0 0; padding: 0; list-style: none; }
+.quiz .qz-opts li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--color-graphite); }
+.quiz .qz-opts li::before { content: ''; width: 11px; height: 11px; border: 1px solid #777; background: var(--color-white); }
+.quiz .qz-hint { position: absolute; left: 40px; bottom: 30px; font-size: 8px; font-style: italic; }
+.quiz .qz-next { position: absolute; right: 16px; bottom: 16px; }
+.quiz .qz-next p { margin: 0; }
+.quiz .qz-next a.button { height: 30px; font-size: 12px; background: var(--color-silver); color: var(--color-mist); }
+
+@media (width < 900px) {
+  .quiz .qz-steps { grid-template-columns: repeat(5, auto); gap: 12px; overflow-x: auto; }
+  .quiz .qz-card { grid-template-columns: 1fr; }
+}

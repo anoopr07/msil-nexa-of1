@@ -1,0 +1,12 @@
+.model-band { position: relative; height: 36vw; min-height: 560px; background: #000; overflow: hidden; }
+.model-band h2 { position: absolute; left: var(--pad); top: calc(18vw - 120px); max-width: 760px; font-size: var(--heading-font-size-xxl); letter-spacing: .72px; line-height: 1.1; }
+.model-band .mb-sub { position: absolute; left: var(--pad); top: calc(18vw + 20px); max-width: 520px; font-size: 16px; font-weight: 300; }
+.model-band .mb-thumbs { position: absolute; right: 0; bottom: 48px; display: flex; justify-content: flex-end; gap: 24px; width: 100%; padding-left: 40%; overflow: hidden; }
+.model-band .mb-thumbs img { flex: none; width: 317px; height: 120px; object-fit: contain; background: rgb(0 0 0 / 35%); }
+
+@media (width < 900px) {
+  .model-band { height: auto; min-height: 480px; }
+  .model-band h2 { position: relative; top: auto; left: auto; padding: 120px var(--pad) 0; font-size: 32px; }
+  .model-band .mb-sub { position: relative; top: auto; left: auto; padding: 12px var(--pad); }
+  .model-band .mb-thumbs { display: none; }
+}

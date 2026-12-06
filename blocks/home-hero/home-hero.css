@@ -1,0 +1,7 @@
+.home-hero { position: relative; height: var(--hero-height); min-height: 560px; background: #000; overflow: hidden; }
+.home-hero .hh-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; }
+.home-hero .hh-logo { position: absolute; left: var(--pad); top: 32px; width: 296px; }
+.home-hero .hh-ctas { position: absolute; left: var(--pad); bottom: 130px; display: flex; gap: 24px; }
+.home-hero .hh-ctas p { margin: 0; }
+.home-hero .hh-note { position: absolute; left: var(--pad); right: var(--pad); bottom: 68px; font-size: 12px; font-style: italic; color: var(--color-silver); }
+.home-hero .hh-note a { color: var(--color-silver); }

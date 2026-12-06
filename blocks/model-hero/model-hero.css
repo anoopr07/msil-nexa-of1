@@ -1,0 +1,6 @@
+.model-hero { position: relative; height: var(--hero-height); min-height: 560px; background: #000; overflow: hidden; }
+.model-hero .mh-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center right; }
+.model-hero .mh-logo { position: absolute; left: var(--pad); top: 32px; width: 296px; }
+.model-hero .mh-tag { position: absolute; left: var(--pad); top: 30px; font-size: 26px; color: var(--color-mist); }
+.model-hero .mh-ctas { position: absolute; right: var(--pad); bottom: 130px; display: flex; gap: 24px; }
+.model-hero .mh-ctas p { margin: 0; }

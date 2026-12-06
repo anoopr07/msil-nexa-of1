@@ -1,0 +1,5 @@
+.more-nexa { padding: 40px var(--pad) 60px; border-top: 1px solid rgb(255 255 255 / 10%); background: var(--color-ink); }
+.more-nexa h2 { font-size: var(--heading-font-size-l); letter-spacing: .96px; }
+.more-nexa .mn-cars { display: flex; gap: 28px; margin-top: 28px; overflow-x: auto; }
+.more-nexa .mn-car { flex: none; width: 240px; font-size: 18px; font-weight: 500; }
+.more-nexa .mn-car img { width: 240px; height: 130px; margin-bottom: 8px; object-fit: contain; }

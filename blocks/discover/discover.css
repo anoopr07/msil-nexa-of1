@@ -1,0 +1,13 @@
+.discover { position: relative; height: var(--hero-height); min-height: 700px; background: var(--color-ink); overflow: hidden; }
+.discover .di-text { position: absolute; z-index: 2; left: var(--pad); top: 129px; width: 436px; }
+.discover h1 { font-size: var(--heading-font-size-xxl); letter-spacing: 1.28px; }
+.discover .di-text > p { margin-top: 48px; font-size: 18px; font-weight: 300; }
+.discover .di-cta { margin-top: 48px; }
+.discover .di-cta p { margin: 0; }
+.discover .di-img { position: absolute; left: 20%; top: 127px; width: 64%; max-width: 1366px; }
+
+@media (width < 900px) {
+  .discover .di-text { position: relative; left: 0; top: 0; width: auto; padding: 56px var(--pad) 0; }
+  .discover .di-img { position: relative; left: 0; top: 0; width: 100%; margin-top: 32px; }
+  .discover { height: auto; }
+}

@@ -1,0 +1,5 @@
+.model-faq { padding: 100px var(--pad); background: var(--color-ink); }
+.model-faq h2 { margin-bottom: 24px; font-size: var(--heading-font-size-xl); letter-spacing: .64px; }
+.model-faq details { padding: 18px 0; border-bottom: 1px solid rgb(255 255 255 / 20%); }
+.model-faq summary { font-size: 18px; font-weight: 500; cursor: pointer; }
+.model-faq details p { max-width: 1000px; margin-top: 12px; font-size: 14px; font-weight: 300; line-height: 1.6; color: var(--color-mist); }
