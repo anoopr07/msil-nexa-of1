@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site Discovery: www.nexaexperience.com</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1C1917;--fg:#F5F0E8;--accent:#FF3D00;--teal:#00E5A0;--fg-dim:rgba(245,240,232,.55);--border:rgba(245,240,232,.1);--font:'JetBrains Mono',monospace;--heading-font:'Cormorant Garamond',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:13px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 24px 80px}
+.brand{color:var(--accent);letter-spacing:.2em;text-transform:uppercase;font-size:11px}
+h1{font-family:var(--heading-font);font-size:46px;font-weight:600;margin:8px 0 4px}
+h1 span{color:var(--teal)}
+h2{font-family:var(--heading-font);font-size:28px;font-weight:600;margin:48px 0 16px;border-bottom:1px solid var(--border);padding-bottom:8px}
+h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+p{margin:0 0 10px}
+.dim{color:var(--fg-dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:8px;padding:18px;background:rgba(245,240,232,.03)}
+.card.hl{border-color:var(--accent)}
+.pill{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;font-size:11px;color:var(--fg)}
+.pill.t{border-color:var(--teal);color:var(--teal)}
+.pill.a{border-color:var(--accent);color:var(--accent)}
+a{color:var(--teal)}
+img{max-width:100%;border:1px solid var(--border);border-radius:6px;display:block}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--fg-dim);font-weight:400;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+ul{margin:0;padding-left:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand">of1 &middot; discovery</div>
+<h1>Site Discovery: <span>www.nexaexperience.com</span></h1>
+<p class="dim">Maruti Suzuki NEXA, the premium car retail brand. Crawled the homepage, sitemap (about 26,000 URLs, most of them NEXA World articles) and 12 key pages.</p>
+
+<h2>Site Overview</h2>
+<div class="grid">
+<div class="card"><h3>Purpose</h3><p>Premium car discovery, configuration, test-drive booking, service and accessories for Maruti Suzuki NEXA in India, plus a large editorial section (NEXA World).</p></div>
+<div class="card"><h3>Product lines</h3>
+<span class="pill">e VITARA (EV)</span><span class="pill">Grand Vitara</span><span class="pill">Invicto</span><span class="pill">Jimny</span><span class="pill">Fronx</span><span class="pill">Baleno</span><span class="pill">XL6</span><span class="pill">Ignis</span><span class="pill">Ciaz (legacy)</span></div>
+<div class="card"><h3>Powertrain stories</h3><span class="pill t">Strong Hybrid</span><span class="pill t">Smart Hybrid</span><span class="pill t">S-CNG</span><span class="pill t">Electric</span></div>
+<div class="card"><h3>Audience</h3><p>Urban, aspirational Indian car buyers comparing models and powertrains, and existing owners booking service or buying accessories.</p></div>
+</div>
+
+<h2>Navigation</h2>
+<div class="card">
+<p>Primary nav: <b>Cars &middot; Search &middot; Compare &middot; Buy &middot; Owners &middot; NEXA World &middot; Profile</b>, with a city selector (Delhi default).</p>
+<table>
+<tr><th>Area</th><th>Path</th><th>Type</th></tr>
+<tr><td>Home</td><td>/</td><td>Landing, hero video, journey cards</td></tr>
+<tr><td>Help Me Select</td><td>/help-me-select</td><td>Interactive quiz</td></tr>
+<tr><td>Configurator</td><td>/configurator, /configurator/{model}</td><td>Build your own, per model</td></tr>
+<tr><td>Powertrains</td><td>/strong-hybrid, /smart-hybrid, /cng</td><td>Technology and range pages</td></tr>
+<tr><td>Test drive</td><td>/book-a-test-drive</td><td>Booking form</td></tr>
+<tr><td>Dealers</td><td>/connect-to-dealer</td><td>Showroom locator</td></tr>
+<tr><td>Service</td><td>/service</td><td>Login-gated booking and cost calculator</td></tr>
+<tr><td>Accessories</td><td>/genuine-accessories</td><td>Category browse</td></tr>
+<tr><td>NEXA World</td><td>/nexaworld</td><td>Editorial hub: lifestyle, music, travel</td></tr>
+</table>
+</div>
+
+<h2>Proposed Demo</h2>
+<div class="grid">
+<div class="card hl"><h3>Focus</h3><p>The <b>powertrain-led car discovery journey</b>: Strong Hybrid, Smart Hybrid, S-CNG and the e VITARA, from "Help Me Select" through to a model and a test-drive booking.</p></div>
+<div class="card hl"><h3>Persona and narrative</h3><p><b>Aarav, 32, Delhi.</b> Upgrading from a hatchback and unsure whether hybrid, CNG or electric fits his 60 km/day commute. He takes the quiz, gets a personalised shortlist, compares running cost and range, and books a test drive at a nearby showroom.</p></div>
+<div class="card"><h3>Rationale</h3><ul><li>The most visual, content-rich pages: hero imagery, model galleries, tech explainers.</li><li>The homepage already leads with "Discover Your Perfect Car", which suits generative, intent-driven content.</li><li>Natural fit for personalised CTAs and suggestions (quiz answers, city, powertrain interest).</li><li>Short path to conversion: Help Me Select, then model, then test drive.</li></ul></div>
+</div>
+
+<h2>Key Pages to Reproduce</h2>
+<div class="grid">
+<div class="card"><h3>1. Homepage</h3><p><a href="https://www.nexaexperience.com/">https://www.nexaexperience.com/</a></p><img src="discovery-home.png" alt="NEXA homepage"><p class="dim" style="margin-top:8px">Hero video, quiz promo, test drive, accessories, services, showroom locator, NEXA World carousel.</p></div>
+<div class="card"><h3>2. Help Me Select</h3><p><a href="https://www.nexaexperience.com/help-me-select">/help-me-select</a></p><img src="discovery-help-me-select.png" alt="Help Me Select"><p class="dim" style="margin-top:8px">Needs-based quiz; the strongest hook for a personalised, generated results page.</p></div>
+<div class="card"><h3>3. Strong Hybrid</h3><p><a href="https://www.nexaexperience.com/strong-hybrid">/strong-hybrid</a></p><p class="dim">Technology explainer: essence, benefits, FAQ, register-interest form. Sibling pages /smart-hybrid and /cng share the same layout. The page blocked automated capture, so there is no screenshot.</p></div>
+</div>
+
+<h2>Page Structure Analysis</h2>
+<table>
+<tr><th>Page</th><th>Sections observed</th><th>Likely EDS blocks</th></tr>
+<tr><td>Home</td><td>Hero video with 2 CTAs; "Discover Your Perfect Car" quiz promo; test drive, accessories, services, book-a-car cards; showroom locator; NEXA World intro and 3-card list (Lifestyle, Music, Travel); footer</td><td>hero, cards, columns, carousel, fragment (footer)</td></tr>
+<tr><td>Help Me Select</td><td>H1, multi-step quiz, results page (/help-me-select-results)</td><td>form / quiz (custom), cards (results)</td></tr>
+<tr><td>Strong Hybrid</td><td>H1 hero; "Essence of" tech; "Benefits of"; range; "Know more" FAQ; register-interest modal</td><td>hero, columns, cards, accordion, form</td></tr>
+<tr><td>Smart Hybrid / S-CNG</td><td>H1; advantages; "Explore range" model grid; "Know about" FAQ; (CNG) pump finder</td><td>hero, cards, accordion</td></tr>
+<tr><td>Configurator</td><td>"Build your own" H1; per-model configurator apps</td><td>cards (model picker); configurator is an app, not reproducible</td></tr>
+<tr><td>Test drive</td><td>H1 plus multi-step booking form</td><td>form</td></tr>
+<tr><td>Accessories</td><td>H1; "Explore by category" (Exterior, Interior, Car care, Lifestyle)</td><td>hero, cards</td></tr>
+<tr><td>NEXA World</td><td>Latest, Discover NEXA, Lifestyle, Recommended, Most Popular, Journeys</td><td>cards, carousel (article lists)</td></tr>
+</table>
+
+<h2>Notes and Constraints</h2>
+<div class="card"><ul>
+<li>The site is already built on AEM Edge Delivery (/commons/plugins/martech, AEM assets via /adobe/assets), so the block mapping should be straightforward.</li>
+<li>Service, configurator and dealer locator are login or app driven. Reproduce the look only, not the function.</li>
+<li>Sitemap contains about 26,000 URLs, mostly legacy NEXA World articles (including discontinued Ciaz content), which are out of scope.</li>
+<li>Prices and offers carry legal disclaimers (EV ownership plan, buyback). Keep footer disclaimers intact if reproducing them.</li>
+</ul></div>
+</div>
+</body>
+</html>
